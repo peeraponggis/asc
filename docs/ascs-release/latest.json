@@ -1,20 +1,20 @@
 {
  "app": "ASC Studio",
- "version": "0.224.0",
+ "version": "0.225.0",
  "published": "2026-11-30",
  "notes": [
-  "แบบก่อสร้างตามประเภทงาน: ทุกแผ่นมีสถานะ คำนวณ/อ้างอิง (ลายน้ำ FOR REFERENCE ONLY)/ไม่ใช้กับงานนี้ (บังคับใส่ได้) พร้อมเหตุผล · ตู้ฟิวส์เมื่อ ≥3 สตริงขนาน/MPPT (1 ตู้ต่ออินเวอร์เตอร์) · …"
+  "แบบก่อสร้างรอบ 2: แผ่น 19 ขาตั้งอินเวอร์เตอร์ + แผ่น 18 ห้อง/หลังคาคลุม คำนวณจากขนาดเครื่องจริง (datasheet ในคลังอุปกรณ์/ขนาดในแบบ · ระยะเว้นรอบเครื่อง · เสาช่วง ≤1700 · แผ่นฐาน · น้ำหนักรวม) ไม่มีขนาด = …"
  ],
  "requirements": "5f5cf1c500ceec77",
  "package": {
-  "file": "ascs-app-0.224.0.bin",
-  "size": 25690874,
-  "sha256": "99b1f6831cca23d885b9d18c0d318a337d0d7cc7d88913b20d6cd2683818fe00"
+  "file": "ascs-app-0.225.0.bin",
+  "size": 25694357,
+  "sha256": "dbccd2e92c6994fe7c249a4db305afee2c7b0d838e3769c9d8c552f77144b20e"
  },
  "setup": {
-  "file": "ascs-setup-0.224.0.bin",
-  "size": 58646577,
-  "sha256": "07a7c38025298151f1062b0baaa7efbf280e3c32a96675b649abd2e501caa1b1",
-  "name": "ASC-Studio-Setup-0.224.0.exe"
+  "file": "ascs-setup-0.225.0.bin",
+  "size": 58668593,
+  "sha256": "33dc43ffeef8d5b72bdfeec39b0fbbd8f01c5fd0bb4cce7d23490453d34a0ba1",
+  "name": "ASC-Studio-Setup-0.225.0.exe"
  }
 }
