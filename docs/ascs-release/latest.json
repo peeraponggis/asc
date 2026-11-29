@@ -1,20 +1,20 @@
 {
  "app": "ASC Studio",
- "version": "0.225.0",
+ "version": "0.226.0",
  "published": "2026-11-30",
  "notes": [
-  "แบบก่อสร้างรอบ 2: แผ่น 19 ขาตั้งอินเวอร์เตอร์ + แผ่น 18 ห้อง/หลังคาคลุม คำนวณจากขนาดเครื่องจริง (datasheet ในคลังอุปกรณ์/ขนาดในแบบ · ระยะเว้นรอบเครื่อง · เสาช่วง ≤1700 · แผ่นฐาน · น้ำหนักรวม) ไม่มีขนาด = …"
+  "คู่มือการใช้งานและบำรุงรักษา (O&M Manual) — รายงานชุดที่ 5: ปก · สรุประบบ · ส่วนประกอบ · ผังการไหลพลังงานตามชนิดระบบ + สถานการณ์ · เปิด-ปิดปลอดภัย (โรงงาน LOTO) · ผลผลิตรายเดือน · ดูแลรักษา · สเปก+ช่องซีเรียล · …"
  ],
  "requirements": "5f5cf1c500ceec77",
  "package": {
-  "file": "ascs-app-0.225.0.bin",
-  "size": 25694357,
-  "sha256": "dbccd2e92c6994fe7c249a4db305afee2c7b0d838e3769c9d8c552f77144b20e"
+  "file": "ascs-app-0.226.0.bin",
+  "size": 25710072,
+  "sha256": "7ee98eca0020b200f22dacfd8a7a591ebdd4c7e3f0e76c925326dd4eaef5cba3"
  },
  "setup": {
-  "file": "ascs-setup-0.225.0.bin",
-  "size": 58668593,
-  "sha256": "33dc43ffeef8d5b72bdfeec39b0fbbd8f01c5fd0bb4cce7d23490453d34a0ba1",
-  "name": "ASC-Studio-Setup-0.225.0.exe"
+  "file": "ascs-setup-0.226.0.bin",
+  "size": 58704945,
+  "sha256": "6c1156c680f9a0f3729dd4f253b3da6b3e3938d16bc17b54aa5186063699be60",
+  "name": "ASC-Studio-Setup-0.226.0.exe"
  }
 }
