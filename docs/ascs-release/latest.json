@@ -1,20 +1,20 @@
 {
  "app": "ASC Studio",
- "version": "0.231.0",
+ "version": "0.232.0",
  "published": "2026-12-02",
  "notes": [
-  "นำเข้าไฟล์มิเตอร์ AMR/AMI จากไฟล์ .xlsx ได้ (เดิมอ่านได้เฉพาะ CSV/TXT/.xls ตาราง HTML จึงขึ้น ไม่พบหัว Rate A/B/C) · อ่านรายงาน AMI ภาษาอังกฤษของ กฟภ. (Monthly kW Report) เป็นรายงานกิโลวัตต์ แปลง kW→kWh …"
+  "ผังแผงแบบ C: เติมสีตามสตริง + ขอบกลุ่มสตริง + ป้ายในกลุ่ม · น้ำหนักเส้นเป็นลำดับชั้น (ขอบแผง 0.13 · รางเส้นประเทา · แนวเสาบาง) ในแผ่น PV Layout · ผังระบบยึด · ผังสีรายงานวิศวกรรม — ใช้ทั้งข้อเสนอลูกค้า รายงานวิศวกรรม …"
  ],
  "requirements": "5f5cf1c500ceec77",
  "package": {
-  "file": "ascs-app-0.231.0.bin",
-  "size": 25747549,
-  "sha256": "d0cdf5128c022e469541a9b4f56c6aee370527559b22d566fbcc1e9efd0cf791"
+  "file": "ascs-app-0.232.0.bin",
+  "size": 25750113,
+  "sha256": "acaec6782d3afef9cee8d18b4e3d76e5b1f74440fafc6faf0c7228a5fe18bf99"
  },
  "setup": {
-  "file": "ascs-setup-0.231.0.bin",
-  "size": 58808369,
-  "sha256": "5cc5e66ea0cbca4363a075592c055622237e4fee293615a1f795a717ff7e8003",
-  "name": "ASC-Studio-Setup-0.231.0.exe"
+  "file": "ascs-setup-0.232.0.bin",
+  "size": 58818097,
+  "sha256": "be32fc52f5c457088a132b280353a2d4cacf9fa688d4204bfd7600b17f0bd8c9",
+  "name": "ASC-Studio-Setup-0.232.0.exe"
  }
 }
