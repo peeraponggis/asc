@@ -1,20 +1,20 @@
 {
  "app": "ASC Studio",
- "version": "0.230.0",
+ "version": "0.231.0",
  "published": "2026-12-02",
  "notes": [
-  "แท็บ 📊 วิเคราะห์ AMR ในหน้าต่างค่าไฟฟ้า: สรุปทั้งปีตาม Rate A/B/C + ช่วงกลางวัน 09-15 น. · ภาพรวมรายชั่วโมง · ตาราง kWh/บาท · กราฟวงกลม % kWh และ % บาท · ประเมินกำลังผลิตโซลาร์ (kWp จาก yield 1,281) + ผลประหยัด · …"
+  "นำเข้าไฟล์มิเตอร์ AMR/AMI จากไฟล์ .xlsx ได้ (เดิมอ่านได้เฉพาะ CSV/TXT/.xls ตาราง HTML จึงขึ้น ไม่พบหัว Rate A/B/C) · อ่านรายงาน AMI ภาษาอังกฤษของ กฟภ. (Monthly kW Report) เป็นรายงานกิโลวัตต์ แปลง kW→kWh …"
  ],
  "requirements": "5f5cf1c500ceec77",
  "package": {
-  "file": "ascs-app-0.230.0.bin",
-  "size": 25746799,
-  "sha256": "9a2c956b3a752c79f3d5814e72958f3338c0e0ef161642242c3da1e1c1373795"
+  "file": "ascs-app-0.231.0.bin",
+  "size": 25747549,
+  "sha256": "d0cdf5128c022e469541a9b4f56c6aee370527559b22d566fbcc1e9efd0cf791"
  },
  "setup": {
-  "file": "ascs-setup-0.230.0.bin",
-  "size": 58802225,
-  "sha256": "753ae8c61a830272ea53755304ed592843978c91990e4968e8c21d69fd8a9e48",
-  "name": "ASC-Studio-Setup-0.230.0.exe"
+  "file": "ascs-setup-0.231.0.bin",
+  "size": 58808369,
+  "sha256": "5cc5e66ea0cbca4363a075592c055622237e4fee293615a1f795a717ff7e8003",
+  "name": "ASC-Studio-Setup-0.231.0.exe"
  }
 }
