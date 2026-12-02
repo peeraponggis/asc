@@ -7,6 +7,7 @@
   · รีเฟรชเองตามรอบที่เลือก (จำในเครื่อง) · กรองตามโปรแกรม/สถานะ/ช่องทาง/ค้นหา
   · ตั้งค่ารายงาน Telegram (ตาราง monitor_settings) ได้ในหน้านี้
   · 4.12.0: ตารางผู้ใช้ภายนอก (ไม่ใช่ทีมงาน) จากมุมมอง presence_guests — ต้องรัน supabase/presence-users.sql ก่อน
+  · 4.13.2: ตารางผู้ใช้ภายนอกมีคอลัมน์ "แพ็กเกจ" ต่อจากผู้ใช้ (account_access + access_packages · ผู้ดูแลอ่านได้)
   · 4.12.0: ทนช่วง deploy — สคริปต์ในเครื่องมี ?v= · รอ/โหลดซ้ำถ้ายังไม่มา · ข้อความผิดพลาดตรงตามเหตุ
   ตรรกะอยู่ใน asc-pimonitor.js (ทดสอบด้วย node tests/presence.mjs)
 -->
@@ -25,7 +26,7 @@
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.58.0/dist/umd/supabase.js"></script>
 <script src="supabase-config.js?v=4.12.0"></script>
 <script src="asc-cloud.js?v=4.12.0"></script>
-<script src="asc-pimonitor.js?v=4.12.0"></script>
+<script src="asc-pimonitor.js?v=4.13.2"></script>
 <style>
   :root { --bg:var(--panel2, #f1f5f9); --card:var(--panel, #fff); --ink:var(--ink, #0f172a); --mute:var(--ink2, #64748b); --line:var(--line, #e2e8f0); --brand:var(--ok, #0f766e);
           --g:#16a34a; --y:#ca8a04; --k:#475569; }
@@ -61,6 +62,8 @@
   .note { font-size:12px; color:var(--mute); margin-top:8px; }
   #err { color:var(--fail, #b91c1c); font-size:13px; }
   h2.h2 { font-size:16px; font-weight:600; margin:22px 0 4px; }
+    .pkg.warn { color: #c0392b; font-weight: 600; }
+    .pkg.none { opacity: .6; }
 </style>
 </head>
 <body>
@@ -108,7 +111,7 @@
     <p class="note">เข้า-ออก 1 รอบ = 1 ครั้ง · ยอดสะสมถึงปัจจุบัน (ไม่ถูกลบตามอายุข้อมูล) · ไม่เข้าตารางสดด้านบนและไม่แจ้งในกลุ่ม Telegram</p>
     <div class="tbl">
       <table>
-        <thead><tr><th>ผู้ใช้</th><th>จำนวนครั้ง</th><th>ใช้ครั้งล่าสุด</th><th>ครั้งล่าสุดใช้ (นาที)</th><th>โปรแกรม</th><th>ช่องทาง</th><th>ครั้งแรก</th></tr></thead>
+        <thead><tr><th>ผู้ใช้</th><th>แพ็กเกจ</th><th>จำนวนครั้ง</th><th>ใช้ครั้งล่าสุด</th><th>ครั้งล่าสุดใช้ (นาที)</th><th>โปรแกรม</th><th>ช่องทาง</th><th>ครั้งแรก</th></tr></thead>
         <tbody id="g-rows"></tbody>
       </table>
       <div id="g-empty" class="empty" hidden>ยังไม่มีผู้ใช้ภายนอกเข้ามาใช้งาน</div>
@@ -181,7 +184,12 @@
 
     /* ผู้ใช้ภายนอก: ยอดสะสมจากมุมมอง presence_guests (ผู้ดูแลระบบเท่านั้น) */
     async function loadGuests() {
-        const { data, error } = await AC.client.from('presence_guests').select('*').limit(500);
+        const [g, acc, pk] = await Promise.all([
+            AC.client.from('presence_guests').select('*').limit(500),
+            AC.client.from('account_access').select('email,use_package,package_code,status,valid_to,grace_until').limit(5000),
+            AC.client.from('access_packages').select('code,name'),
+        ]);
+        const { data, error } = g;
         if (error) {
             const m = String(error.message || error);
             $('g-err').textContent = /presence_guests|does not exist|schema cache|relation/i.test(m)
@@ -189,12 +197,18 @@
                 : 'อ่านผู้ใช้ภายนอกไม่สำเร็จ: ' + m;
             return;
         }
-        $('g-err').textContent = '';
+        // แพ็กเกจอ่านไม่ได้ (ยังไม่รัน access-control.sql) = คอลัมน์ขึ้น "?" พร้อมเหตุ ไม่ซ่อนเงียบ
+        const pkErr = acc.error || pk.error;
+        $('g-err').textContent = pkErr ? 'อ่านแพ็กเกจไม่สำเร็จ: ' + String(pkErr.message || pkErr) : '';
+        const byEmail = new Map((acc.data || []).map(a => [String(a.email).toLowerCase(), a]));
+        const names = Object.fromEntries((pk.data || []).map(p => [p.code, p.name]));
+        const today = new Date().toLocaleDateString('en-CA', { timeZone: 'Asia/Bangkok' });
         const list = data || [];
         $('c-guest').textContent = list.length;
         $('g-rows').innerHTML = list.map(r => `
           <tr>
             <td>${esc(r.email)}</td>
+            ${pkErr ? '<td class="pkg none" title="อ่านแพ็กเกจไม่สำเร็จ">?</td>' : (p => `<td class="pkg ${p.tone}">${esc(p.text)}</td>`)(M.packageLabel(byEmail.get(String(r.email).toLowerCase()), names, today))}
             <td>${esc(r.visits)}</td>
             <td title="${esc(M.ago(r.last_seen))}">${esc(M.dateTimeTh(r.last_seen))}</td>
             <td>${esc(r.last_minutes)} นาที</td>
@@ -265,7 +279,7 @@
 
     async function start() {
         gate('กำลังโหลดส่วนประกอบ…');
-        [AC, M] = await Promise.all([need('AscCloud', 'asc-cloud.js?v=4.12.0'), need('AscPiMonitor', 'asc-pimonitor.js?v=4.12.0')]);
+        [AC, M] = await Promise.all([need('AscCloud', 'asc-cloud.js?v=4.12.0'), need('AscPiMonitor', 'asc-pimonitor.js?v=4.13.2')]);
         if (!AC || !M) {
             gate('โหลดสคริปต์ของหน้านี้ไม่สำเร็จ (เว็บอาจกำลังอัปเดตอยู่) — <button id="g-retry" type="button">ลองใหม่</button>');
             const b = $('g-retry'); if (b) b.addEventListener('click', () => location.reload());

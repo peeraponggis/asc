@@ -93,7 +93,28 @@
         return Object.keys(APP_LABEL).sort().map(code => ({ code, label: APP_LABEL[code] }));
     }
 
-    const api = { APP_LABEL, PLATFORM_LABEL, STATUS_LABEL, summarize, filterRows, sortRows, ago, timeTh, dateTimeTh, checkSettings, setAppLabels };
+    /* วันที่ไทยสั้น "2 ม.ค. 2570" จาก 'YYYY-MM-DD' */
+    function dateTh(ymd) {
+        const d = new Date(String(ymd) + 'T00:00:00+07:00');
+        if (isNaN(d)) return '—';
+        return d.toLocaleDateString('th-TH', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'Asia/Bangkok' });
+    }
+
+    /* แพ็กเกจของผู้ใช้ (4.13.2): acc = แถว account_access ของอีเมลนั้น · names = { code: ชื่อแพ็กเกจ } · today = 'YYYY-MM-DD'
+       คืน { text, tone } — tone: ok · warn (หมดอายุ/พักสิทธิ์) · none (ยังไม่มีแพ็กเกจ) */
+    function packageLabel(acc, names, today) {
+        if (!acc) return { text: '—', tone: 'none' };
+        const end = acc.valid_to ? ' · ถึง ' + dateTh(acc.valid_to) : '';
+        let text, tone = 'ok';
+        if (acc.use_package && acc.package_code) text = (names && names[acc.package_code]) || acc.package_code;
+        else if (acc.grace_until) return { text: 'บัญชีเดิม · ถึง ' + dateTh(acc.grace_until), tone: acc.grace_until < today ? 'warn' : 'ok' };
+        else return { text: '—', tone: 'none' };
+        if (acc.status === 'suspended') return { text: text + ' · พักสิทธิ์', tone: 'warn' };
+        if (acc.valid_to && acc.valid_to < today) return { text: text + ' · หมดอายุ', tone: 'warn' };
+        return { text: text + end, tone };
+    }
+
+    const api = { APP_LABEL, PLATFORM_LABEL, STATUS_LABEL, summarize, filterRows, sortRows, ago, timeTh, dateTimeTh, dateTh, packageLabel, checkSettings, setAppLabels };
     if (typeof module !== 'undefined' && module.exports) module.exports = api;
     else root.AscPiMonitor = api;
 })(typeof window !== 'undefined' ? window : globalThis);

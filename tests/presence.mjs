@@ -198,4 +198,19 @@ t('Pi monitor: ทนช่วง deploy · ตารางผู้ใช้ภ
   assert.match(page, /ยังไม่ได้รัน supabase\/presence-users\.sql/);
 });
 
+t('Pi monitor: คอลัมน์แพ็กเกจของผู้ใช้ภายนอก (4.13.2)', () => {
+  const names = { pro: 'Pro', trial: 'ทดลอง 7 วัน' }, today = '2026-12-02';
+  const PL = (...x) => JSON.parse(JSON.stringify(PM.packageLabel(...x)));   // วัตถุจาก vm อยู่คนละ realm
+  assert.deepEqual(PL(undefined, names, today), { text: '—', tone: 'none' });
+  assert.deepEqual(PL({ use_package: false }, names, today), { text: '—', tone: 'none' });
+  const pro = PL({ use_package: true, package_code: 'pro', status: 'active', valid_to: '2027-01-02' }, names, today);
+  assert.equal(pro.tone, 'ok'); assert.match(pro.text, /^Pro · ถึง .*2570$/);
+  assert.deepEqual(PL({ use_package: true, package_code: 'trial', status: 'active', valid_to: '2026-12-01' }, names, today), { text: 'ทดลอง 7 วัน · หมดอายุ', tone: 'warn' });
+  assert.deepEqual(PL({ use_package: true, package_code: 'pro', status: 'suspended', valid_to: '2027-01-02' }, names, today), { text: 'Pro · พักสิทธิ์', tone: 'warn' });
+  assert.equal(PL({ use_package: true, package_code: 'x9', status: 'active' }, names, today).text, 'x9');
+  assert.match(PL({ use_package: false, grace_until: '2026-12-20' }, names, today).text, /^บัญชีเดิม · ถึง/);
+  const page = readFileSync(new URL('../docs/pi-monitor.html', import.meta.url), 'utf8');
+  assert.match(page, /<th>ผู้ใช้<\/th><th>แพ็กเกจ<\/th><th>จำนวนครั้ง<\/th>/);
+});
+
 console.log(`\nผ่าน ${n} ข้อ`);
