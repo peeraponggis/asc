@@ -83,6 +83,7 @@ li{margin:2px 0}
 code{background:var(--panel-2);padding:1px 5px;border-radius:4px;font-size:12.5px}
 footer{max-width:1180px;margin:0 auto;padding:0 14px 30px;font-size:12px;color:var(--ink-3)}
 .cropbox { display: flex; gap: 10px; align-items: center; margin-top: 8px; padding: 8px 10px; border: 1px solid #3ddc97; border-radius: 8px; background: rgba(61,220,151,.08); }
+.cropbox[hidden] { display: none; }   /* display:flex ข้างบนทับ hidden → กล่อง "ครอบตัดแล้ว" ค้างหลังกด ↺ ใช้ทั้งภาพ */
 .cropbox canvas { max-width: 160px; max-height: 110px; border: 1px solid var(--line); border-radius: 4px; background: #000; }
 .cropbox #cropMsg { font-size: 13px; line-height: 1.5; }
 /* แท็บหน้า (แผนที่ดาวเทียม / โฉนดที่ดิน) — ลุงพีสั่ง 12 พ.ย. 2569 */
@@ -224,9 +225,12 @@ footer{max-width:1180px;margin:0 auto;padding:0 14px 30px;font-size:12px;color:v
     <div class="row">
       <button class="btn primary" id="bSend" hidden>📤 ส่งเข้าผังหลังคา</button>
       <button class="btn" id="bSave" disabled>💾 บันทึกลงโฟลเดอร์…</button>
-      <button class="btn" id="bDl" disabled>⬇ ดาวน์โหลด 3 ไฟล์</button>
+      <button class="btn" id="bDl" disabled>⬇ ดาวน์โหลด 4 ไฟล์</button>
+      <label class="btn" id="bImport" title="เปิดงานที่บันทึกไว้กลับมาแก้ต่อ — เลือกภาพ + world file (+ ไฟล์ .mapfetch.json ถ้ามี) พร้อมกัน หรือลากไฟล์มาวางบนหน้านี้">📂 นำเข้างานเดิม…
+        <input type="file" id="fImport" multiple accept=".png,.jpg,.jpeg,.pgw,.jgw,.wld,.pngw,.jpgw,.prj,.json,image/png,image/jpeg" style="display:none"></label>
       <button class="btn sm" id="bSelfTest" title="ตรวจสูตรคณิตภายใน">🧪 ตรวจสูตร</button>
     </div>
+    <div class="small">บันทึก/ดาวน์โหลดได้ 4 ไฟล์: ภาพ · world file · .prj (3 ไฟล์นี้นำเข้า ASC ENTERPRISES) · <b>.mapfetch.json</b> (เก็บกรอบครอบตัด จุดอ้างอิง URL ไว้ให้ <b>📂 นำเข้างานเดิม</b> กลับมาแก้ต่อได้ครบ)</div>
     <div id="saveMsg"></div>
     <div class="small" id="cornerOut"></div>
   </div>
@@ -473,7 +477,9 @@ const st = {
   view: { s: 1, ox: 0, oy: 0, fit: 1 },   // s = ซูม · ox,oy = มุมซ้ายบนของภาพที่เห็น (พิกเซลภาพ)
   drag: null,
   pan: null,       // กำลังลากเลื่อนภาพ
+  restored: null,  // งานที่นำเข้า: {u0,v0,w,h} ส่วนของเฟรมที่มีภาพจริง (นอกนั้นพื้นเทา) · null = ภาพเต็ม
 };
+const fullCrop = () => (st.restored ? { ...st.restored } : { u0: 0, v0: 0, w: st.W, h: st.H });
 const $ = (id) => document.getElementById(id);
 const setMsg = (el, kind, html) => { $(el).innerHTML = html ? `<div class="msg ${kind}">${html}</div>` : ''; };
 
@@ -482,7 +488,7 @@ async function useBitmap(bmp, fromTab) {
   st.bmp = bmp; st.W = bmp.width; st.H = bmp.height;
   st.tabCapture = !!fromTab;
   st.crop = { u0: 0, v0: 0, w: st.W, h: st.H };
-  st.sb = null; st.audit = null; st.gcps = [];
+  st.sb = null; st.audit = null; st.gcps = []; st.restored = null;
   $('empty').hidden = true; $('cv').hidden = false;
   fitView(); zoomLabel(); draw(); recompute();
   if (!fromTab) {
@@ -743,7 +749,7 @@ cv.addEventListener('pointerup', () => {
   if (!st.drag) return;
   if (st.tool === 'crop') {
     const r = rectOf(st.drag);
-    st.crop = (r.w >= 20 && r.h >= 20) ? r : { u0: 0, v0: 0, w: st.W, h: st.H };
+    st.crop = (r.w >= 20 && r.h >= 20) ? r : fullCrop();
   }
   st.drag = null; draw(); recompute();
 });
@@ -753,7 +759,7 @@ function rectOf(d) {
   const u1 = Math.min(st.W, Math.round(Math.max(d.x1, d.x2))), v1 = Math.min(st.H, Math.round(Math.max(d.y1, d.y2)));
   return { u0, v0, w: Math.max(1, u1 - u0), h: Math.max(1, v1 - v0) };
 }
-$('bResetCrop').onclick = () => { if (st.bmp) { st.crop = { u0: 0, v0: 0, w: st.W, h: st.H }; draw(); recompute(); } };
+$('bResetCrop').onclick = () => { if (st.bmp) { st.crop = fullCrop(); draw(); recompute(); } };
 $('bZoomFit').onclick = () => { if (st.bmp) { fitView(); draw(); zoomLabel(); } };
 const TOOL_HELP = {
   crop: '✂️ <b>ครอบตัด</b>: ลากกรอบรอบบ้านที่จะออกแบบ (ให้เผื่อรอบ ๆ เล็กน้อย) — ภาพที่ <b>ส่งเข้าผังหลังคา/บันทึก</b> จะเหลือเฉพาะในกรอบเขียว ภาพเล็กลง โหลดเร็ว · ไม่ลาก = ใช้ทั้งภาพ · ↺ ใช้ทั้งภาพ = ยกเลิกกรอบ',
@@ -916,6 +922,9 @@ function recomputeInner() {
   if (!st.bmp) { setMsg('resMsg', 'warn', 'ยังไม่มีภาพ'); return; }
   const c = st.crop;
   $('cropInfo').textContent = `ภาพ ${st.W}×${st.H} px · ครอบตัด ${c.w}×${c.h} px ที่มุม (${c.u0}, ${c.v0})`;
+  const rs = st.restored;                       // งานที่นำเข้า: มีภาพจริงเฉพาะในกรอบที่บันทึกไว้
+  if (rs && (c.u0 < rs.u0 || c.v0 < rs.v0 || c.u0 + c.w > rs.u0 + rs.w || c.v0 + c.h > rs.v0 + rs.h))
+    $('cropInfo').innerHTML += ` <span style="color:var(--warn)">⚠️ กรอบครอบตัดเกินส่วนของภาพที่บันทึกไว้ (${rs.w}×${rs.h} px ที่ (${rs.u0}, ${rs.v0})) — ส่วนที่เกินจะเป็นพื้นเทาในภาพที่บันทึก · กด ↺ ใช้ทั้งภาพ เพื่อกลับไปกรอบเดิม</span>`;
 
   let toLL = null, note = '', extra = [];
   try {
@@ -1118,7 +1127,131 @@ async function cropBlob() {
 function names() {
   const base = ($('fname').value || 'map').trim().replace(/[\\/:*?"<>|]/g, '_').replace(/\.(png|jpe?g)$/i, '');
   const jpg = $('fmt').value === 'jpg';
-  return { img: base + (jpg ? '.jpg' : '.png'), wld: base + (jpg ? '.jgw' : '.pgw'), prj: base + '.prj' };
+  return { img: base + (jpg ? '.jpg' : '.png'), wld: base + (jpg ? '.jgw' : '.pgw'), prj: base + '.prj', side: base + '.mapfetch.json' };
+}
+
+/* =====================================================================
+   ไฟล์งาน .mapfetch.json + นำเข้างานเดิม (ลุงพีสั่ง 3 ธ.ค. 2569)
+   3 ไฟล์เดิม (ภาพ · world file · .prj) ไม่เปลี่ยนเลย — ASC Studio นำเข้าได้เหมือนเดิม
+   ไฟล์ที่ 4 เก็บสิ่งที่ world file ไม่มี: ขนาดเฟรมเต็ม · กรอบครอบตัด · โหมด · URL · สเกลบาร์ · จุดอ้างอิง
+   พิกัดทุกตัวในไฟล์เป็นพิกเซลของ "เฟรมเต็ม" (แบบเดียวกับ st) → ตอนนำเข้าสร้างเฟรมเต็มขึ้นใหม่
+   วางภาพที่ครอบตัดไว้ที่ตำแหน่งเดิม (นอกกรอบเป็นพื้นเทา) → โหมด A ใช้จุดกึ่งกลางเฟรมได้ตรงเดิม
+   ส่วนนี้เป็นฟังก์ชันล้วน (ไม่แตะ DOM) — tests/mapFetcherImport.test.ts ดึงไปทดสอบระหว่าง MFIO:BEGIN/END
+   ===================================================================== */
+/* MFIO:BEGIN */
+const MF_SCHEMA = 'asc-mapfetch/1';
+const MF_IMG_RE = /\.(png|jpe?g)$/i, MF_WF_RE = /\.(pgw|jgw|wld|pngw|jpgw)$/i, MF_SIDE_RE = /\.mapfetch\.json$/i;
+const mfBase = (n) => String(n).replace(MF_SIDE_RE, '').replace(/\.[^.]+$/, '');
+const mfNum = (v) => typeof v === 'number' && Number.isFinite(v);
+
+/* อ่าน world file 6 บรรทัด → [A,D,B,E,C,F] · ผิดรูป = null */
+function mfParseWorldFile(text) {
+  const v = String(text || '').trim().split(/\s+/).map(Number);
+  if (v.length !== 6 || !v.every(Number.isFinite)) return null;
+  if (!(Math.abs(v[0] * v[3] - v[1] * v[2]) > 0)) return null;
+  return v;
+}
+
+/* จับคู่ไฟล์ที่เลือก → ชุดเดียว { img, wld, prj, side } (ค่าเป็นชื่อไฟล์) หรือ { err }
+   เลือกทั้งโฟลเดอร์ที่มีหลายชุด = ให้เลือกชุดเดียว ไม่เดา */
+function mfGroupFiles(names) {
+  const imgs = names.filter((n) => MF_IMG_RE.test(n));
+  if (!imgs.length) return { err: 'ไม่พบไฟล์ภาพ (.png / .jpg) ในไฟล์ที่เลือก — เลือกภาพพร้อม world file ที่บันทึกจาก Map Fetcher' };
+  if (imgs.length > 1) return { err: `เลือกภาพมา ${imgs.length} ภาพ (${imgs.join(', ')}) — นำเข้าได้ทีละชุด เลือกเฉพาะไฟล์ของงานเดียวกัน (ชื่อขึ้นต้นเหมือนกัน)` };
+  const img = imgs[0], base = mfBase(img).toLowerCase();
+  const same = (n) => mfBase(n).toLowerCase() === base;
+  const wfs = names.filter((n) => MF_WF_RE.test(n));
+  const prjs = names.filter((n) => /\.prj$/i.test(n));
+  const sides = names.filter((n) => MF_SIDE_RE.test(n));
+  return {
+    img,
+    wld: wfs.find(same) || (wfs.length === 1 ? wfs[0] : null),
+    prj: prjs.find(same) || (prjs.length === 1 ? prjs[0] : null),
+    side: sides.find(same) || (sides.length === 1 ? sides[0] : null),
+    other: names.filter((n) => n !== img && !MF_WF_RE.test(n) && !/\.prj$/i.test(n) && !MF_SIDE_RE.test(n)),
+  };
+}
+
+/* สร้างเนื้อไฟล์ .mapfetch.json จากสถานะปัจจุบัน */
+function mfBuildSidecar(s) {
+  return {
+    schema: MF_SCHEMA,
+    note: 'ไฟล์งานของ Map Fetcher — ใช้ปุ่ม "📂 นำเข้างานเดิม" เปิดกลับมาแก้ต่อ (ASC ENTERPRISES ไม่ต้องใช้ไฟล์นี้)',
+    savedAt: s.savedAt,
+    image: { name: s.imgName, w: s.crop.w, h: s.crop.h },
+    frame: { w: s.W, h: s.H, tabCapture: !!s.tabCapture },
+    crop: { u0: s.crop.u0, v0: s.crop.v0, w: s.crop.w, h: s.crop.h },
+    mode: s.mode === 'A' ? 'A' : 'B',
+    url: s.url || '',
+    scaleBar: s.sb ? { x1: s.sb.x1, y1: s.sb.y1, x2: s.sb.x2, y2: s.sb.y2, value: s.sbVal, unit: s.sbUnit } : null,
+    audit: { text: s.auditText || '', auto: !!s.auditAuto },
+    gcps: s.gcps.map((g) => ({ u: g.u, v: g.v, lat: g.lat, lng: g.lng })),
+    worldFile: s.wf,
+  };
+}
+
+/* อ่าน + ตรวจไฟล์ .mapfetch.json → { side } หรือ { err } (ห้ามเชื่อค่าในไฟล์โดยไม่ตรวจ) */
+function mfParseSidecar(text) {
+  let j;
+  try { j = JSON.parse(String(text).replace(/^﻿/, '')); } catch { return { err: 'ไฟล์ .mapfetch.json เสีย (อ่าน JSON ไม่ได้)' }; }
+  if (!j || j.schema !== MF_SCHEMA) return { err: 'ไฟล์ .json นี้ไม่ใช่ไฟล์งานของ Map Fetcher' };
+  const f = j.frame || {}, c = j.crop || {}, im = j.image || {};
+  if (![f.w, f.h, c.u0, c.v0, c.w, c.h, im.w, im.h].every(mfNum) || f.w < 1 || f.h < 1 || c.w < 1 || c.h < 1
+    || c.u0 < 0 || c.v0 < 0 || c.u0 + c.w > f.w || c.v0 + c.h > f.h)
+    return { err: 'ไฟล์ .mapfetch.json มีขนาดภาพ/กรอบครอบตัดผิดรูป' };
+  const gcps = (Array.isArray(j.gcps) ? j.gcps : []).filter((g) => g && mfNum(g.u) && mfNum(g.v)).map((g) => {
+    const ok = mfNum(g.lat) && mfNum(g.lng) && Math.abs(g.lat) <= 90 && Math.abs(g.lng) <= 180;
+    return { u: g.u, v: g.v, lat: ok ? g.lat : null, lng: ok ? g.lng : null };
+  });
+  const sb = j.scaleBar && [j.scaleBar.x1, j.scaleBar.y1, j.scaleBar.x2, j.scaleBar.y2].every(mfNum) ? j.scaleBar : null;
+  return {
+    side: {
+      image: { name: String(im.name || ''), w: im.w, h: im.h },
+      frame: { w: f.w, h: f.h, tabCapture: !!f.tabCapture },
+      crop: { u0: c.u0, v0: c.v0, w: c.w, h: c.h },
+      mode: j.mode === 'A' ? 'A' : 'B',
+      url: typeof j.url === 'string' ? j.url : '',
+      sb: sb ? { x1: sb.x1, y1: sb.y1, x2: sb.x2, y2: sb.y2 } : null,
+      sbVal: sb && mfNum(sb.value) ? sb.value : null,
+      sbUnit: sb && mfNum(sb.unit) ? sb.unit : null,
+      auditText: j.audit && typeof j.audit.text === 'string' ? j.audit.text : '',
+      auditAuto: j.audit ? !!j.audit.auto : true,
+      gcps,
+      worldFile: Array.isArray(j.worldFile) && j.worldFile.length === 6 && j.worldFile.every(mfNum) ? j.worldFile : null,
+      savedAt: typeof j.savedAt === 'string' ? j.savedAt : '',
+    },
+  };
+}
+
+/* world file → จุดอ้างอิง 4 จุดที่กึ่งกลางพิกเซลมุมภาพ (งานเก่าที่ไม่มี .mapfetch.json)
+   world file ให้พิกัดของ "กึ่งกลางพิกเซล (col,row)" = C + A·col + B·row → บนภาพ = (col+0.5, row+0.5) */
+function mfCornersFromWorldFile(wf, w, h) {
+  const [A, D, B, E, C, F] = wf;
+  return [[0, 0], [w - 1, 0], [w - 1, h - 1], [0, h - 1]].map(([col, row]) => ({
+    u: col + 0.5, v: row + 0.5, lng: C + A * col + B * row, lat: F + D * col + E * row,
+  }));
+}
+
+/* ระยะคลาดมากสุด (เมตรโดยประมาณ) ระหว่าง world file 2 ชุดที่มุมภาพ w×h — ใช้ตรวจว่านำเข้าแล้วได้ผลเดิม */
+function mfWorldFileDiffM(a, b, w, h) {
+  let worst = 0;
+  for (const [col, row] of [[0, 0], [w - 1, 0], [w - 1, h - 1], [0, h - 1]]) {
+    const dLng = (a[0] - b[0]) * col + (a[2] - b[2]) * row + (a[4] - b[4]);
+    const dLat = (a[1] - b[1]) * col + (a[3] - b[3]) * row + (a[5] - b[5]);
+    const lat = a[5] * Math.PI / 180;
+    worst = Math.max(worst, Math.hypot(dLng * 111320 * Math.cos(lat), dLat * 110574));
+  }
+  return worst;
+}
+/* MFIO:END */
+
+function sidecarText(imgName) {
+  return JSON.stringify(mfBuildSidecar({
+    savedAt: new Date().toISOString(), imgName, W: st.W, H: st.H, tabCapture: st.tabCapture, crop: st.crop,
+    mode: st.mode, url: $('mUrl').value.trim(), sb: st.sb, sbVal: +$('sbVal').value, sbUnit: +$('sbUnit').value,
+    auditText: $('auditLL').value, auditAuto: st.auditAuto, gcps: st.gcps,
+    wf: [RESULT.A, RESULT.D, RESULT.B, RESULT.E, RESULT.C, RESULT.F],
+  }), null, 1);
 }
 
 $('bSave').onclick = async () => {
@@ -1137,7 +1270,8 @@ $('bSave').onclick = async () => {
     await write(n.img, await cropBlob());
     await write(n.wld, worldFileText(RESULT));
     await write(n.prj, PRJ);
-    setMsg('saveMsg', 'ok', `บันทึกแล้วใน <b>${dir.name}</b>: ${n.img} · ${n.wld} · ${n.prj}<br>` +
+    await write(n.side, sidecarText(n.img));
+    setMsg('saveMsg', 'ok', `บันทึกแล้วใน <b>${dir.name}</b>: ${n.img} · ${n.wld} · ${n.prj} · ${n.side}<br>` +
       'นำเข้าที่ ASC ENTERPRISES → ผังหลังคา → นำเข้า → <b>ภาพถ่ายทางอากาศ (orthophoto)</b> เลือกทั้ง 3 ไฟล์');
   } catch (e) {
     if (e && e.name === 'AbortError') { setMsg('saveMsg', 'warn', 'ยกเลิกการบันทึก'); return; }
@@ -1154,8 +1288,112 @@ $('bDl').onclick = async () => {
   dl(await cropBlob(), n.img);
   dl(new Blob([worldFileText(RESULT)], { type: 'text/plain' }), n.wld);
   dl(new Blob([PRJ], { type: 'text/plain' }), n.prj);
-  setMsg('saveMsg', 'ok', `ดาวน์โหลด 3 ไฟล์แล้ว (Chrome อาจถามว่าอนุญาตดาวน์โหลดหลายไฟล์หรือไม่) — ${n.img} · ${n.wld} · ${n.prj}`);
+  dl(new Blob([sidecarText(n.img)], { type: 'application/json' }), n.side);
+  setMsg('saveMsg', 'ok', `ดาวน์โหลด 4 ไฟล์แล้ว (Chrome อาจถามว่าอนุญาตดาวน์โหลดหลายไฟล์หรือไม่) — ${n.img} · ${n.wld} · ${n.prj} · ${n.side}<br>` +
+    'นำเข้า ASC ENTERPRISES ใช้ 3 ไฟล์แรก · ไฟล์ .mapfetch.json ใช้กับปุ่ม <b>📂 นำเข้างานเดิม</b> เพื่อกลับมาแก้ต่อ');
 };
+
+/* ---------------- 📂 นำเข้างานเดิม (เปิดชุดไฟล์ที่บันทึกไว้กลับมาแก้ต่อ) ---------------- */
+const mfReadText = (f) => f.text();
+async function importSet(fileList) {
+  const files = [...fileList];
+  if (!files.length) return;
+  const g = mfGroupFiles(files.map((f) => f.name));
+  if (g.err) { setMsg('saveMsg', 'err', 'นำเข้าไม่สำเร็จ: ' + g.err); return; }
+  const byName = (n) => files.find((f) => f.name === n);
+  try {
+    let bmp;
+    try { bmp = await createImageBitmap(byName(g.img)); }
+    catch { throw new Error(`อ่านไฟล์ภาพ ${g.img} ไม่ได้ (ไฟล์เสียหรือไม่ใช่ภาพ PNG/JPEG)`); }
+    const notes = [], warns = [];
+    let wf = null;
+    if (g.wld) {
+      wf = mfParseWorldFile(await mfReadText(byName(g.wld)));
+      if (!wf) warns.push(`อ่าน world file ${g.wld} ไม่ได้ (ต้องเป็นตัวเลข 6 บรรทัด)`);
+    }
+    if (g.prj && wf) {
+      const prj = await mfReadText(byName(g.prj));
+      if (!/WGS[_ ]?(19)?84/i.test(prj)) { warns.push(`${g.prj} ไม่ใช่ WGS84 — ไม่ใช้พิกัดจาก world file`); wf = null; }
+    }
+    let side = null;
+    if (g.side) {
+      const r = mfParseSidecar(await mfReadText(byName(g.side)));
+      if (r.err) warns.push(r.err + ' — ใช้ world file แทน');
+      else if (r.side.image.w !== bmp.width || r.side.image.h !== bmp.height)
+        warns.push(`ภาพ ${bmp.width}×${bmp.height} px ไม่ตรงกับที่ ${g.side} บันทึกไว้ (${r.side.image.w}×${r.side.image.h} px) — ภาพถูกแก้/ย่อนอกโปรแกรม จึงใช้ world file แทน`);
+      else side = r.side;
+    }
+    if (g.other.length) notes.push('ข้ามไฟล์ที่ไม่เกี่ยวข้อง: ' + g.other.join(', '));
+    const base = mfBase(g.img);
+    $('fname').value = base;
+    $('fmt').value = /\.jpe?g$/i.test(g.img) ? 'jpg' : 'png';
+
+    if (side) {
+      // สร้างเฟรมเต็มขึ้นใหม่ — วางภาพที่บันทึกไว้ที่ตำแหน่งกรอบครอบตัดเดิม นอกกรอบเป็นพื้นเทา
+      const c = side.crop, full = !c.u0 && !c.v0 && c.w === side.frame.w && c.h === side.frame.h;
+      let frame = bmp;
+      if (!full) {
+        const cn = document.createElement('canvas'); cn.width = side.frame.w; cn.height = side.frame.h;
+        const g2 = cn.getContext('2d');
+        g2.fillStyle = '#6b7075'; g2.fillRect(0, 0, cn.width, cn.height);
+        g2.drawImage(bmp, c.u0, c.v0);
+        frame = await createImageBitmap(cn);
+      }
+      st.bmp = frame; st.W = frame.width; st.H = frame.height;
+      st.tabCapture = side.frame.tabCapture;
+      st.crop = { ...c };
+      st.restored = full ? null : { ...c };
+      st.sb = side.sb; st.gcps = side.gcps.map((p) => ({ ...p }));
+      st.auditAuto = side.auditAuto;
+      $('mUrl').value = side.url;
+      if (side.sbVal != null) $('sbVal').value = side.sbVal;
+      if (side.sbUnit != null && [...$('sbUnit').options].some((o) => +o.value === side.sbUnit)) $('sbUnit').value = String(side.sbUnit);
+      $('auditLL').value = side.auditText;
+      $('empty').hidden = true; $('cv').hidden = false;
+      showUrlMsg(); renderGcps();
+      fitView(); zoomLabel();
+      setMode(side.mode);                       // วาด + คำนวณใหม่
+      const set = [g.img, g.wld, g.prj, g.side].filter(Boolean).join(' · ');
+      notes.unshift(`เปิดงานเดิมครบ: โหมด ${side.mode} · จุดอ้างอิง ${st.gcps.length} จุด · กรอบครอบตัด ${c.w}×${c.h} px${side.sb ? ' · สเกลบาร์' : ''}${side.url ? ' · URL' : ''}`);
+      if (!full) notes.push('ส่วนนอกกรอบครอบตัดไม่ได้บันทึกไว้ (แสดงเป็นพื้นเทา) — ย่อกรอบ/ย้ายจุด/เพิ่มจุดได้ · ขยายกรอบเกินภาพเดิม ส่วนที่เกินจะเป็นพื้นเทา');
+      if (!RESULT) warns.push('คำนวณพิกัดจากข้อมูลที่บันทึกไว้ไม่ได้ — ดูข้อความในขั้น 3');
+      else if (wf) {
+        const d = mfWorldFileDiffM(wf, [RESULT.A, RESULT.D, RESULT.B, RESULT.E, RESULT.C, RESULT.F], bmp.width, bmp.height);
+        if (d > 0.05) warns.push(`พิกัดที่คำนวณใหม่ต่างจาก world file ที่บันทึกไว้ ${d.toFixed(2)} ม. — world file อาจถูกแก้นอกโปรแกรม ตรวจจุดอ้างอิงก่อนบันทึกทับ`);
+        else notes.push(`ตรวจแล้ว: พิกัดที่คำนวณใหม่ตรงกับ world file เดิม (ต่าง ${(d * 1000).toFixed(1)} มม.)`);
+      }
+      setMsg('capMsg', 'ok', `นำเข้างานเดิม: ${set}`);
+    } else {
+      await useBitmap(bmp, false);              // ล้างสถานะเดิม · โหมด B
+      st.restored = null;
+      setMsg('capMsg', 'ok', `นำเข้างานเดิม: ${[g.img, g.wld, g.prj].filter(Boolean).join(' · ')}`);
+      if (wf) {
+        st.gcps = mfCornersFromWorldFile(wf, bmp.width, bmp.height);
+        renderGcps(); draw(); recompute();
+        notes.unshift('เปิดภาพ + พิกัดจาก world file แล้ว (โหมด B · จุดอ้างอิง 4 จุดที่มุมภาพ)');
+        warns.push((g.side ? `ใช้ ${g.side} ไม่ได้` : 'ไม่มีไฟล์ .mapfetch.json (งานที่บันทึกก่อนมีปุ่มนี้)') + ' — <b>กู้คืนไม่ได้:</b> กรอบครอบตัดเดิม (ภาพที่บันทึกคือส่วนที่ครอบแล้ว) · URL/สเกลบาร์ของโหมด A · จุดอ้างอิงที่ปักไว้เดิม<br>' +
+          'จุด 4 มุมคำนวณจาก world file ไม่ใช่จุดที่วัดจริง — RMSE ที่เห็นจึงไม่บอกความแม่นของภาพ · ปักจุดจริงเพิ่ม หรือลบจุดมุมออกแล้วปักใหม่ได้');
+      } else {
+        warns.push(g.wld ? 'ใช้พิกัดจาก world file ไม่ได้ — เปิดภาพอย่างเดียว ต้องปักจุดอ้างอิงใหม่ (โหมด B)'
+          : 'ไม่มี world file (.pgw/.jgw) — เปิดภาพอย่างเดียว ต้องปักจุดอ้างอิงใหม่ (โหมด B) · เลือกภาพพร้อม world file ของภาพเดียวกันเพื่อได้พิกัดเดิม');
+      }
+    }
+    setMsg('saveMsg', warns.length ? 'warn' : 'ok', [...notes, ...warns.map((w) => '⚠️ ' + w)].join('<br>'));
+  } catch (e) {
+    setMsg('saveMsg', 'err', 'นำเข้าไม่สำเร็จ: ' + (e && e.message ? e.message : e));
+  }
+}
+$('fImport').onchange = async (e) => { await importSet(e.target.files); e.target.value = ''; };
+/* ลากไฟล์มาวางบนแท็บแผนที่ได้ (ทั้งชุด) */
+$('mapPage').addEventListener('dragover', (e) => { if (e.dataTransfer && [...e.dataTransfer.types].includes('Files')) e.preventDefault(); });
+$('mapPage').addEventListener('drop', async (e) => {
+  if (!e.dataTransfer || !e.dataTransfer.files.length) return;
+  e.preventDefault();
+  const fs = [...e.dataTransfer.files];
+  // ภาพเดี่ยวไม่มีไฟล์อื่น = ใช้แบบ "เลือกไฟล์ภาพ" เดิม · มีไฟล์ประกอบ = นำเข้างานเดิม
+  if (fs.length === 1 && fs[0].type.startsWith('image/')) { await useBitmap(await createImageBitmap(fs[0]), false); return; }
+  await importSet(fs);
+});
 
 /* ---------------- ส่งตรงเข้าแอป (เมื่อฝังเป็นเมนูในแอป) ---------------- */
 // ฝังอยู่ใน iframe ของแอป → ส่งภาพ + world file ให้หน้าผังหลังคาเลย ไม่ต้องบันทึกไฟล์แล้วนำเข้าซ้ำ
