@@ -1,20 +1,20 @@
 {
  "app": "ASC Studio",
- "version": "0.237.2",
- "published": "2026-12-03",
+ "version": "0.237.3",
+ "published": "2026-12-04",
  "notes": [
-  "อัปเดตเดสก์ท็อปไม่ล้างข้อมูลเครื่องอีก: เดิมชุดอัปเดตมีไฟล์ใน server/data (voice_fix/voice_vocab) ทำให้ทุกครั้งที่อัปเดต server\\data ถูกแทนทั้งโฟลเดอร์ (ค่าตั้งบริษัท/วิศวกร ลิงก์ ASC Cloud เลขเอกสาร lifecycle.log …"
+  "รวมหน้ารายงานที่มีแค่ไม่กี่บรรทัดเข้ากับหน้าก่อน — กราฟ/ภาพล้นนิดเดียวย่อให้พอดีหน้าแทนหน้า (ต่อ) · ภาคผนวก ค คู่มือ O&M วางหัวข้อบนแผ่นแบบแผ่นแรก · ตารางที่แบ่งข้ามหน้าคงความกว้างคอลัมน์ (ใบคำนวณทีละขั้นไม่ล้นขอบล่าง)"
  ],
  "requirements": "5f5cf1c500ceec77",
  "package": {
-  "file": "ascs-app-0.237.2.bin",
-  "size": 25817829,
-  "sha256": "b615eafc7a0d24beafb859b242a2b62c39349385a23926a8d24328331624c7f5"
+  "file": "ascs-app-0.237.3.bin",
+  "size": 25818886,
+  "sha256": "780e86b79fa7a99bd39917a1f0edd4363d70ba2682fd71eb3d4c580affa6cd13"
  },
  "setup": {
-  "file": "ascs-setup-0.237.2.bin",
-  "size": 59064881,
-  "sha256": "ddb7c4a157b315c7888430bc596b78b5f09fefb8948767d249584d8a49ccd31a",
-  "name": "ASC-Studio-Setup-0.237.2.exe"
+  "file": "ascs-setup-0.237.3.bin",
+  "size": 59067441,
+  "sha256": "9eaaad00ac0bc462fe0ebcc2580570fc5be1f32fe3c6daf8e2fd0faa75866375",
+  "name": "ASC-Studio-Setup-0.237.3.exe"
  }
 }
