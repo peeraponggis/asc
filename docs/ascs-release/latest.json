@@ -1,20 +1,20 @@
 {
  "app": "ASC Studio",
- "version": "0.237.0",
+ "version": "0.237.1",
  "published": "2026-12-03",
  "notes": [
-  "ภาพแชร์: เลือกใช้/ไม่ใช้ทีละภาพ · ลบภาพ (คืนได้) · จำค่าไว้ครั้งหน้า"
+  "รายงาน PM / คู่มือ O&M: ปก PDF ขึ้นชื่อคีย์ดิบ (rp.cover.to) และการ์ดตัวอย่างขึ้น rp.cover.pm/om — เพิ่มคำแปล 3 ภาษา + เทสต์ตรวจชื่อปกทุกชุดรายงาน"
  ],
  "requirements": "5f5cf1c500ceec77",
  "package": {
-  "file": "ascs-app-0.237.0.bin",
-  "size": 25816498,
-  "sha256": "676c8d416230ea8db5f8846878f7b4d8c93caae83551578fbb4f0fd0a8fd06ee"
+  "file": "ascs-app-0.237.1.bin",
+  "size": 25816734,
+  "sha256": "a894e96eee5e518d225acc25ae315395f97f9abbad5af38064b3e4e9629ef18e"
  },
  "setup": {
-  "file": "ascs-setup-0.237.0.bin",
-  "size": 59061809,
-  "sha256": "4915d5cfbda09dbbc8ccaff5ffc22deba4c347a9f7569e068aa37d58bbf76545",
-  "name": "ASC-Studio-Setup-0.237.0.exe"
+  "file": "ascs-setup-0.237.1.bin",
+  "size": 59062833,
+  "sha256": "fbe7afc67de8922689362e42a61df614c090b82b090295ca81a39ba3954fcbd0",
+  "name": "ASC-Studio-Setup-0.237.1.exe"
  }
 }
