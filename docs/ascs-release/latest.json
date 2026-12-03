@@ -1,20 +1,20 @@
 {
  "app": "ASC Studio",
- "version": "0.237.1",
+ "version": "0.237.2",
  "published": "2026-12-03",
  "notes": [
-  "รายงาน PM / คู่มือ O&M: ปก PDF ขึ้นชื่อคีย์ดิบ (rp.cover.to) และการ์ดตัวอย่างขึ้น rp.cover.pm/om — เพิ่มคำแปล 3 ภาษา + เทสต์ตรวจชื่อปกทุกชุดรายงาน"
+  "อัปเดตเดสก์ท็อปไม่ล้างข้อมูลเครื่องอีก: เดิมชุดอัปเดตมีไฟล์ใน server/data (voice_fix/voice_vocab) ทำให้ทุกครั้งที่อัปเดต server\\data ถูกแทนทั้งโฟลเดอร์ (ค่าตั้งบริษัท/วิศวกร ลิงก์ ASC Cloud เลขเอกสาร lifecycle.log …"
  ],
  "requirements": "5f5cf1c500ceec77",
  "package": {
-  "file": "ascs-app-0.237.1.bin",
-  "size": 25816734,
-  "sha256": "a894e96eee5e518d225acc25ae315395f97f9abbad5af38064b3e4e9629ef18e"
+  "file": "ascs-app-0.237.2.bin",
+  "size": 25817829,
+  "sha256": "b615eafc7a0d24beafb859b242a2b62c39349385a23926a8d24328331624c7f5"
  },
  "setup": {
-  "file": "ascs-setup-0.237.1.bin",
-  "size": 59062833,
-  "sha256": "fbe7afc67de8922689362e42a61df614c090b82b090295ca81a39ba3954fcbd0",
-  "name": "ASC-Studio-Setup-0.237.1.exe"
+  "file": "ascs-setup-0.237.2.bin",
+  "size": 59064881,
+  "sha256": "ddb7c4a157b315c7888430bc596b78b5f09fefb8948767d249584d8a49ccd31a",
+  "name": "ASC-Studio-Setup-0.237.2.exe"
  }
 }
