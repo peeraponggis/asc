@@ -1,20 +1,20 @@
 {
  "app": "ASC Studio",
- "version": "0.236.1",
+ "version": "0.237.0",
  "published": "2026-12-03",
  "notes": [
-  "เซิร์ฟเวอร์บันทึกการเปิด/ปิดลง server/data/logs/lifecycle.log: เริ่ม (โปรเซสแม่ · รุ่น) · ใครเรียกออกจากโปรแกรม · ปิดเพื่ออัปเดต · สัญญาณปิด · รอบก่อนถูกปิดจากภายนอก — ใช้หาสาเหตุเซิร์ฟเวอร์เดสก์ท็อปหยุดเอง"
+  "ภาพแชร์: เลือกใช้/ไม่ใช้ทีละภาพ · ลบภาพ (คืนได้) · จำค่าไว้ครั้งหน้า"
  ],
  "requirements": "5f5cf1c500ceec77",
  "package": {
-  "file": "ascs-app-0.236.1.bin",
-  "size": 25813504,
-  "sha256": "320d22080d9f3be1959f00aca1730e2a5675db60e1f02fb285c22a005c025f50"
+  "file": "ascs-app-0.237.0.bin",
+  "size": 25816498,
+  "sha256": "676c8d416230ea8db5f8846878f7b4d8c93caae83551578fbb4f0fd0a8fd06ee"
  },
  "setup": {
-  "file": "ascs-setup-0.236.1.bin",
-  "size": 59053105,
-  "sha256": "86e7706984807b2c9440d3578dfbba18e26ba49e45d588d4d2a9041305de93ec",
-  "name": "ASC-Studio-Setup-0.236.1.exe"
+  "file": "ascs-setup-0.237.0.bin",
+  "size": 59061809,
+  "sha256": "4915d5cfbda09dbbc8ccaff5ffc22deba4c347a9f7569e068aa37d58bbf76545",
+  "name": "ASC-Studio-Setup-0.237.0.exe"
  }
 }
