@@ -1,20 +1,20 @@
 {
  "app": "ASC Studio",
- "version": "0.243.0",
+ "version": "0.244.0",
  "published": "2026-12-06",
  "notes": [
-  "รายการวัสดุ: คอลัมน์รหัสคลัง Pi_BoQ + ชื่อในคลัง + ชื่อหมวดย่อยไทย (เอกสารและ xlsx) · รหัสเป็นรหัส ASCA เรียงในหมวดย่อย · นำเข้าคลัง Pi BoQ เพิ่มหมวด A B G I K (451 รายการ) · …"
+  "รายการวัสดุ: ปุ่มตรวจรหัสคลัง Pi_BoQ ให้คนยืนยันรหัสต่อรายการ (งานนี้/ทุกงานสเปกเดียวกัน/ทุกงานทุกสเปก) · รหัสที่โปรแกรมเสนอ = รอตรวจ · xlsx คอลัมน์สถานะจับคู่ (ตรวจแล้ว/รอตรวจ)"
  ],
  "requirements": "5f5cf1c500ceec77",
  "package": {
-  "file": "ascs-app-0.243.0.bin",
-  "size": 25847727,
-  "sha256": "91fb3c65260b72718e632d38e60891560e78ae73d67f010c085bd83cec68c444"
+  "file": "ascs-app-0.244.0.bin",
+  "size": 25851839,
+  "sha256": "4e5da5eacbcf119d623a17e2c41f6fd6e9276cfbc2670e75c7ff206714b9ebaf"
  },
  "setup": {
-  "file": "ascs-setup-0.243.0.bin",
-  "size": 59146801,
-  "sha256": "415a89bb0dcc8a6d42fa22f880c6903d88b5c806d2132c5a49141c0b1c086083",
-  "name": "ASC-Studio-Setup-0.243.0.exe"
+  "file": "ascs-setup-0.244.0.bin",
+  "size": 59157553,
+  "sha256": "6e3d39c8aa670481dd06a2e2deac81b5eebc28d16b748b6c5ac6b21788cccb09",
+  "name": "ASC-Studio-Setup-0.244.0.exe"
  }
 }
