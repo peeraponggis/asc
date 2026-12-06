@@ -523,7 +523,9 @@
     /* ทะเบียนโปรแกรมอื่นของลุงพีบนโดเมนเดียวกัน (peeraponggis.github.io) ที่โหลดไฟล์นี้เพื่อรายงาน Pi monitor
        เพิ่มโปรแกรม = หนึ่งบรรทัดที่นี่ + หนึ่งบรรทัดใน supabase/presence-apps.sql (ลุงพีสั่ง 2 พ.ย. 2569) */
     const PRESENCE_APPS = [
-        { path: '/aisolar2/project_plan', app: 'PLAN', base: 'Project Plan' }
+        { path: '/aisolar2/project_plan', app: 'PLAN', base: 'Project Plan' },
+        // Survey ย้ายมา aisolar.dev/survey/ (4.15.0) · นับเป็นหน้าหนึ่งของ ASC Enterprise (app ASCS มีอยู่แล้ว ไม่ต้องรัน SQL)
+        { path: '/survey/', app: 'ASCS', base: 'Survey' }
     ];
 
     /* โปรแกรม + ชื่อหน้า จากที่อยู่หน้าเว็บ (หน้าที่ต้องการละเอียดกว่านี้เรียก AscCloud.presence()/presencePage()) */
