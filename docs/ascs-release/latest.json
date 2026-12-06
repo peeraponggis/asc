@@ -1,20 +1,20 @@
 {
  "app": "ASC Studio",
- "version": "0.246.0",
+ "version": "0.247.0",
  "published": "2026-12-06",
  "notes": [
-  "ภาพ 3D อาคารสร้างใหม่ ผนังโล่ง/ครึ่ง/เต็ม + เสาถึงโครงหลังคา + ประตู/บานเกล็ด · INV 1/INV 2/OPT/BAT/EV ตรงกันทุกหน้า (หน้าสเปก แถบเครื่องมือ BOM DB2) · สีอินเวอร์เตอร์แยกเครื่อง เลือกได้ · …"
+  "แบบบันไดเซอร์วิส (แบบก่อสร้างแผ่น 20 + รายงานวิศวกรรม) · ปุ่มหลังคาโปร่งแยกจากผนังโปร่ง · ปุ่มซ่อน/แสดงแผนที่ดาวเทียม · เสากลางอัตโนมัติเมื่อช่วงพาดเกิน 24/30 ม. · ส่งออกทั้งหมดมีไฟล์ PVsyst 8 (ฉาก 3D .dae · …"
  ],
  "requirements": "5f5cf1c500ceec77",
  "package": {
-  "file": "ascs-app-0.246.0.bin",
-  "size": 25877169,
-  "sha256": "01968ac300eb0bb2ce0a6088847daf3c0299e1c43032ffd340fa1cfe8eb9a3c7"
+  "file": "ascs-app-0.247.0.bin",
+  "size": 25896794,
+  "sha256": "3ab3e2d4ae3c81ddbd0f9178e70eb8e0086640d0319173668f25cf3c0e11a045"
  },
  "setup": {
-  "file": "ascs-setup-0.246.0.bin",
-  "size": 59229745,
-  "sha256": "51ac733bc88032141cb16dee9b3ba40a2c15e80061cc51998fd4cd2c15710c3f",
-  "name": "ASC-Studio-Setup-0.246.0.exe"
+  "file": "ascs-setup-0.247.0.bin",
+  "size": 59285041,
+  "sha256": "7911fb8ea4c5a5943ab4ddb46b754af33d3020f003877bbff9afd83e096adbfc",
+  "name": "ASC-Studio-Setup-0.247.0.exe"
  }
 }
