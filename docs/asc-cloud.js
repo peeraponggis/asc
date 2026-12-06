@@ -147,6 +147,24 @@
 
     function fail(e) { const err = new Error(humanError(e)); err.original = e; return err; }
 
+    /* ── กันปุ่มเข้าสู่ระบบหมุนค้าง (4.13.4 · ลุงพีสั่ง 5 ธ.ค. 2569) ──
+       เคยเจอ: เซิร์ฟเวอร์ตอบปกติ แต่ในเบราว์เซอร์ของผู้ใช้คำขอค้างไม่กลับมา (แท็บ aisolar.dev อื่นถือกุญแจเซสชันไว้ ·
+       ไฟล์เก่าในแคช · ส่วนขยายเบราว์เซอร์) → ปุ่มหมุน "กำลังเข้าสู่ระบบ..." ไม่จบ ไม่มีข้อความบอก
+       ครบเวลาแล้วยังไม่ได้คำตอบ = แจ้งสาเหตุที่เป็นไปได้ + วิธีแก้ แทนการรอไม่มีที่สิ้นสุด */
+    const SLOW_MSG = 'เชื่อมต่อนานผิดปกติ ({s} วินาที) — ปิดแท็บ aisolar.dev อื่นที่เปิดค้างไว้ แล้วกด Ctrl+F5 โหลดหน้าใหม่ ' +
+                     'ถ้ายังไม่ได้ ลองหน้าต่างไม่ระบุตัวตน (Ctrl+Shift+N) หรือปิดส่วนขยายเบราว์เซอร์ชั่วคราว';
+    function within(promise, ms) {
+        let t;
+        const slow = new Promise((_, reject) => {
+            t = setTimeout(() => { const e = new Error(SLOW_MSG.replace('{s}', Math.round(ms / 1000))); e.timeout = true; reject(e); }, ms);
+        });
+        return Promise.race([promise, slow]).finally(() => clearTimeout(t));
+    }
+    /* ขั้นเสริมหลังล็อกอิน (สวิตช์ปรับปรุง · สถานะสิทธิ์ · เมนูเสริม) ค้าง = ข้ามไป ไม่ขวางการเข้าใช้ (เหมือนอ่านไม่สำเร็จ) */
+    function soft(promise, ms, fallback) {
+        return within(promise, ms).catch(e => { if (e && e.timeout) { console.warn('ข้ามขั้นที่ค้าง', ms, 'ms'); return fallback; } throw e; });
+    }
+
     /* ── เซสชันหมดอายุระหว่างเปิดหน้าค้าง (1 พ.ย. 2569) ──
        เบราว์เซอร์พักแท็บที่เปิดทิ้งไว้ ตัวต่ออายุอัตโนมัติของ supabase-js จึงไม่ได้ทำงาน
        หน้าจอยังโชว์ผู้ดูแลระบบ แต่คำขอถูกส่งแบบไม่มีบัญชี → RLS ปฏิเสธ ขึ้น "ไม่มีสิทธิ์" ทั้งที่มีสิทธิ์
@@ -323,7 +341,7 @@
         // สิทธิ์เมนูแอปเสริม (supabase/menu-access.sql) · ยังไม่รัน SQL = ไม่มีเมนูเพิ่ม ไม่ล้ม
         let menus = [];
         try {
-            const { data: um } = await sb.from('user_menus').select('menus').eq('user_id', user.id).maybeSingle();
+            const { data: um } = await soft(sb.from('user_menus').select('menus').eq('user_id', user.id).maybeSingle(), 8000, {});
             menus = (um && Array.isArray(um.menus)) ? um.menus : [];
         } catch (e) { console.warn('อ่านสิทธิ์เมนูไม่สำเร็จ', e); }
         _profile = {
@@ -336,7 +354,7 @@
             loginAt  : Date.now()
         };
         await maintenanceGate(_profile, !!error);   // อ่านโปรไฟล์ไม่สำเร็จ = ไม่บล็อก (กันล็อกผู้ดูแลทิ้งเพราะอ่านสิทธิ์ไม่ได้)
-        if (!error) { _profile.access = await fetchAccess(); accessGate(_profile.access); accessWatch(); }
+        if (!error) { _profile.access = await soft(fetchAccess(), 10000, null); accessGate(_profile.access); accessWatch(); }
         return _profile;
     }
 
@@ -490,7 +508,7 @@
 
     async function maintenanceGate(p, profileFailed) {
         if (!p || profileFailed) return;
-        const cfg = await maintConfig();
+        const cfg = await soft(maintConfig(), 8000, null);
         if (cfg && cfg.on && !maintExempt(cfg, p)) maintShow(cfg);
     }
 
@@ -653,12 +671,12 @@
         async signIn(email, password, remember) {
             need();
             if (remember !== undefined) this.setRemember(remember);
-            const { data, error } = await sb.auth.signInWithPassword({
+            const { data, error } = await within(sb.auth.signInWithPassword({
                 email: String(email || '').trim().toLowerCase(),
                 password: String(password || '')
-            });
+            }), 20000);
             if (error) throw fail(error);
-            return await loadProfile(data.user);
+            return await within(loadProfile(data.user), 25000);
         },
 
         async signOut() {

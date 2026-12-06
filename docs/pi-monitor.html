@@ -25,7 +25,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600&display=swap" rel="stylesheet">
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.58.0/dist/umd/supabase.js"></script>
 <script src="supabase-config.js?v=4.12.0"></script>
-<script src="asc-cloud.js?v=4.12.0"></script>
+<script src="asc-cloud.js?v=4.13.4"></script>
 <script src="asc-pimonitor.js?v=4.13.2"></script>
 <style>
   :root { --bg:var(--panel2, #f1f5f9); --card:var(--panel, #fff); --ink:var(--ink, #0f172a); --mute:var(--ink2, #64748b); --line:var(--line, #e2e8f0); --brand:var(--ok, #0f766e);
@@ -279,7 +279,7 @@
 
     async function start() {
         gate('กำลังโหลดส่วนประกอบ…');
-        [AC, M] = await Promise.all([need('AscCloud', 'asc-cloud.js?v=4.12.0'), need('AscPiMonitor', 'asc-pimonitor.js?v=4.13.2')]);
+        [AC, M] = await Promise.all([need('AscCloud', 'asc-cloud.js?v=4.13.4'), need('AscPiMonitor', 'asc-pimonitor.js?v=4.13.2')]);
         if (!AC || !M) {
             gate('โหลดสคริปต์ของหน้านี้ไม่สำเร็จ (เว็บอาจกำลังอัปเดตอยู่) — <button id="g-retry" type="button">ลองใหม่</button>');
             const b = $('g-retry'); if (b) b.addEventListener('click', () => location.reload());
