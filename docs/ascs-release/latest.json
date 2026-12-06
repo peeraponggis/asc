@@ -1,20 +1,20 @@
 {
  "app": "ASC Studio",
- "version": "0.241.0",
+ "version": "0.242.0",
  "published": "2026-12-06",
  "notes": [
-  "แบบก่อสร้าง: ผังแผงแยกรายอาคาร (PV LAYOUT BY BUILDING) ต่อจาก PV SUMMARY BY BUILDING · ชุดใหม่ รายการวัสดุ ต่อจากรายงานวิศวกรรม จัดหมวดหลัก/หมวดย่อยตามรหัส (A · A01, A02…) + ปุ่มส่งออก xlsx"
+  "แบบก่อสร้าง แผ่น SCOPE: หัวแบบ ผังตำแหน่งอุปกรณ์ + ทิศเหนือ · ป้ายชื่อพร้อมเส้นชี้ ไม่ทับรูปอาคาร · งานหลายอาคารที่มีผังแผงรายอาคารแล้ว ซ่อนแผ่น MOUNTING LAYOUT"
  ],
  "requirements": "5f5cf1c500ceec77",
  "package": {
-  "file": "ascs-app-0.241.0.bin",
-  "size": 25837862,
-  "sha256": "8115765802b0b00416a81433d0f604787c63ff2eb3e36d017b138f5f83410383"
+  "file": "ascs-app-0.242.0.bin",
+  "size": 25838416,
+  "sha256": "840206ef2119e52b0bb9413d86b1ffc4ba6de947bf5fe4d5ff78d26db05e7d15"
  },
  "setup": {
-  "file": "ascs-setup-0.241.0.bin",
-  "size": 59125809,
-  "sha256": "598e8cce593f2f084e5b9ffa5f51631b517234ef06ee9195fce3c61eb2383429",
-  "name": "ASC-Studio-Setup-0.241.0.exe"
+  "file": "ascs-setup-0.242.0.bin",
+  "size": 59128369,
+  "sha256": "c5043540f265d183509c0f3aaf19a350fea5ddd7943d553c4e9d89dd5dc43e40",
+  "name": "ASC-Studio-Setup-0.242.0.exe"
  }
 }
