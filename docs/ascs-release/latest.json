@@ -1,20 +1,20 @@
 {
  "app": "ASC Studio",
- "version": "0.240.0",
+ "version": "0.241.0",
  "published": "2026-12-06",
  "notes": [
-  "แบบก่อสร้าง: แผ่น S สรุปรวมทุกอาคาร (PV SUMMARY BY BUILDING) ต่อจากผังแผง รวมย่อยรายฟาร์ม · แผ่น A ภาคผนวก ภาพที่จับไว้แผ่นละภาพ · ปก 01 PROJECT มีภาพ 3D · กล่อง ภาพหน้าปก (ตรวจก่อนส่งออก) ขึ้นในแบบก่อสร้าง/คู่มือ …"
+  "แบบก่อสร้าง: ผังแผงแยกรายอาคาร (PV LAYOUT BY BUILDING) ต่อจาก PV SUMMARY BY BUILDING · ชุดใหม่ รายการวัสดุ ต่อจากรายงานวิศวกรรม จัดหมวดหลัก/หมวดย่อยตามรหัส (A · A01, A02…) + ปุ่มส่งออก xlsx"
  ],
  "requirements": "5f5cf1c500ceec77",
  "package": {
-  "file": "ascs-app-0.240.0.bin",
-  "size": 25833867,
-  "sha256": "cd4baa9825c31de4e519135766d3ada394b7abe4446d296434a8f3a15a50b449"
+  "file": "ascs-app-0.241.0.bin",
+  "size": 25837862,
+  "sha256": "8115765802b0b00416a81433d0f604787c63ff2eb3e36d017b138f5f83410383"
  },
  "setup": {
-  "file": "ascs-setup-0.240.0.bin",
-  "size": 59115057,
-  "sha256": "4a129c6a4d92dfe872a02fd0c5c40f594976b904980913c3da1eeecece2cc6ab",
-  "name": "ASC-Studio-Setup-0.240.0.exe"
+  "file": "ascs-setup-0.241.0.bin",
+  "size": 59125809,
+  "sha256": "598e8cce593f2f084e5b9ffa5f51631b517234ef06ee9195fce3c61eb2383429",
+  "name": "ASC-Studio-Setup-0.241.0.exe"
  }
 }
