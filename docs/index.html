@@ -20,7 +20,7 @@
     <!-- โหมดคลาวด์ (Supabase) — ถ้ายังไม่ได้ตั้งค่าใน supabase-config.js ระบบจะเก็บในเครื่องแบบเดิม -->
     <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.58.0/dist/umd/supabase.js"></script>
     <script src="supabase-config.js?v=4.11.2"></script>
-    <script src="asc-cloud.js?v=4.13.4"></script>
+    <script src="asc-cloud.js?v=4.14.0"></script>
     <!-- ASC Studio (ascs) ใต้ studio/ — สวิตช์เปิดใช้และกลุ่มผู้ใช้อยู่ใน studio-config.js -->
     <script src="studio-config.js?v=4.11.2"></script>
     <!-- คลังสเปกอุปกรณ์ ใช้ในการ์ดผู้ดูแลระบบที่หน้า Settings
@@ -2982,6 +2982,8 @@ async function allowlistRemove(email) {
    key ห้ามเปลี่ยนหลังใช้งาน เพราะเก็บอยู่ใน user_menus.menus ของแต่ละคน
    ผู้ดูแลระบบเห็นทุกเมนู · ผู้ใช้ทั่วไปเห็นเฉพาะ key ที่อยู่ใน SESSION.menus */
 const APP_MENUS = [
+    // Survey (ลุงพีสั่ง 6 ธ.ค. 2569) · ผู้ดูแลระบบเห็นเสมอ · ผู้ใช้อื่นผู้ดูแลติ๊กให้ใน Users and Permissions
+    { key: 'survey',        label: 'Survey',        icon: 'fa-map-location-dot', url: 'https://peeraponggis.github.io/aisolar2/Pee_survey.html' },
     { key: 'project_plan',  label: 'Project Plan',  icon: 'fa-diagram-project', url: 'https://peeraponggis.github.io/aisolar2/project_plan_spa.html' },
     { key: 'asc_architect', label: 'ASC Architect', icon: 'fa-compass-drafting', url: 'architec/index.html' },
     // hint = คำอธิบายบนช่องติ๊ก · pi_system ยังเปิดเมนู CRM-Pi ใน ASC Studio ด้วย (ASC Studio 0.136.0 · supabase/device-menus.sql)
