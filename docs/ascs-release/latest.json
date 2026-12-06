@@ -1,20 +1,20 @@
 {
  "app": "ASC Studio",
- "version": "0.239.0",
+ "version": "0.240.0",
  "published": "2026-12-06",
  "notes": [
-  "จัดอุปกรณ์รายอาคาร: ปุ่ม 🏘️ ในหน้าต่างอุปกรณ์ วางอินเวอร์เตอร์อาคารละชุด (เลือกรุ่นจากแผงของอาคาร) + ตู้ SMDB ต่อฟาร์ม/โซน แทนอินเวอร์เตอร์ส่วนกลาง (Ctrl+Z ย้อนได้) · รายงานข้อเสนอ/วิศวกรรม: หน้า สรุปรวมทุกอาคาร (kWp …"
+  "แบบก่อสร้าง: แผ่น S สรุปรวมทุกอาคาร (PV SUMMARY BY BUILDING) ต่อจากผังแผง รวมย่อยรายฟาร์ม · แผ่น A ภาคผนวก ภาพที่จับไว้แผ่นละภาพ · ปก 01 PROJECT มีภาพ 3D · กล่อง ภาพหน้าปก (ตรวจก่อนส่งออก) ขึ้นในแบบก่อสร้าง/คู่มือ …"
  ],
  "requirements": "5f5cf1c500ceec77",
  "package": {
-  "file": "ascs-app-0.239.0.bin",
-  "size": 25831420,
-  "sha256": "eeb2f5d54f485cd6fcebae8028fd8d6240435c876c9bad1c60b1a5d411db3ffe"
+  "file": "ascs-app-0.240.0.bin",
+  "size": 25833867,
+  "sha256": "cd4baa9825c31de4e519135766d3ada394b7abe4446d296434a8f3a15a50b449"
  },
  "setup": {
-  "file": "ascs-setup-0.239.0.bin",
-  "size": 59105841,
-  "sha256": "c08ef9ab1b3e513691e8a93c1798877ecf65a1cddf4e81ae9e89b0c6765f5fa4",
-  "name": "ASC-Studio-Setup-0.239.0.exe"
+  "file": "ascs-setup-0.240.0.bin",
+  "size": 59115057,
+  "sha256": "4a129c6a4d92dfe872a02fd0c5c40f594976b904980913c3da1eeecece2cc6ab",
+  "name": "ASC-Studio-Setup-0.240.0.exe"
  }
 }
