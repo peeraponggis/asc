@@ -15670,7 +15670,7 @@
 <text x="191.83" y="18.82" font-size="3.81" fill="#000000">Hot-Dip Galvanized Steel Box</text>
 <text x="191.71" y="21.89" font-size="3.81" fill="#000000">3" x 3" 2 mm.</text>
 <text x="201.89" y="33.11" font-size="3.81" fill="#000000">C-Channel Hot-Dip Galvanized Steel</text>
-<text x="201.97" y="36.79" font-size="3.81" fill="#000000">3" x 1 </text>
+<text x="201.97" y="36.79" font-size="3.01" fill="#000000" textLength="5.68" lengthAdjust="spacingAndGlyphs">3" x 1 </text>
 <text x="209.15" y="35.67" font-size="2.67" fill="#000000">1</text>
 <text x="209.15" y="37.37" font-size="2.67" fill="#000000">2</text>
 <text x="210.12" y="36.79" font-size="3.81" fill="#000000">" 1.8 mm.</text>
@@ -15680,17 +15680,17 @@
 <text x="195.94" y="112.47" font-size="3.81" fill="#000000">200x200mm 6 mm.</text>
 <text x="150.35" y="88.46" font-size="3.81" fill="#000000">Hot-Dip Galvanized Steel Box</text>
 <text x="166.56" y="91.53" font-size="3.81" fill="#000000">1" x 2" 2.0 mm.</text>
-<text x="136.99" y="279.81" font-size="5.59" fill="#000000">4-ø 12 mm EXPANSION BOLT</text>
+<text x="136.99" y="279.81" font-size="4.68" fill="#000000" textLength="49.09" lengthAdjust="spacingAndGlyphs">4-ø 12 mm EXPANSION BOLT</text>
 <text x="164.68" y="273.63" font-size="5.59" fill="#000000">PS-75x75-2.3</text>
 <text x="154.22" y="268.34" font-size="5.59" fill="#000000">PL-150x150X6 MM.</text>
 <text x="338.88" y="238.89" font-size="8.72" fill="#000000">DETAIL-B</text>
 <text x="269.52" y="271.94" font-size="4.9" fill="#000000">CONCRETE</text>
-<text x="307.78" y="272.04" font-size="4.9" fill="#000000">CHEMICAL ANCHOR BOLT 3/8"</text>
+<text x="307.78" y="272.04" font-size="4.44" fill="#000000" textLength="53.42" lengthAdjust="spacingAndGlyphs">CHEMICAL ANCHOR BOLT 3/8"</text>
 <text x="310.85" y="265.8" font-size="4.9" fill="#000000">STUD &amp; NUT  3/8 " L=150</text>
 <text x="309.88" y="256.25" font-size="4.9" fill="#000000">PLATE</text>
 <text x="297.16" y="238.17" font-size="4.9" fill="#000000">20</text>
-<text x="285.98" y="238.17" font-size="4.9" fill="#000000">20</text>
-<text x="290.94" y="233.79" font-size="4.9" fill="#000000">150</text>
+<text x="285.98" y="238.17" font-size="4.46" fill="#000000" textLength="4.46" lengthAdjust="spacingAndGlyphs">20</text>
+<text x="290.94" y="233.79" font-size="4.12" fill="#000000" textLength="5.72" lengthAdjust="spacingAndGlyphs">150</text>
 <text x="291.19" y="228.67" font-size="4.9" fill="#000000">200</text>
 <text x="279.44" y="256.42" font-size="4.9" fill="#000000" transform="rotate(-90.0 279.44 256.42)">100</text>
 <text x="279.48" y="264.95" font-size="4.9" fill="#000000" transform="rotate(-90.0 279.48 264.95)">100</text>
@@ -15702,7 +15702,7 @@
 <text x="62.53" y="100.7" font-size="3.81" fill="#000000">AC: Hot-Dip Ganvanize Wire way</text>
 <text x="84.73" y="103.77" font-size="3.81" fill="#000000">100x100 mm</text>
 <text x="52.6" y="30.7" font-size="3.81" fill="#000000">COMMUNICATION</text>
-<text x="56.54" y="35.1" font-size="3.81" fill="#000000">DC BOX</text>
+<text x="56.54" y="35.1" font-size="3.56" fill="#000000" textLength="10.88" lengthAdjust="spacingAndGlyphs">DC BOX</text>
 <text x="9.8" y="28.92" font-size="2.72" fill="#000000">A</text>
 <text x="9.8" y="69.26" font-size="2.72" fill="#000000">B</text>
 <text x="9.8" y="109.59" font-size="2.72" fill="#000000">C</text>

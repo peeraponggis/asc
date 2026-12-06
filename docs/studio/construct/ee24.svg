@@ -584,7 +584,7 @@
 <path d="M11.85 48.56L8.64 48.56" fill="none" stroke="#000000" stroke-width="0.3" stroke-linecap="round"/>
 <text x="309.56" y="225.05" font-size="5.18" fill="#000000">TO</text>
 <text x="299.11" y="229.24" font-size="5.18" fill="#000000">RS485 INVERTER</text>
-<text x="275.51" y="225.01" font-size="5.18" fill="#000000">TO JANITZA</text>
+<text x="275.51" y="225.01" font-size="4.69" fill="#000000" textLength="22.1" lengthAdjust="spacingAndGlyphs">TO JANITZA</text>
 <text x="273.6" y="229.18" font-size="5.18" fill="#000000">ZERO EXPORT</text>
 <text x="301.37" y="102.92" font-size="5.41" fill="#000000">MODBUS RTU</text>
 <text x="306.47" y="107.53" font-size="5.41" fill="#000000">(RS485)</text>
@@ -592,15 +592,15 @@
 <text x="233.96" y="71.78" font-size="5.41" fill="#000000">SMART LOGGER 3000A</text>
 <text x="163.26" y="71.78" font-size="5.41" fill="#000000">INTERNET ROUTER</text>
 <text x="171.53" y="113.12" font-size="4.87" fill="#000000">SIM</text>
-<text x="193.29" y="121.4" font-size="4.87" fill="#000000">LAN</text>
-<text x="243.8" y="121.4" font-size="4.87" fill="#000000">LAN</text>
-<text x="255.16" y="121.4" font-size="4.87" fill="#000000">WAN</text>
-<text x="220.37" y="148.34" font-size="3.24" fill="#000000">TCP/IP (CAT6)</text>
+<text x="193.29" y="121.4" font-size="4.34" fill="#000000" textLength="7.07" lengthAdjust="spacingAndGlyphs">LAN</text>
+<text x="243.8" y="121.4" font-size="4.42" fill="#000000" textLength="7.33" lengthAdjust="spacingAndGlyphs">LAN</text>
+<text x="255.16" y="121.4" font-size="4.22" fill="#000000" textLength="7.6" lengthAdjust="spacingAndGlyphs">WAN</text>
+<text x="220.37" y="148.34" font-size="2.78" fill="#000000" textLength="14.42" lengthAdjust="spacingAndGlyphs">TCP/IP (CAT6)</text>
 <text x="304.63" y="140.87" font-size="3.24" fill="#000000" transform="rotate(-90.0 304.63 140.87)">P1/RS485 +</text>
 <text x="314.35" y="140.57" font-size="3.24" fill="#000000" transform="rotate(-90.0 314.35 140.57)">P1/RS485 -</text>
 <text x="277.11" y="140.89" font-size="3.24" fill="#000000" transform="rotate(-90.0 277.11 140.89)">P2/RS485 +</text>
 <text x="286.83" y="140.6" font-size="3.24" fill="#000000" transform="rotate(-90.0 286.83 140.6)">P2/RS485 -</text>
-<text x="307.38" y="213.49" font-size="3.51" fill="#000000">P62-1</text>
+<text x="307.38" y="213.49" font-size="3.02" fill="#000000" textLength="6.68" lengthAdjust="spacingAndGlyphs">P62-1</text>
 <text x="317.1" y="213.49" font-size="3.51" fill="#000000">P62-2</text>
 <text x="52.77" y="202.13" font-size="6.18" fill="#000000" transform="rotate(-90.0 52.77 202.13)">P1/RS485 +</text>
 <text x="61.87" y="202.13" font-size="6.18" fill="#000000" transform="rotate(-90.0 61.87 202.13)">P1/RS485 -</text>
@@ -625,9 +625,9 @@
 <text x="74.95" y="38.02" font-size="5.41" fill="#000000">63AF</text>
 <text x="21.27" y="44.71" font-size="5.41" fill="#000000">FROM SMDB</text>
 <text x="25.97" y="49.07" font-size="5.41" fill="#000000">SOLAR</text>
-<text x="114.98" y="46.89" font-size="5.41" fill="#000000">UPS500VA</text>
-<text x="155.38" y="43.8" font-size="5.41" fill="#000000">ADAPTER</text>
-<text x="155.38" y="31.8" font-size="5.41" fill="#000000">ADAPTER</text>
+<text x="114.98" y="46.89" font-size="5.06" fill="#000000" textLength="21.55" lengthAdjust="spacingAndGlyphs">UPS500VA</text>
+<text x="155.38" y="43.8" font-size="4.89" fill="#000000" textLength="17.88" lengthAdjust="spacingAndGlyphs">ADAPTER</text>
+<text x="155.38" y="31.8" font-size="4.89" fill="#000000" textLength="17.88" lengthAdjust="spacingAndGlyphs">ADAPTER</text>
 <text x="9.8" y="28.92" font-size="2.72" fill="#000000">A</text>
 <text x="9.8" y="69.26" font-size="2.72" fill="#000000">B</text>
 <text x="9.8" y="109.59" font-size="2.72" fill="#000000">C</text>

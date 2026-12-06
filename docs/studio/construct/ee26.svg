@@ -439,8 +439,8 @@
 <text x="63.73" y="162.42" font-size="1.89" fill="#000000">P2</text>
 <text x="58.29" y="157.15" font-size="1.89" fill="#000000">CT-L1</text>
 <text x="80.24" y="239.76" font-size="6.7" fill="#000000">LOAD</text>
-<text x="248.01" y="68.46" font-size="9.32" fill="#000000">ZERO EXPORT PANAL (OUTDOOR)</text>
-<text x="145.92" y="116.15" font-size="2.8" fill="#000000">MCB3P</text>
+<text x="248.01" y="68.46" font-size="8.51" fill="#000000" textLength="113.19" lengthAdjust="spacingAndGlyphs">ZERO EXPORT PANAL (OUTDOOR)</text>
+<text x="145.92" y="116.15" font-size="2.68" fill="#000000" textLength="7.95" lengthAdjust="spacingAndGlyphs">MCB3P</text>
 <text x="145.82" y="118.39" font-size="2.8" fill="#000000">10 AT</text>
 <text x="145.92" y="120.93" font-size="2.8" fill="#000000">63 AF</text>
 <text x="238.06" y="109.74" font-size="3.97" fill="#000000" transform="rotate(90.0 238.06 109.74)">1  N/-</text>
@@ -461,13 +461,13 @@
 <text x="254.02" y="131.73" font-size="3.97" fill="#000000">14</text>
 <text x="254.02" y="136.72" font-size="3.97" fill="#000000">15</text>
 <text x="222.19" y="136.53" font-size="3.97" fill="#000000" transform="rotate(-90.0 222.19 136.53)">Voltage</text>
-<text x="225.64" y="140.47" font-size="3.97" fill="#000000" transform="rotate(-90.0 225.64 140.47)">Measurement</text>
+<text x="225.64" y="140.47" font-size="3.76" fill="#000000" transform="rotate(-90.0 225.64 140.47)" textLength="21.17" lengthAdjust="spacingAndGlyphs">Measurement</text>
 <text x="222.69" y="181.28" font-size="3.97" fill="#000000" transform="rotate(-90.0 222.69 181.28)">Current measurement</text>
 <text x="249.24" y="160.62" font-size="3.97" fill="#000000" transform="rotate(-90.0 249.24 160.62)">RS485</text>
 <text x="248.31" y="139.07" font-size="3.97" fill="#000000" transform="rotate(-90.0 248.31 139.07)">Digital output</text>
 <text x="237.87" y="182.04" font-size="5.18" fill="#000000" font-weight="bold">JANITZA</text>
 <text x="237.6" y="186.23" font-size="5.18" fill="#000000" font-weight="bold">UMG 96 RM</text>
-<text x="242.32" y="190.27" font-size="4.14" fill="#000000">basic device</text>
+<text x="242.32" y="190.27" font-size="3.54" fill="#000000" textLength="15.67" lengthAdjust="spacingAndGlyphs">basic device</text>
 <text x="122.89" y="256.44" font-size="9.32" fill="#000000">SINGLE LINE DIAGRAM (CT) FOR ZERO EXPORT METER</text>
 <text x="66.21" y="49.35" font-size="6.74" fill="#000000">L1</text>
 <text x="78.17" y="49.35" font-size="6.74" fill="#000000">L2</text>
@@ -476,7 +476,7 @@
 <text x="46.93" y="150.63" font-size="5.31" fill="#000000">Class 0.5</text>
 <text x="101.56" y="231.74" font-size="6.74" fill="#000000">N</text>
 <text x="102.93" y="49.35" font-size="6.74" fill="#000000">N</text>
-<text x="42.67" y="168.22" font-size="5.31" fill="#000000">BUSBAR 400A</text>
+<text x="42.67" y="168.22" font-size="4.59" fill="#000000" textLength="23.86" lengthAdjust="spacingAndGlyphs">BUSBAR 400A</text>
 <text x="83.1" y="164.49" font-size="1.89" fill="#000000">1S1</text>
 <text x="83.1" y="173.76" font-size="1.89" fill="#000000">1S2</text>
 <text x="75.69" y="164.35" font-size="1.89" fill="#000000">P1</text>
@@ -487,11 +487,11 @@
 <text x="87.65" y="176.39" font-size="1.89" fill="#000000">P1</text>
 <text x="87.65" y="186.49" font-size="1.89" fill="#000000">P2</text>
 <text x="83.29" y="181.21" font-size="1.89" fill="#000000">CT-L3</text>
-<text x="308.4" y="167.56" font-size="5.18" fill="#000000">TO Communication</text>
-<text x="248.86" y="95.02" font-size="2.8" fill="#000000">MCB2P</text>
+<text x="308.4" y="167.56" font-size="4.53" fill="#000000" textLength="33.05" lengthAdjust="spacingAndGlyphs">TO Communication</text>
+<text x="248.86" y="95.02" font-size="2.54" fill="#000000" textLength="7.14" lengthAdjust="spacingAndGlyphs">MCB2P</text>
 <text x="248.77" y="97.27" font-size="2.8" fill="#000000">10 AT</text>
 <text x="248.88" y="99.79" font-size="2.8" fill="#000000">63 AF</text>
-<text x="152.04" y="107.7" font-size="2.8" fill="#000000">FUSE 2Ax3</text>
+<text x="152.04" y="107.7" font-size="2.4" fill="#000000" textLength="9.66" lengthAdjust="spacingAndGlyphs">FUSE 2Ax3</text>
 <text x="162.16" y="78.85" font-size="3.97" fill="#000000">N</text>
 <text x="171.6" y="78.85" font-size="3.97" fill="#000000">N</text>
 <text x="181.06" y="78.85" font-size="3.97" fill="#000000">N</text>

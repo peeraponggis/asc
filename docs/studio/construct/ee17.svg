@@ -1858,38 +1858,38 @@
 <path d="M11.85 129.21L8.64 129.21" fill="none" stroke="#000000" stroke-width="0.3" stroke-linecap="round"/>
 <path d="M11.85 88.89L8.64 88.89" fill="none" stroke="#000000" stroke-width="0.3" stroke-linecap="round"/>
 <path d="M11.85 48.56L8.64 48.56" fill="none" stroke="#000000" stroke-width="0.3" stroke-linecap="round"/>
-<text x="68.58" y="73.31" font-size="6.54" fill="#000000">สายเบอร์ 16 เชื่อมกับโครงสร้าง Stand</text>
-<text x="72.6" y="82.96" font-size="6.54" fill="#000000">สายเบอร์ 16 เชื่อมกับ Ground Bar Box</text>
+<text x="68.58" y="73.31" font-size="6.08" fill="#000000" textLength="86.33" lengthAdjust="spacingAndGlyphs">สายเบอร์ 16 เชื่อมกับโครงสร้าง Stand</text>
+<text x="72.6" y="82.96" font-size="5.89" fill="#000000" textLength="82.58" lengthAdjust="spacingAndGlyphs">สายเบอร์ 16 เชื่อมกับ Ground Bar Box</text>
 <text x="34.44" y="98.09" font-size="6.54" fill="#000000">กราวด์ตัวถัง</text>
 <text x="178.22" y="108.49" font-size="4.17" fill="#000000">IEC01 1x6MM2</text>
 <text x="218.42" y="116.28" font-size="5.73" fill="#000000">ROOF LEVEL</text>
 <text x="128.12" y="123.41" font-size="6.54" fill="#000000">ดูกราวด์ตัวถัง</text>
-<text x="32.64" y="133.91" font-size="4.17" fill="#000000">IEC01 25 Sq.mm</text>
+<text x="32.64" y="133.91" font-size="3.68" fill="#000000" textLength="23.06" lengthAdjust="spacingAndGlyphs">IEC01 25 Sq.mm</text>
 <text x="182.69" y="155.98" font-size="3.44" fill="#000000">SMDB</text>
 <text x="182.22" y="158.76" font-size="3.44" fill="#000000">SOLAR</text>
-<text x="24.05" y="156.17" font-size="5.73" fill="#000000">GROUND TEST BOX</text>
+<text x="24.05" y="156.17" font-size="4.9" fill="#000000" textLength="34.91" lengthAdjust="spacingAndGlyphs">GROUND TEST BOX</text>
 <text x="70.99" y="193.11" font-size="4.17" fill="#000000">IEC01 1x25 Sq.mm</text>
-<text x="184.7" y="173.83" font-size="3.44" fill="#000000">G-BAR</text>
+<text x="184.7" y="173.83" font-size="3.23" fill="#000000" textLength="8.25" lengthAdjust="spacingAndGlyphs">G-BAR</text>
 <text x="77.09" y="208.56" font-size="4.17" fill="#000000">CU. 25 Sq.mm</text>
 <text x="122.32" y="204.96" font-size="4.74" fill="#000000">GROUND CONDUCTOR</text>
 <text x="38.71" y="227.08" font-size="5.73" fill="#000000">GROUND SYSTEM (SOLAR)</text>
-<text x="122.22" y="212.05" font-size="4.74" fill="#000000">GROUND ROD 5/8" L=3m</text>
+<text x="122.22" y="212.05" font-size="4.59" fill="#000000" textLength="48.19" lengthAdjust="spacingAndGlyphs">GROUND ROD 5/8" L=3m</text>
 <text x="122.41" y="220.27" font-size="4.74" fill="#000000">GROUND TEST BOX</text>
 <text x="182.63" y="226.58" font-size="5.73" fill="#000000">GROUND SYSTEM (EXISTING)</text>
-<text x="156.13" y="160.73" font-size="3.1" fill="#000000">IEC01 25Sq.mm</text>
+<text x="156.13" y="160.73" font-size="2.9" fill="#000000" textLength="18.63" lengthAdjust="spacingAndGlyphs">IEC01 25Sq.mm</text>
 <text x="148.67" y="107.98" font-size="3.46" fill="#000000">GROUND BOX</text>
-<text x="113.11" y="111.64" font-size="4.17" fill="#000000">IEC01 25 Sq.mm</text>
-<text x="113.11" y="101.65" font-size="4.17" fill="#000000">IEC01 6 Sq.mm</text>
+<text x="113.11" y="111.64" font-size="3.68" fill="#000000" textLength="23.06" lengthAdjust="spacingAndGlyphs">IEC01 25 Sq.mm</text>
+<text x="113.11" y="101.65" font-size="3.91" fill="#000000" textLength="24.08" lengthAdjust="spacingAndGlyphs">IEC01 6 Sq.mm</text>
 <text x="162.52" y="251.34" font-size="9.39" fill="#000000">GROUND SYSTEM</text>
 <text x="214.23" y="193.11" font-size="4.17" fill="#000000">IEC01 1x25 Sq.mm</text>
 <text x="220.32" y="208.56" font-size="4.17" fill="#000000">CU. 25 Sq.mm</text>
 <text x="289.09" y="182.44" font-size="5.15" fill="#000000">TEST BOX AND GROUND ROD</text>
-<text x="315.17" y="170.84" font-size="2.57" fill="#000000">GROUND ROD (COPPER BOND) ø 5/8" x10'</text>
-<text x="335.07" y="153.97" font-size="2.57" fill="#000000">CONCRETE INSPECTION PIT</text>
-<text x="278.77" y="165.45" font-size="2.57" fill="#000000">EXOTHERMIC WELDING</text>
-<text x="258.72" y="148.22" font-size="2.57" fill="#000000">PVC DUCT TERMINA TES</text>
-<text x="258.8" y="150.29" font-size="2.57" fill="#000000">OUTSIDE PIT WALL</text>
-<text x="258.68" y="140.79" font-size="2.57" fill="#000000">25 Sq.mm IEC01</text>
+<text x="315.17" y="170.84" font-size="2.56" fill="#000000" textLength="46.03" lengthAdjust="spacingAndGlyphs">GROUND ROD (COPPER BOND) ø 5/8" x10'</text>
+<text x="335.07" y="153.97" font-size="2.35" fill="#000000" textLength="26.13" lengthAdjust="spacingAndGlyphs">CONCRETE INSPECTION PIT</text>
+<text x="278.77" y="165.45" font-size="2.48" fill="#000000" textLength="24.45" lengthAdjust="spacingAndGlyphs">EXOTHERMIC WELDING</text>
+<text x="258.72" y="148.22" font-size="2.14" fill="#000000" textLength="18.87" lengthAdjust="spacingAndGlyphs">PVC DUCT TERMINA TES</text>
+<text x="258.8" y="150.29" font-size="2.42" fill="#000000" textLength="18.79" lengthAdjust="spacingAndGlyphs">OUTSIDE PIT WALL</text>
+<text x="258.68" y="140.79" font-size="2.27" fill="#000000" textLength="14.25" lengthAdjust="spacingAndGlyphs">25 Sq.mm IEC01</text>
 <text x="258.59" y="142.86" font-size="2.57" fill="#000000">IN PVC ø 1"</text>
 <text x="258.97" y="136.55" font-size="2.57" fill="#000000">STEEL CLIPS CLAMP</text>
 <text x="272.52" y="134.8" font-size="2.57" fill="#000000">C-CHANNEL</text>
@@ -1898,7 +1898,7 @@
 <text x="332.61" y="125.84" font-size="2.57" fill="#000000">ALUMINIUM</text>
 <text x="330.54" y="111.64" font-size="2.57" fill="#000000">25 Sq.mm IEC01</text>
 <text x="330.48" y="113.71" font-size="2.57" fill="#000000">IN PVC ø 1"</text>
-<text x="283.21" y="184.54" font-size="4.69" fill="#000000">04</text>
+<text x="283.21" y="184.54" font-size="4.04" fill="#000000" textLength="3.82" lengthAdjust="spacingAndGlyphs">04</text>
 <text x="334.33" y="185.72" font-size="2.57" fill="#000000">NTS</text>
 <text x="9.8" y="28.92" font-size="2.72" fill="#000000">A</text>
 <text x="9.8" y="69.26" font-size="2.72" fill="#000000">B</text>

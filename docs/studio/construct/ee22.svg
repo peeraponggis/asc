@@ -548,8 +548,8 @@
 <text x="206.12" y="61.96" font-size="5.65" fill="#000000">ST4</text>
 <text x="247.02" y="61.94" font-size="5.65" fill="#000000">ST5</text>
 <text x="323.45" y="61.96" font-size="5.65" fill="#000000">ST11</text>
-<text x="180.53" y="28.96" font-size="7.53" fill="#000000">FROM PV PANAL</text>
-<text x="184.62" y="268.46" font-size="7.53" fill="#000000">TO INVERTER</text>
+<text x="180.53" y="28.96" font-size="6.67" fill="#000000" textLength="42.11" lengthAdjust="spacingAndGlyphs">FROM PV PANAL</text>
+<text x="184.62" y="268.46" font-size="6.99" fill="#000000" textLength="38.02" lengthAdjust="spacingAndGlyphs">TO INVERTER</text>
 <text x="83.4" y="235.82" font-size="5.65" fill="#000000">ST1</text>
 <text x="124.29" y="235.82" font-size="5.65" fill="#000000">ST2</text>
 <text x="165.21" y="235.82" font-size="5.65" fill="#000000">ST3</text>
@@ -580,11 +580,11 @@
 <text x="328.63" y="106.71" font-size="5.65" fill="#000000">1000 Vdc</text>
 <text x="328.76" y="111.39" font-size="5.65" fill="#000000">Im 40kA</text>
 <text x="329.06" y="115.94" font-size="5.65" fill="#000000">T2</text>
-<text x="34.67" y="176.98" font-size="5.65" fill="#000000">GROUND BAR</text>
-<text x="30.82" y="215.17" font-size="4.63" fill="#000000">25 Sq.mm THW(IEC01) G</text>
+<text x="34.67" y="176.98" font-size="4.86" fill="#000000" textLength="24.41" lengthAdjust="spacingAndGlyphs">GROUND BAR</text>
+<text x="30.82" y="215.17" font-size="4.26" fill="#000000" textLength="41.98" lengthAdjust="spacingAndGlyphs">25 Sq.mm THW(IEC01) G</text>
 <text x="34.95" y="165.19" font-size="4.63" fill="#000000">6 Sq.mm THW(IEC01) G</text>
 <text x="38.65" y="202.91" font-size="5.65" fill="#000000">6 Sq.mm PV-F</text>
-<text x="38.65" y="80.4" font-size="5.65" fill="#000000">6 Sq.mm PV-F</text>
+<text x="38.65" y="80.4" font-size="5.17" fill="#000000" textLength="28.77" lengthAdjust="spacingAndGlyphs">6 Sq.mm PV-F</text>
 <text x="9.8" y="28.92" font-size="2.72" fill="#000000">A</text>
 <text x="9.8" y="69.26" font-size="2.72" fill="#000000">B</text>
 <text x="9.8" y="109.59" font-size="2.72" fill="#000000">C</text>

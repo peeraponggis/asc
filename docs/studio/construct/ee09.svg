@@ -5624,7 +5624,7 @@
 <text x="189.17" y="119.47" font-size="6.54" fill="#000000">2</text>
 <text x="129.5" y="114.14" font-size="6.54" fill="#000000">3</text>
 <text x="120.23" y="137.25" font-size="6.54" fill="#000000">7</text>
-<text x="285.79" y="139.94" font-size="5.24" fill="#000000">ENGINEERING SOLAR DRAWING (mm)</text>
+<text x="285.79" y="139.94" font-size="4.92" fill="#000000" textLength="75.41" lengthAdjust="spacingAndGlyphs">ENGINEERING SOLAR DRAWING (mm)</text>
 <text x="285.92" y="144.17" font-size="5.24" fill="#000000">SOLAR PANEL 645W</text>
 <text x="285.79" y="148.41" font-size="5.24" fill="#000000">BRAND : TRINA SOLAR</text>
 <text x="285.86" y="152.66" font-size="5.24" fill="#000000">MODEL : TRM-NEG200.20-645W</text>
@@ -5637,8 +5637,8 @@
 <text x="274.55" y="63.93" font-size="3.28" fill="#000000">4-7x10</text>
 <text x="272.33" y="66.58" font-size="3.28" fill="#000000">MOUNTING</text>
 <text x="275.1" y="69.2" font-size="3.28" fill="#000000">HOLE</text>
-<text x="313.01" y="130.03" font-size="3.93" fill="#000000">1303</text>
-<text x="312.97" y="125.4" font-size="3.93" fill="#000000">1264</text>
+<text x="313.01" y="130.03" font-size="3.37" fill="#000000" textLength="6.36" lengthAdjust="spacingAndGlyphs">1303</text>
+<text x="312.97" y="125.4" font-size="3.39" fill="#000000" textLength="6.42" lengthAdjust="spacingAndGlyphs">1264</text>
 <text x="275.97" y="125.65" font-size="3.93" fill="#000000">33</text>
 <text x="359.96" y="80.1" font-size="3.93" fill="#000000" transform="rotate(-90.0 359.96 80.1)">2172</text>
 <text x="356.32" y="80.19" font-size="3.93" fill="#000000" transform="rotate(-90.0 356.32 80.19)">1400</text>
@@ -5667,7 +5667,7 @@
 <text x="22.82" y="124.81" font-size="6.54" fill="#000000">5</text>
 <text x="22.92" y="138.8" font-size="6.54" fill="#000000">1</text>
 <text x="46.08" y="220.84" font-size="4" fill="#000000">Model</text>
-<text x="26.29" y="220.8" font-size="4" fill="#000000">Item</text>
+<text x="26.29" y="220.8" font-size="3.68" fill="#000000" textLength="6.87" lengthAdjust="spacingAndGlyphs">Item</text>
 <text x="84.88" y="220.48" font-size="4" fill="#000000">Description</text>
 <text x="140.95" y="220.84" font-size="4" fill="#000000">Material</text>
 <text x="35.48" y="232.52" font-size="4" fill="#000000">MG-IK-05</text>
@@ -5686,37 +5686,37 @@
 <text x="35.35" y="270.67" font-size="4" fill="#000000">MG-G-GC</text>
 <text x="68.26" y="227.57" font-size="4" fill="#000000">L-FOOT</text>
 <text x="68.26" y="232.78" font-size="4" fill="#000000">EPDM RUBBER</text>
-<text x="68.37" y="238.01" font-size="4" fill="#000000">SELF DRILLING SCREW M6.3x75 mm.</text>
+<text x="68.37" y="238.01" font-size="3.42" fill="#000000" textLength="47.06" lengthAdjust="spacingAndGlyphs">SELF DRILLING SCREW M6.3x75 mm.</text>
 <text x="72.88" y="243.21" font-size="4" fill="#000000">TTS-RAIL</text>
-<text x="72.67" y="248.74" font-size="4" fill="#000000">INTER CLAMP KIT 30/35/40 mm.</text>
+<text x="72.67" y="248.74" font-size="3.46" fill="#000000" textLength="42.76" lengthAdjust="spacingAndGlyphs">INTER CLAMP KIT 30/35/40 mm.</text>
 <text x="72.67" y="254.22" font-size="4" fill="#000000">END CLAMP KIT 35/40</text>
 <text x="72.79" y="259.7" font-size="4" fill="#000000">GROUND LUG</text>
 <text x="72.67" y="265.18" font-size="4" fill="#000000">RAIL SPLICE KIT</text>
 <text x="72.79" y="270.67" font-size="4" fill="#000000">GROUNDING CLIP</text>
-<text x="128.23" y="227.61" font-size="4" fill="#000000">AL6005-T5 &amp; SUS304 BOLT</text>
+<text x="128.23" y="227.61" font-size="3.89" fill="#000000" textLength="44.62" lengthAdjust="spacingAndGlyphs">AL6005-T5 &amp; SUS304 BOLT</text>
 <text x="139.66" y="232.8" font-size="4" fill="#000000">RUBBER</text>
 <text x="132.5" y="238.03" font-size="4" fill="#000000">ZING PLATED STEEL</text>
 <text x="138.18" y="243.21" font-size="4" fill="#000000">AL6005-T5</text>
 <text x="139.42" y="270.69" font-size="4" fill="#000000">SUS 304</text>
-<text x="128.23" y="248.72" font-size="4" fill="#000000">AL6005-T5 &amp; SUS304 BOLT</text>
-<text x="128.23" y="254.22" font-size="4" fill="#000000">AL6005-T5 &amp; SUS304 BOLT</text>
-<text x="313.46" y="237.62" font-size="2.07" fill="#000000">MG-DRS</text>
+<text x="128.23" y="248.72" font-size="3.89" fill="#000000" textLength="44.62" lengthAdjust="spacingAndGlyphs">AL6005-T5 &amp; SUS304 BOLT</text>
+<text x="128.23" y="254.22" font-size="3.89" fill="#000000" textLength="44.62" lengthAdjust="spacingAndGlyphs">AL6005-T5 &amp; SUS304 BOLT</text>
+<text x="313.46" y="237.62" font-size="1.96" fill="#000000" textLength="6.52" lengthAdjust="spacingAndGlyphs">MG-DRS</text>
 <text x="329.06" y="237.62" font-size="2.07" fill="#000000">TTS RAIL</text>
 <text x="349.5" y="237.62" font-size="2.07" fill="#000000">AL6005-T5</text>
 <text x="277.45" y="194.66" font-size="2.51" fill="#000000">L BRACKET WITH HOLE</text>
-<text x="306.62" y="201.89" font-size="2.18" fill="#000000">MG-IK-05</text>
+<text x="306.62" y="201.89" font-size="2.02" fill="#000000" textLength="7.76" lengthAdjust="spacingAndGlyphs">MG-IK-05</text>
 <text x="302.47" y="201.92" font-size="2.18" fill="#000000">1</text>
 <text x="315.91" y="200.18" font-size="2.07" fill="#000000">L-FOOT</text>
 <text x="315.91" y="202.19" font-size="2.07" fill="#000000">EPDM RUBBER</text>
-<text x="315.98" y="204.31" font-size="2.07" fill="#000000">SELF DRILLING SCREW M6.3x75 mm.</text>
+<text x="315.98" y="204.31" font-size="1.75" fill="#000000" textLength="23.8" lengthAdjust="spacingAndGlyphs">SELF DRILLING SCREW M6.3x75 mm.</text>
 <text x="341.65" y="200.16" font-size="2.07" fill="#000000">AL6005-T5 &amp; SUS304 BOLT</text>
 <text x="347.47" y="202.13" font-size="2.07" fill="#000000">RUBBER</text>
-<text x="343.77" y="204.27" font-size="2.07" fill="#000000">ZING PLATED STEEL</text>
+<text x="343.77" y="204.27" font-size="1.92" fill="#000000" textLength="15.73" lengthAdjust="spacingAndGlyphs">ZING PLATED STEEL</text>
 <text x="301.37" y="197.41" font-size="2.07" fill="#000000">Item</text>
 <text x="307.7" y="197.43" font-size="2.07" fill="#000000">Model</text>
 <text x="324.15" y="197.41" font-size="2.07" fill="#000000">Description</text>
 <text x="347.96" y="197.43" font-size="2.07" fill="#000000">Material</text>
-<text x="361.48" y="197.43" font-size="2.07" fill="#000000">Remark</text>
+<text x="361.48" y="197.43" font-size="1.85" fill="#000000" textLength="5.54" lengthAdjust="spacingAndGlyphs">Remark</text>
 <text x="330.79" y="190.63" font-size="2.51" fill="#000000">EPDM RUBBER</text>
 <text x="348.4" y="190.89" font-size="2.51" fill="#000000">SCREW</text>
 <text x="306.64" y="272.61" font-size="2.07" fill="#000000">Item</text>
@@ -5725,8 +5725,8 @@
 <text x="350.22" y="272.63" font-size="2.07" fill="#000000">Material</text>
 <text x="362.29" y="272.63" font-size="2.07" fill="#000000">Remark</text>
 <text x="307.72" y="276.13" font-size="2.07" fill="#000000">3</text>
-<text x="313.46" y="276.15" font-size="2.07" fill="#000000">MG-IC-F</text>
-<text x="321.84" y="276.13" font-size="2.07" fill="#000000">INTER CLAMP KIT 30/35/40 mm.</text>
+<text x="313.46" y="276.15" font-size="1.95" fill="#000000" textLength="6.52" lengthAdjust="spacingAndGlyphs">MG-IC-F</text>
+<text x="321.84" y="276.13" font-size="1.73" fill="#000000" textLength="20.52" lengthAdjust="spacingAndGlyphs">INTER CLAMP KIT 30/35/40 mm.</text>
 <text x="344" y="276.15" font-size="2.07" fill="#000000">AL6005-T5 &amp; SUS304 BOLT</text>
 <text x="212.11" y="272.61" font-size="2.07" fill="#000000">Item</text>
 <text x="219.31" y="272.63" font-size="2.07" fill="#000000">Model</text>
@@ -5734,8 +5734,8 @@
 <text x="255.67" y="272.63" font-size="2.07" fill="#000000">Material</text>
 <text x="267.74" y="272.63" font-size="2.07" fill="#000000">Remark</text>
 <text x="213.17" y="276.44" font-size="2.07" fill="#000000">4</text>
-<text x="217.15" y="276.42" font-size="2.07" fill="#000000">MGEC-F35/40</text>
-<text x="230.44" y="276.42" font-size="2.07" fill="#000000">END CLAMP KIT 35/40</text>
+<text x="217.15" y="276.42" font-size="2" fill="#000000" textLength="11.79" lengthAdjust="spacingAndGlyphs">MGEC-F35/40</text>
+<text x="230.44" y="276.42" font-size="1.92" fill="#000000" textLength="17.39" lengthAdjust="spacingAndGlyphs">END CLAMP KIT 35/40</text>
 <text x="249.47" y="276.44" font-size="2.07" fill="#000000">AL6005-T5 &amp; SUS304 BOLT</text>
 <text x="306.64" y="234.09" font-size="2.07" fill="#000000">Item</text>
 <text x="313.84" y="234.11" font-size="2.07" fill="#000000">Model</text>
@@ -5749,27 +5749,27 @@
 <text x="255.67" y="234.13" font-size="2.07" fill="#000000">Material</text>
 <text x="267.74" y="234.11" font-size="2.07" fill="#000000">Remark</text>
 <text x="213.21" y="237.92" font-size="2.07" fill="#000000">5</text>
-<text x="218.59" y="237.92" font-size="2.07" fill="#000000">MG-G-GL</text>
+<text x="218.59" y="237.92" font-size="1.9" fill="#000000" textLength="6.84" lengthAdjust="spacingAndGlyphs">MG-G-GL</text>
 <text x="232.01" y="237.92" font-size="2.07" fill="#000000">GROUNDING LUG</text>
 <text x="249.47" y="237.92" font-size="2.07" fill="#000000">AL6005-T5 &amp; SUS304 BOLT</text>
-<text x="128.23" y="259.72" font-size="4" fill="#000000">AL6005-T5 &amp; SUS304 BOLT</text>
+<text x="128.23" y="259.72" font-size="3.89" fill="#000000" textLength="44.62" lengthAdjust="spacingAndGlyphs">AL6005-T5 &amp; SUS304 BOLT</text>
 <text x="212.11" y="199.38" font-size="2.07" fill="#000000">Item</text>
 <text x="219.31" y="199.4" font-size="2.07" fill="#000000">Model</text>
 <text x="233.4" y="199.38" font-size="2.07" fill="#000000">Description</text>
 <text x="255.67" y="199.4" font-size="2.07" fill="#000000">Material</text>
 <text x="267.74" y="199.4" font-size="2.07" fill="#000000">Remark</text>
 <text x="213.19" y="203.21" font-size="2.07" fill="#000000">6</text>
-<text x="218.25" y="203.21" font-size="2.07" fill="#000000">MG-DR-SP</text>
+<text x="218.25" y="203.21" font-size="1.83" fill="#000000" textLength="7.18" lengthAdjust="spacingAndGlyphs">MG-DR-SP</text>
 <text x="232.43" y="203.21" font-size="2.07" fill="#000000">RAIL SPLICE KIT</text>
 <text x="249.47" y="203.21" font-size="2.07" fill="#000000">AL6005-T5 &amp; SUS304 BOLT</text>
-<text x="128.23" y="265.2" font-size="4" fill="#000000">AL6005-T5 &amp; SUS304 BOLT</text>
+<text x="128.23" y="265.2" font-size="3.89" fill="#000000" textLength="44.62" lengthAdjust="spacingAndGlyphs">AL6005-T5 &amp; SUS304 BOLT</text>
 <text x="117.58" y="199.38" font-size="2.07" fill="#000000">Item</text>
 <text x="124.78" y="199.4" font-size="2.07" fill="#000000">Model</text>
 <text x="138.9" y="199.38" font-size="2.07" fill="#000000">Description</text>
 <text x="161.16" y="199.4" font-size="2.07" fill="#000000">Material</text>
 <text x="173.23" y="199.4" font-size="2.07" fill="#000000">Remark</text>
 <text x="118.66" y="203.21" font-size="2.07" fill="#000000">7</text>
-<text x="124.02" y="203.21" font-size="2.07" fill="#000000">MG-G-GC</text>
+<text x="124.02" y="203.21" font-size="1.89" fill="#000000" textLength="6.9" lengthAdjust="spacingAndGlyphs">MG-G-GC</text>
 <text x="137.44" y="203.21" font-size="2.07" fill="#000000">GROUNDING CLIP</text>
 <text x="160.97" y="203.21" font-size="2.07" fill="#000000">SUS304</text>
 <text x="190.92" y="227.08" font-size="1.63" fill="#000000">20</text>

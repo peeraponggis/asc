@@ -13897,7 +13897,7 @@
 <text x="240.62" y="184.41" font-size="4.83" fill="#000000">325</text>
 <text x="240.41" y="175.97" font-size="4.83" fill="#000000">173</text>
 <text x="240.41" y="263.41" font-size="4.83" fill="#000000">100</text>
-<text x="332.3" y="174.76" font-size="6.9" fill="#000000">ผนังคอนกรีต</text>
+<text x="332.3" y="174.76" font-size="6.19" fill="#000000" textLength="28.9" lengthAdjust="spacingAndGlyphs">ผนังคอนกรีต</text>
 <text x="277.26" y="284.4" font-size="6.9" fill="#000000">พื้นคอนกรีต</text>
 <text x="268.99" y="172.3" font-size="6.9" fill="#000000">หลังคาเมทัลชีท</text>
 <text x="244.35" y="206.81" font-size="4.83" fill="#000000">Chain link เบอร์ 14 (2.0 mm.) 2"</text>
@@ -13913,7 +13913,7 @@
 <text x="208.07" y="241.22" font-size="4.83" fill="#000000">PIPE 2"x3.2 mm. HDG</text>
 <text x="331.81" y="238.96" font-size="4.83" fill="#000000">PIPE 2"x3.2 mm.HDG</text>
 <text x="307.66" y="238.96" font-size="4.83" fill="#000000">PIPE 2"x3.2 mm.HDG</text>
-<text x="321.97" y="226.24" font-size="4.83" fill="#000000">Steel Box 2"x1"x2.0 mm.</text>
+<text x="321.97" y="226.24" font-size="4.23" fill="#000000" textLength="39.23" lengthAdjust="spacingAndGlyphs">Steel Box 2"x1"x2.0 mm.</text>
 <text x="271.12" y="254.71" font-size="4.83" fill="#000000">Steel Box 2"x1"x2.0 mm.</text>
 <text x="9.8" y="28.92" font-size="2.72" fill="#000000">A</text>
 <text x="9.8" y="69.26" font-size="2.72" fill="#000000">B</text>
