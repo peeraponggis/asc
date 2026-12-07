@@ -1,20 +1,20 @@
 {
  "app": "ASC Studio",
- "version": "0.253.1",
+ "version": "0.254.0",
  "published": "2026-12-07",
  "notes": [
-  "แผ่นแบบโครงเหล็กรองรับอุปกรณ์ (EQUIPMENT MOUNTING STRUCTURE): ด้านหน้าไม่กลับซ้าย-ขวาแล้ว — วาดตามที่มองจากหน้าเครื่องจริง"
+  "ปุ่มกล่องป้องกัน DC + โครงเหล็กบนแถบเครื่องมือ · ตัวอักษร PUMP SET DETAIL เล็กลง 50% · เส้นชี้ป้ายไม่พาดผ่านแผง/อาคาร · เมาส์ 3D ใหม่: ซูมเข้าหาจุดที่ชี้ · เลื่อนภาพติดเมาส์ · หมุนรอบจุดที่กด · คลิกขวาไม่ติดอีก · …"
  ],
  "requirements": "5f5cf1c500ceec77",
  "package": {
-  "file": "ascs-app-0.253.1.bin",
-  "size": 25978699,
-  "sha256": "d9151d1cc5e32b96da1cf75457818610b1b5296d4d3840917a7cb2b3cb1d5f71"
+  "file": "ascs-app-0.254.0.bin",
+  "size": 25983364,
+  "sha256": "1c22b12141efbda2c9a4a1c8ef1f5858c28c8d5677ebcf7ac6beafc4ab62821c"
  },
  "setup": {
-  "file": "ascs-setup-0.253.1.bin",
-  "size": 59483697,
-  "sha256": "3f05750465413b454196678222f82cd7292dcc8f6f7e494afe24fac5eae30f16",
-  "name": "ASC-Studio-Setup-0.253.1.exe"
+  "file": "ascs-setup-0.254.0.bin",
+  "size": 59500593,
+  "sha256": "029b593f4948d693b0c46a8c45258687e98deca847515ffaf95e745d348b6da5",
+  "name": "ASC-Studio-Setup-0.254.0.exe"
  }
 }
