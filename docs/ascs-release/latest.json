@@ -1,20 +1,20 @@
 {
  "app": "ASC Studio",
- "version": "0.253.0",
+ "version": "0.253.1",
  "published": "2026-12-07",
  "notes": [
-  "กล่องป้องกัน DC ภายนอกเป็นวัตถุ 3D (ปรับ กว้าง/สูง/ลึก/สี · อุปกรณ์ภายในตามมาตรฐาน · SLD) · โครงเหล็กรองรับกลุ่มอุปกรณ์ คำนวณตามน้ำหนัก เข้า BOM รายงานวิศวกรรม และแบบก่อสร้าง · ประตู/ช่องลมในผนังห้อง + ผนังโปร่ง · …"
+  "แผ่นแบบโครงเหล็กรองรับอุปกรณ์ (EQUIPMENT MOUNTING STRUCTURE): ด้านหน้าไม่กลับซ้าย-ขวาแล้ว — วาดตามที่มองจากหน้าเครื่องจริง"
  ],
  "requirements": "5f5cf1c500ceec77",
  "package": {
-  "file": "ascs-app-0.253.0.bin",
-  "size": 25978706,
-  "sha256": "d566008cc7adaaa3a1e57f526e4c864c705e64d3aeb289f057a433c540b152bc"
+  "file": "ascs-app-0.253.1.bin",
+  "size": 25978699,
+  "sha256": "d9151d1cc5e32b96da1cf75457818610b1b5296d4d3840917a7cb2b3cb1d5f71"
  },
  "setup": {
-  "file": "ascs-setup-0.253.0.bin",
-  "size": 59483185,
-  "sha256": "42739290bbc57ea6929e9ccfaeeb8d7850bfc8850d7b951660d0e8497e79c791",
-  "name": "ASC-Studio-Setup-0.253.0.exe"
+  "file": "ascs-setup-0.253.1.bin",
+  "size": 59483697,
+  "sha256": "3f05750465413b454196678222f82cd7292dcc8f6f7e494afe24fac5eae30f16",
+  "name": "ASC-Studio-Setup-0.253.1.exe"
  }
 }
