@@ -1,20 +1,20 @@
 {
  "app": "ASC Studio",
- "version": "0.254.0",
+ "version": "0.255.0",
  "published": "2026-12-07",
  "notes": [
-  "ปุ่มกล่องป้องกัน DC + โครงเหล็กบนแถบเครื่องมือ · ตัวอักษร PUMP SET DETAIL เล็กลง 50% · เส้นชี้ป้ายไม่พาดผ่านแผง/อาคาร · เมาส์ 3D ใหม่: ซูมเข้าหาจุดที่ชี้ · เลื่อนภาพติดเมาส์ · หมุนรอบจุดที่กด · คลิกขวาไม่ติดอีก · …"
+  "toast แสดงแผงที่ต่อสตริงไม่ได้แยกรายอาคาร + ปุ่ม auto-fix เพิ่ม INV/ลบแผงเกิน"
  ],
  "requirements": "5f5cf1c500ceec77",
  "package": {
-  "file": "ascs-app-0.254.0.bin",
-  "size": 25983364,
-  "sha256": "1c22b12141efbda2c9a4a1c8ef1f5858c28c8d5677ebcf7ac6beafc4ab62821c"
+  "file": "ascs-app-0.255.0.bin",
+  "size": 27511677,
+  "sha256": "dbce66763fcd83b22acbc57c330dd4ab192e65f3428dff0a75a6e8ee24a40eaa"
  },
  "setup": {
-  "file": "ascs-setup-0.254.0.bin",
-  "size": 59500593,
-  "sha256": "029b593f4948d693b0c46a8c45258687e98deca847515ffaf95e745d348b6da5",
-  "name": "ASC-Studio-Setup-0.254.0.exe"
+  "file": "ascs-setup-0.255.0.bin",
+  "size": 61001777,
+  "sha256": "0c543d26b75e2ef5aaf6b9937f3f47b45ecd7181e8c9765ead793c1e1c3b76e7",
+  "name": "ASC-Studio-Setup-0.255.0.exe"
  }
 }
