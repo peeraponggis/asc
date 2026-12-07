@@ -1,20 +1,20 @@
 {
  "app": "ASC Studio",
- "version": "0.255.0",
+ "version": "0.256.0",
  "published": "2026-12-07",
  "notes": [
-  "toast แสดงแผงที่ต่อสตริงไม่ได้แยกรายอาคาร + ปุ่ม auto-fix เพิ่ม INV/ลบแผงเกิน"
+  "Super Fast: บังคับเลือกอุปกรณ์จากคลังก่อนวางแผง + ย้าย LV/HV ก่อนจัดสตริง + โครงเหล็กหันหน้าเข้าหาผู้ใช้ + รวมอุปกรณ์ใกล้เคียงขึ้นโครงเหล็ก"
  ],
  "requirements": "5f5cf1c500ceec77",
  "package": {
-  "file": "ascs-app-0.255.0.bin",
-  "size": 27511677,
-  "sha256": "dbce66763fcd83b22acbc57c330dd4ab192e65f3428dff0a75a6e8ee24a40eaa"
+  "file": "ascs-app-0.256.0.bin",
+  "size": 25988715,
+  "sha256": "cbca479234fca53e0c53abc38f4412d1334b720d77121ce0e57cf768cc10928b"
  },
  "setup": {
-  "file": "ascs-setup-0.255.0.bin",
-  "size": 61001777,
-  "sha256": "0c543d26b75e2ef5aaf6b9937f3f47b45ecd7181e8c9765ead793c1e1c3b76e7",
-  "name": "ASC-Studio-Setup-0.255.0.exe"
+  "file": "ascs-setup-0.256.0.bin",
+  "size": 59514417,
+  "sha256": "38e5c79ddf242db56615c367b28d2c8ca5537a729efa7d95fd55da604c6b0814",
+  "name": "ASC-Studio-Setup-0.256.0.exe"
  }
 }
