@@ -1,7 +1,7 @@
 {
  "app": "ASC Studio",
  "version": "0.256.0",
- "published": "2026-12-07",
+ "published": "2026-12-08",
  "notes": [
   "Super Fast: บังคับเลือกอุปกรณ์จากคลังก่อนวางแผง + ย้าย LV/HV ก่อนจัดสตริง + โครงเหล็กหันหน้าเข้าหาผู้ใช้ + รวมอุปกรณ์ใกล้เคียงขึ้นโครงเหล็ก"
  ],
@@ -9,12 +9,12 @@
  "package": {
   "file": "ascs-app-0.256.0.bin",
   "size": 25988715,
-  "sha256": "cbca479234fca53e0c53abc38f4412d1334b720d77121ce0e57cf768cc10928b"
+  "sha256": "83b62a6ebb7e80f06dde1672e868285fb0643b35b2995c216434737480306b59"
  },
  "setup": {
   "file": "ascs-setup-0.256.0.bin",
   "size": 59514417,
-  "sha256": "38e5c79ddf242db56615c367b28d2c8ca5537a729efa7d95fd55da604c6b0814",
+  "sha256": "8360d814a86c4fc573e39f71a9e6c8fd274888a9bbb09bacb3ce6222870ac29a",
   "name": "ASC-Studio-Setup-0.256.0.exe"
  }
 }
