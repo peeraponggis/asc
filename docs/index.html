@@ -2990,7 +2990,11 @@ const APP_MENUS = [
     // hint = คำอธิบายบนช่องติ๊ก · pi_system ยังเปิดเมนู CRM-Pi ใน ASC Studio ด้วย (ASC Studio 0.136.0 · supabase/device-menus.sql)
     { key: 'pi_system',     label: 'Pi-System',     icon: 'fa-building',        url: 'https://pi-system.pages.dev/', hint: 'รวมเมนู CRM-Pi ใน ASC Studio (เว็บ + เครื่องที่ผูกบัญชี)' },
     // Pi monitor ขั้น 5 (1 พ.ย. 2569) · adminOnly = ไม่มีช่องติ๊กให้ผู้ใช้ทั่วไป (มุมมอง presence_status ให้แอดมินเห็นทุกคนเท่านั้น)
-    { key: 'pi_monitor',    label: 'Pi monitor',    icon: 'fa-chart-line',      url: 'pi-monitor.html', adminOnly: true }
+    { key: 'pi_monitor',    label: 'Pi monitor',    icon: 'fa-chart-line',      url: 'pi-monitor.html', adminOnly: true },
+    // สิทธิ์ใช้งานรุ่นเดสก์ท็อป (ลุงพีสั่ง 8 ธ.ค. 2569) · noLink = ไม่แสดงลิงก์ใน sidebar · ใช้เฉพาะช่องติ๊กสิทธิ์ในตารางรายชื่อ
+    // Starter/Pro/Company ได้สิทธิ์อัตโนมัติจาก access_packages.features · admin ติ๊กให้เพิ่มเติมได้ใน user_menus
+    { key: 'ascs_desktop',  label: 'ASCS-Desktop',  icon: 'fa-desktop',         noLink: true, hint: 'ใช้ ASC Studio รุ่นติดตั้งในเครื่อง (เครื่องที่ผูกบัญชี)' },
+    { key: 'asca_desktop',  label: 'ASCA-Desktop',  icon: 'fa-desktop',         noLink: true, hint: 'ใช้ ASC Architect รุ่นติดตั้งในเครื่อง (เครื่องที่ผูกบัญชี)' }
 ];
 
 function canSeeMenu(key) {
@@ -3002,7 +3006,7 @@ function canSeeMenu(key) {
 function renderAppLinks() {
     const box = document.getElementById('app-links');
     if (!box) return;
-    const list = APP_MENUS.filter(m => canSeeMenu(m.key));
+    const list = APP_MENUS.filter(m => !m.noLink && canSeeMenu(m.key));
     box.classList.toggle('hidden', list.length === 0);
     box.innerHTML = list.map(m => `
         <a href="${esc(m.url)}" target="_blank" rel="noopener"
@@ -3019,7 +3023,7 @@ function renderAppLinks() {
    ยังไม่ได้รัน SQL = ADMIN เห็นข้อความให้รันไฟล์ · ผู้ใช้ไม่เห็นการ์ด */
 let ACCESS = {}, ACCESS_PKGS = [], ACCESS_READY = false;
 const FEATURE_LABELS = {
-    ascs: 'ASC Studio', asca: 'ASC Architect', project_plan: 'Project plan',
+    ascs: 'ASC Studio', asca: 'ASC Architect', ascs_desktop: 'ASCS-Desktop', asca_desktop: 'ASCA-Desktop', project_plan: 'Project plan',
     check: 'ตรวจ วสท.', report: 'รายงาน', proposal: 'ข้อเสนอลูกค้า', engineering: 'รายงานวิศวกรรม',
     submission: 'ชุดยื่นการไฟฟ้า', sld_dxf: 'SLD/DXF', logo: 'โลโก้บริษัท', team_share: 'แชร์งานในทีม', watermark: 'PDF มีลายน้ำ'
 };
