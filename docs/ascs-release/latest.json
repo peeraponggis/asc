@@ -1,20 +1,20 @@
 {
  "app": "ASC Studio",
- "version": "0.257.0",
+ "version": "0.257.1",
  "published": "2026-12-08",
  "notes": [
-  "แสดงป้าย \"บัญชีที่ผูก\" พร้อมอีเมลที่มุมขวาของเมนูบาร์ (เฉพาะเดสก์ท็อปที่ผูกเครื่องแล้ว)"
+  "แก้ป้ายบัญชีที่ผูก (link-badge) หายเมื่อเปิด/ปิดเมนู — render() ใน menu.ts เก็บ badge ไว้แล้วใส่กลับหลัง innerHTML"
  ],
  "requirements": "5f5cf1c500ceec77",
  "package": {
-  "file": "ascs-app-0.257.0.bin",
-  "size": 25989496,
-  "sha256": "31e466d879a3f6bda7efd8c801eb6b7902467391d99ac7f65a917c8b9d2eec25"
+  "file": "ascs-app-0.257.1.bin",
+  "size": 25989489,
+  "sha256": "fa4cd42c1c21b061cfedfca85e6dc28c9e27eb1b7b29b08743512d88dc2c5818"
  },
  "setup": {
-  "file": "ascs-setup-0.257.0.bin",
+  "file": "ascs-setup-0.257.1.bin",
   "size": 59515441,
-  "sha256": "d26d5d58ad4a4590a6bde7618fe7bdffe849abf065609d2bf83f301cce671ece",
-  "name": "ASC-Studio-Setup-0.257.0.exe"
+  "sha256": "b9d3f683d95980cb23e870f62ed0ca738f312d1bb3f7790df74255faa9f1f447",
+  "name": "ASC-Studio-Setup-0.257.1.exe"
  }
 }
