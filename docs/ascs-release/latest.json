@@ -1,20 +1,20 @@
 {
  "app": "ASC Studio",
- "version": "0.258.0",
+ "version": "0.259.0",
  "published": "2026-12-08",
  "notes": [
-  "แก้เมนู Super Fast ให้แสดงแผนงานในผู้ช่วย AI แทนทำอัตโนมัติ · เพิ่มเตือนระยะห่างอินเวอร์เตอร์ 30 ซม. ในผลตรวจ · เส้นสายเคลื่อนตามอุปกรณ์พร้อมรักษามุมฉาก"
+  "ผู้ช่วย AI ภายนอก (@bridge ใน VS Code) สั่งงาน ASC Studio ได้: สคริปต์ scripts\\ascs-agent\\ascs_agent.py คุมหน้าต่างด้วย Playwright — เปิดงาน · ตรวจแบบ · เติมค่าตามมาตรฐาน (ตรวจซ้ำทุกขั้น แย่ลง = ย้อนคืน · …"
  ],
  "requirements": "5f5cf1c500ceec77",
  "package": {
-  "file": "ascs-app-0.258.0.bin",
-  "size": 25991310,
-  "sha256": "22315818807128cc292efa0e05a03ae74b13e7bb2e413e4b17a841aeb638cc84"
+  "file": "ascs-app-0.259.0.bin",
+  "size": 26004476,
+  "sha256": "cc62abb0689d2a68f57fe17be35ba7383e7f2b2f7bfa05dc6cdcba3e637635be"
  },
  "setup": {
-  "file": "ascs-setup-0.258.0.bin",
-  "size": 59528241,
-  "sha256": "c79bc5b1aed9d11b5615e74d4b109670be035f17040a3fad7290c2e7480546c1",
-  "name": "ASC-Studio-Setup-0.258.0.exe"
+  "file": "ascs-setup-0.259.0.bin",
+  "size": 59549745,
+  "sha256": "049fbd1a65f8aa578899a09839dcc2dbddee15bab5a38075f80b2c214c2e7862",
+  "name": "ASC-Studio-Setup-0.259.0.exe"
  }
 }
