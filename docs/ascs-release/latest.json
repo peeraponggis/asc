@@ -1,20 +1,20 @@
 {
  "app": "ASC Studio",
- "version": "0.257.1",
+ "version": "0.258.0",
  "published": "2026-12-08",
  "notes": [
-  "แก้ป้ายบัญชีที่ผูก (link-badge) หายเมื่อเปิด/ปิดเมนู — render() ใน menu.ts เก็บ badge ไว้แล้วใส่กลับหลัง innerHTML"
+  "แก้เมนู Super Fast ให้แสดงแผนงานในผู้ช่วย AI แทนทำอัตโนมัติ · เพิ่มเตือนระยะห่างอินเวอร์เตอร์ 30 ซม. ในผลตรวจ · เส้นสายเคลื่อนตามอุปกรณ์พร้อมรักษามุมฉาก"
  ],
  "requirements": "5f5cf1c500ceec77",
  "package": {
-  "file": "ascs-app-0.257.1.bin",
-  "size": 25989489,
-  "sha256": "fa4cd42c1c21b061cfedfca85e6dc28c9e27eb1b7b29b08743512d88dc2c5818"
+  "file": "ascs-app-0.258.0.bin",
+  "size": 25991310,
+  "sha256": "22315818807128cc292efa0e05a03ae74b13e7bb2e413e4b17a841aeb638cc84"
  },
  "setup": {
-  "file": "ascs-setup-0.257.1.bin",
-  "size": 59515441,
-  "sha256": "b9d3f683d95980cb23e870f62ed0ca738f312d1bb3f7790df74255faa9f1f447",
-  "name": "ASC-Studio-Setup-0.257.1.exe"
+  "file": "ascs-setup-0.258.0.bin",
+  "size": 59528241,
+  "sha256": "c79bc5b1aed9d11b5615e74d4b109670be035f17040a3fad7290c2e7480546c1",
+  "name": "ASC-Studio-Setup-0.258.0.exe"
  }
 }
