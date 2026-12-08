@@ -1,20 +1,20 @@
 {
  "app": "ASC Studio",
- "version": "0.256.0",
+ "version": "0.257.0",
  "published": "2026-12-08",
  "notes": [
-  "Super Fast: บังคับเลือกอุปกรณ์จากคลังก่อนวางแผง + ย้าย LV/HV ก่อนจัดสตริง + โครงเหล็กหันหน้าเข้าหาผู้ใช้ + รวมอุปกรณ์ใกล้เคียงขึ้นโครงเหล็ก"
+  "แสดงป้าย \"บัญชีที่ผูก\" พร้อมอีเมลที่มุมขวาของเมนูบาร์ (เฉพาะเดสก์ท็อปที่ผูกเครื่องแล้ว)"
  ],
  "requirements": "5f5cf1c500ceec77",
  "package": {
-  "file": "ascs-app-0.256.0.bin",
-  "size": 25988715,
-  "sha256": "83b62a6ebb7e80f06dde1672e868285fb0643b35b2995c216434737480306b59"
+  "file": "ascs-app-0.257.0.bin",
+  "size": 25989496,
+  "sha256": "31e466d879a3f6bda7efd8c801eb6b7902467391d99ac7f65a917c8b9d2eec25"
  },
  "setup": {
-  "file": "ascs-setup-0.256.0.bin",
-  "size": 59514417,
-  "sha256": "8360d814a86c4fc573e39f71a9e6c8fd274888a9bbb09bacb3ce6222870ac29a",
-  "name": "ASC-Studio-Setup-0.256.0.exe"
+  "file": "ascs-setup-0.257.0.bin",
+  "size": 59515441,
+  "sha256": "d26d5d58ad4a4590a6bde7618fe7bdffe849abf065609d2bf83f301cce671ece",
+  "name": "ASC-Studio-Setup-0.257.0.exe"
  }
 }
