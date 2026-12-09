@@ -1,20 +1,20 @@
 {
  "app": "ASC Studio",
- "version": "0.261.0",
+ "version": "0.262.0",
  "published": "2026-12-10",
  "notes": [
-  "พารามิเตอร์ระบบ: ซ่อนค่าที่ไม่ใช้กับงาน (หม้อแปลง · Bifaciality · ตัวคูณด้านหลังแผง) · คำนวณตัวคูณด้านหลังแผงจากระยะแถว · Bifaciality ตามชนิดเซลล์แก้ได้ · ปุ่มตั้งเป็นค่าเริ่มต้นของฉัน ใส่ให้งานใหม่และแก้ต่อได้"
+  "piBot สั่งงานแบบ @bridge: เปิดงานตามชื่อ · แก้ข้อมูลตามมาตรฐาน (ตรวจซ้ำ ย้อนขั้นที่แย่ลง) · เปิดรายงานแบบก่อสร้าง · ตัวเลือก ⚙️ ทำเองไม่ต้องถาม (ยังมีการ์ด + ย้อน)"
  ],
  "requirements": "5f5cf1c500ceec77",
  "package": {
-  "file": "ascs-app-0.261.0.bin",
-  "size": 26011130,
-  "sha256": "5bc353a763dc2999b700735b2d555b2f131ad5ad2371bb91fe6ed690e3c7aa5a"
+  "file": "ascs-app-0.262.0.bin",
+  "size": 26138512,
+  "sha256": "9d0e9a7c5fe984e0a52bf291ab95e34c68e3c660e84ed2939d0de8810a63d384"
  },
  "setup": {
-  "file": "ascs-setup-0.261.0.bin",
-  "size": 59568177,
-  "sha256": "d868ad63b5a0378e0b023f24b7579af95cdf41e6cd16143abcbfd1defa4886d9",
-  "name": "ASC-Studio-Setup-0.261.0.exe"
+  "file": "ascs-setup-0.262.0.bin",
+  "size": 59713585,
+  "sha256": "4f09e5b81b76f4c293f9f391e0ef500db88e02d64b3ef73795502020109067bf",
+  "name": "ASC-Studio-Setup-0.262.0.exe"
  }
 }
