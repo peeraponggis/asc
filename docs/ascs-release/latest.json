@@ -1,20 +1,20 @@
 {
  "app": "ASC Studio",
- "version": "0.259.0",
- "published": "2026-12-08",
+ "version": "0.260.0",
+ "published": "2026-12-10",
  "notes": [
-  "ผู้ช่วย AI ภายนอก (@bridge ใน VS Code) สั่งงาน ASC Studio ได้: สคริปต์ scripts\\ascs-agent\\ascs_agent.py คุมหน้าต่างด้วย Playwright — เปิดงาน · ตรวจแบบ · เติมค่าตามมาตรฐาน (ตรวจซ้ำทุกขั้น แย่ลง = ย้อนคืน · …"
+  "ช่องกรอกเส้นผ่านศูนย์กลางนอกของสาย (OD) · ระดับ DVC สายแบตเตอรี่/ตู้โหลดสำรอง (อัตโนมัติ C) · สาย PV ไม่อยู่ในตาราง 5-48 แจ้งเป็นข้อมูล (วสท. 2568 ภาคผนวก ณ) · สคริปต์ผู้ช่วยเปิดแบบก่อสร้างลองใหม่เอง 3 ครั้ง"
  ],
  "requirements": "5f5cf1c500ceec77",
  "package": {
-  "file": "ascs-app-0.259.0.bin",
-  "size": 26004476,
-  "sha256": "cc62abb0689d2a68f57fe17be35ba7383e7f2b2f7bfa05dc6cdcba3e637635be"
+  "file": "ascs-app-0.260.0.bin",
+  "size": 26008023,
+  "sha256": "171ccd557ddcf9d696a37d702433509a8e44304ddb2c22102d74405bcb122422"
  },
  "setup": {
-  "file": "ascs-setup-0.259.0.bin",
-  "size": 59549745,
-  "sha256": "049fbd1a65f8aa578899a09839dcc2dbddee15bab5a38075f80b2c214c2e7862",
-  "name": "ASC-Studio-Setup-0.259.0.exe"
+  "file": "ascs-setup-0.260.0.bin",
+  "size": 59558449,
+  "sha256": "5d50b9a52967c51b1c5af02d2cc164a71dcca2e74f88bee1f9c0b2a7cda0d993",
+  "name": "ASC-Studio-Setup-0.260.0.exe"
  }
 }
