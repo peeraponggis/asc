@@ -1,20 +1,20 @@
 {
  "app": "ASC Studio",
- "version": "0.264.3",
+ "version": "0.264.5",
  "published": "2026-12-10",
  "notes": [
-  "จัดอุปกรณ์บนโครงเหล็กรองรับแยกฟาร์ม กล่อง DC ใต้ inverter และเดินสายตามฟาร์ม"
+  "ตรวจรอบสุดท้าย SPM โครงเหล็กตามอาคาร สายเสาเกาะลูกถ้วย ตัดสายเมนผิด"
  ],
  "requirements": "5f5cf1c500ceec77",
  "package": {
-  "file": "ascs-app-0.264.3.bin",
-  "size": 26172517,
-  "sha256": "f1ad28e83d675645f91275700666929ea1ad0fa66320f17f5e088dcbc2525d77"
+  "file": "ascs-app-0.264.5.bin",
+  "size": 26173878,
+  "sha256": "28ebbeaa2d82afede8004c60e0325e9bb09ec7d8dbb1e0236e48e6f0f8e17e72"
  },
  "setup": {
-  "file": "ascs-setup-0.264.3.bin",
-  "size": 59789361,
-  "sha256": "a6aebe0263b323cd1cdb5aea8661c20263fb9c576067c269daed14e40bc9490d",
-  "name": "ASC-Studio-Setup-0.264.3.exe"
+  "file": "ascs-setup-0.264.5.bin",
+  "size": 59791921,
+  "sha256": "586ac9f97755ce32985b2b3272435ef621075cb0374c0ddbf6c1f05224ad95d4",
+  "name": "ASC-Studio-Setup-0.264.5.exe"
  }
 }
