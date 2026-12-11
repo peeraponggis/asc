@@ -2986,6 +2986,8 @@ const APP_MENUS = [
     // 4.15.0: ย้ายมา aisolar.dev/survey/ (บัญชีเดียวกัน) · หน้า Survey ตรวจสิทธิ์เองด้วย · ลิงก์ github.io เดิมพามาที่นี่
     { key: 'survey',        label: 'Survey',        icon: 'fa-map-location-dot', url: 'survey/' },
     { key: 'project_plan',  label: 'Project Plan',  icon: 'fa-diagram-project', url: 'https://peeraponggis.github.io/aisolar2/project_plan_spa.html' },
+    // Pi Project Plan (ลุงพีสั่ง 11 ธ.ค. 2569) · โปรแกรมแยก ใช้ฐานข้อมูลร่วมของทีม 7 คน (pi_team ใน Supabase) — เมนูนี้แสดงให้เฉพาะคนใน pi_team + แอดมินติ๊กให้ใน user_menus (ด่านจริงอยู่ที่ pi_team / RLS ของ Pi)
+    { key: 'pi_project_plan', label: 'Pi Project Plan', icon: 'fa-diagram-project', url: 'https://peeraponggis.github.io/aisolar2/pi_project_plan.html', hint: 'เฉพาะทีมงาน 7 คน (ตรวจ pi_team อีกชั้นในตัวโปรแกรม)' },
     { key: 'asc_architect', label: 'ASC Architect', icon: 'fa-compass-drafting', url: 'architec/index.html' },
     // hint = คำอธิบายบนช่องติ๊ก · pi_system ยังเปิดเมนู CRM-Pi ใน ASC Studio ด้วย (ASC Studio 0.136.0 · supabase/device-menus.sql)
     { key: 'pi_system',     label: 'Pi-System',     icon: 'fa-building',        url: 'https://pi-system.pages.dev/', hint: 'รวมเมนู CRM-Pi ใน ASC Studio (เว็บ + เครื่องที่ผูกบัญชี)' },
@@ -3023,7 +3025,7 @@ function renderAppLinks() {
    ยังไม่ได้รัน SQL = ADMIN เห็นข้อความให้รันไฟล์ · ผู้ใช้ไม่เห็นการ์ด */
 let ACCESS = {}, ACCESS_PKGS = [], ACCESS_READY = false;
 const FEATURE_LABELS = {
-    ascs: 'ASC Studio', asca: 'ASC Architect', ascs_desktop: 'ASCS-Desktop', asca_desktop: 'ASCA-Desktop', project_plan: 'Project plan',
+    ascs: 'ASC Studio', asca: 'ASC Architect', ascs_desktop: 'ASCS-Desktop', asca_desktop: 'ASCA-Desktop', project_plan: 'Project plan', pi_project_plan: 'Pi Project Plan',
     check: 'ตรวจ วสท.', report: 'รายงาน', proposal: 'ข้อเสนอลูกค้า', engineering: 'รายงานวิศวกรรม',
     submission: 'ชุดยื่นการไฟฟ้า', sld_dxf: 'SLD/DXF', logo: 'โลโก้บริษัท', team_share: 'แชร์งานในทีม', watermark: 'PDF มีลายน้ำ'
 };
