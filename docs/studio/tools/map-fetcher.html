@@ -230,7 +230,8 @@ footer{max-width:1180px;margin:0 auto;padding:0 14px 30px;font-size:12px;color:v
         <input type="file" id="fImport" multiple accept=".png,.jpg,.jpeg,.pgw,.jgw,.wld,.pngw,.jpgw,.prj,.json,image/png,image/jpeg" style="display:none"></label>
       <button class="btn sm" id="bSelfTest" title="ตรวจสูตรคณิตภายใน">🧪 ตรวจสูตร</button>
     </div>
-    <div class="small">บันทึก/ดาวน์โหลดได้ 4 ไฟล์: ภาพ · world file · .prj (3 ไฟล์นี้นำเข้า ASC ENTERPRISES) · <b>.mapfetch.json</b> (เก็บกรอบครอบตัด จุดอ้างอิง URL ไว้ให้ <b>📂 นำเข้างานเดิม</b> กลับมาแก้ต่อได้ครบ)</div>
+    <div class="small">บันทึก/ดาวน์โหลดได้ 4 ไฟล์: ภาพ · world file · .prj (3 ไฟล์นี้นำเข้า ASC ENTERPRISES) · <b>.mapfetch.json</b> (เก็บกรอบครอบตัด จุดอ้างอิง URL ไว้ให้ <b>📂 นำเข้างานเดิม</b> กลับมาแก้ต่อได้ครบ)<br>
+    ปุ่ม <b>📤 ส่งเข้าผังหลังคา</b>: ภาพนี้จะถูกเก็บเป็น <b>ภาพอ้างอิง</b> (ปิด/เปิดและความทึบแยกที่ปุ่ม ภาพอ้างอิง ถัดจากปุ่ม แผนที่ ในหน้าออกแบบ) และโปรแกรมจะ<b>ดึงภาพดาวเทียมเป็นภาพพื้นหลัก</b>ให้คลุมพื้นที่เดียวกันโดยอัตโนมัติ เหมือนปุ่มดึงแผนที่จากพิกัดโครงการ</div>
     <div id="saveMsg"></div>
     <div class="small" id="cornerOut"></div>
   </div>
@@ -1412,8 +1413,10 @@ $('bSend').onclick = async () => {
     const dataUrl = await new Promise((res, rej) => {
       const fr = new FileReader(); fr.onload = () => res(fr.result); fr.onerror = () => rej(new Error('อ่านภาพไม่ได้')); fr.readAsDataURL(blob);
     });
-    TARGET.postMessage({ kind: 'asc.mapfetch.backdrop', name: names().img, wfText: worldFileText(RESULT), dataUrl }, location.origin);
-    setMsg('saveMsg', 'ok', 'ส่งเข้าผังหลังคาแล้ว — กำลังสลับหน้าให้');
+    // refImage: ภาพนี้เป็นภาพอ้างอิง (จากไฟล์/คลิปบอร์ด + ปักจุด) — ฝั่งแอปจะเก็บเป็นภาพอ้างอิง
+    // แล้วดึงภาพดาวเทียมเป็นภาพพื้นหลักให้คลุมพื้นที่เดียวกันโดยอัตโนมัติ (แยกจากทางส่งโฉนดที่ต้องใช้ภาพเดียวกันเป๊ะ)
+    TARGET.postMessage({ kind: 'asc.mapfetch.backdrop', name: names().img, wfText: worldFileText(RESULT), dataUrl, refImage: true }, location.origin);
+    setMsg('saveMsg', 'ok', 'ส่งเข้าผังหลังคาแล้ว — กำลังสลับหน้าให้ (ภาพนี้จะเป็นภาพอ้างอิง และโปรแกรมจะดึงภาพดาวเทียมเป็นพื้นหลักให้ด้วย)');
   } catch (e) { setMsg('saveMsg', 'err', 'ส่งเข้าแอปไม่สำเร็จ: ' + (e && e.message ? e.message : e)); }
 };
 
