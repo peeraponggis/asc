@@ -1,20 +1,20 @@
 {
  "app": "ASC Studio",
- "version": "0.265.1",
+ "version": "0.265.2",
  "published": "2026-12-12",
  "notes": [
-  "เปิดรุ่นในเครื่องทุกครั้งเริ่มที่หน้าแรก + เคลียร์งานค้าง (autosave) ตอนเปิด"
+  "ปุ่มกลางจอใต้ปุ่มเลื่อนภาพ + แผงผู้ช่วยยุบอัตโนมัติ + เอกสาร UI-MAP และความรู้ piBot ชุดหน้าจอ/พิกัด"
  ],
  "requirements": "5f5cf1c500ceec77",
  "package": {
-  "file": "ascs-app-0.265.1.bin",
-  "size": 26178100,
-  "sha256": "a473e11ded3bc04388e37e8b3c10a17e6efb30f3e04dd1b9e6ece66bf5180903"
+  "file": "ascs-app-0.265.2.bin",
+  "size": 26186109,
+  "sha256": "b96339f86b2e097870851e3571f2103bf7eb5b5a1aa85567188a6a433ba9770d"
  },
  "setup": {
-  "file": "ascs-setup-0.265.1.bin",
-  "size": 59813937,
-  "sha256": "1b2a585de154e2656c06fc36092c071f45a7403e0945abe1e0eea7def6ffbbdb",
-  "name": "ASC-Studio-Setup-0.265.1.exe"
+  "file": "ascs-setup-0.265.2.bin",
+  "size": 59852849,
+  "sha256": "eb401d3a94b0ce3b43c21a9ce2f8ff828332eac62936165d6007eff5f11c5207",
+  "name": "ASC-Studio-Setup-0.265.2.exe"
  }
 }
