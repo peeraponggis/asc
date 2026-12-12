@@ -1,20 +1,20 @@
 {
  "app": "ASC Studio",
- "version": "0.265.0",
- "published": "2026-12-11",
+ "version": "0.265.1",
+ "published": "2026-12-12",
  "notes": [
-  "Map Fetcher ส่งภาพอ้างอิงเข้าผังหลังคาคู่กับภาพดาวเทียมพื้นหลักที่ดึงอัตโนมัติให้คลุมพื้นที่เดียวกัน + ปุ่มภาพอ้างอิงถัดจากปุ่มแผนที่และความทึบแยกในหน้าออกแบบ โดย ลุงพี"
+  "เปิดรุ่นในเครื่องทุกครั้งเริ่มที่หน้าแรก + เคลียร์งานค้าง (autosave) ตอนเปิด"
  ],
  "requirements": "5f5cf1c500ceec77",
  "package": {
-  "file": "ascs-app-0.265.0.bin",
-  "size": 26178058,
-  "sha256": "c469346ebbec14919abadb362fc0d79baa1a13f7ab08363c44426a3883bf7f53"
+  "file": "ascs-app-0.265.1.bin",
+  "size": 26178100,
+  "sha256": "a473e11ded3bc04388e37e8b3c10a17e6efb30f3e04dd1b9e6ece66bf5180903"
  },
  "setup": {
-  "file": "ascs-setup-0.265.0.bin",
-  "size": 59813425,
-  "sha256": "dd885f1cb41e964c2da6fc4eef75c5c8ab141c335eb086adbcf9169306fa915e",
-  "name": "ASC-Studio-Setup-0.265.0.exe"
+  "file": "ascs-setup-0.265.1.bin",
+  "size": 59813937,
+  "sha256": "1b2a585de154e2656c06fc36092c071f45a7403e0945abe1e0eea7def6ffbbdb",
+  "name": "ASC-Studio-Setup-0.265.1.exe"
  }
 }
