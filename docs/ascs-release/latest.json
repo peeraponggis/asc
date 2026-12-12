@@ -1,20 +1,20 @@
 {
  "app": "ASC Studio",
- "version": "0.265.2",
+ "version": "0.266.0",
  "published": "2026-12-12",
  "notes": [
-  "ปุ่มกลางจอใต้ปุ่มเลื่อนภาพ + แผงผู้ช่วยยุบอัตโนมัติ + เอกสาร UI-MAP และความรู้ piBot ชุดหน้าจอ/พิกัด"
+  "แถบปุ่มมุมมองรวมก้อนเดียวทุกชุด (แผนที่/ภาพอ้างอิง/ป้าย+ช่องปรับ) เปลี่ยนชื่อ Rails เป็น Mountings ย้าย/หมุนภาพอ้างอิงบนจอหลักได้ ปุ่มกลางจอจัดวัตถุทั้งหมดทุกอาคาร เมาส์แบบสากลแผนที่ (ซ้ายเลื่อน ขวาหมุน ล้อซูม) …"
  ],
  "requirements": "5f5cf1c500ceec77",
  "package": {
-  "file": "ascs-app-0.265.2.bin",
-  "size": 26186109,
-  "sha256": "b96339f86b2e097870851e3571f2103bf7eb5b5a1aa85567188a6a433ba9770d"
+  "file": "ascs-app-0.266.0.bin",
+  "size": 26188800,
+  "sha256": "78157f172fee8be81d1664be9e95d9afa320b2149ae73f3f7f8909de15b53df7"
  },
  "setup": {
-  "file": "ascs-setup-0.265.2.bin",
-  "size": 59852849,
-  "sha256": "eb401d3a94b0ce3b43c21a9ce2f8ff828332eac62936165d6007eff5f11c5207",
-  "name": "ASC-Studio-Setup-0.265.2.exe"
+  "file": "ascs-setup-0.266.0.bin",
+  "size": 59863089,
+  "sha256": "dd7303415003dbf9c562e3651aefd61f445122b532056933780e6ccb3b579a6d",
+  "name": "ASC-Studio-Setup-0.266.0.exe"
  }
 }
