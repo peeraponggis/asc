@@ -150,7 +150,7 @@ footer{max-width:1180px;margin:0 auto;padding:0 14px 30px;font-size:12px;color:v
       <button class="btn sm on" data-tool="crop" title="ลากกรอบรอบบ้าน/พื้นที่ที่ต้องการ — ภาพที่ส่งเข้าผังหลังคาหรือบันทึกจะเหลือเฉพาะในกรอบ (ไม่ครอบ = ใช้ทั้งภาพ)">✂️ ลากกรอบครอบตัด</button>
       <button class="btn sm" data-tool="scale" title="ลากเส้นทับแถบสเกลของ Google Maps (มุมขวาล่าง เช่น 20 m) จากปลายซ้ายถึงปลายขวา แล้วใส่ค่าบนแถบในขั้น 3 — ใช้หาขนาดจริง (เมตร/พิกเซล) เฉพาะเมื่อ URL ลงท้าย z">📏 ลากทาบสเกลบาร์</button>
       <button class="btn sm" data-tool="gcp" title="คลิกจุดบนภาพที่รู้พิกัดจริง (เช่น มุมรั้ว เสาไฟ) แล้วใส่ lat,lng ในขั้น 3 โหมด B — ใช้กับภาพที่ไม่มี URL (Google Earth / ภาพถ่ายโดรน)">📍 ปักจุดอ้างอิง</button>
-      <button class="btn sm" data-tool="pan" title="ลากเพื่อเลื่อนภาพที่ซูมไว้ (หรือกดปุ่มกลางเมาส์ลากได้ทุกเครื่องมือ)">✋ เลื่อนภาพ</button>
+      <button class="btn sm" data-tool="pan" title="ลากเพื่อเลื่อนภาพ (หรือปุ่มกลาง/ขวาลาก หรือกด Space ค้าง+ซ้ายลาก ใช้ได้ทุกเครื่องมือ)">✋ เลื่อนภาพ</button>
       <button class="btn sm" id="bResetCrop" title="ยกเลิกกรอบครอบตัด ใช้ภาพทั้งหมด">↺ ใช้ทั้งภาพ</button>
       <span style="flex:1"></span>
       <button class="btn sm" id="bZoomOut" title="ซูมออก (หรือหมุนล้อเมาส์ลง)">🔍−</button>
@@ -264,7 +264,7 @@ footer{max-width:1180px;margin:0 auto;padding:0 14px 30px;font-size:12px;color:v
       <button class="btn sm" data-dtool="line" title="คลิกตามแนว เช่น แนวถนน แนวลำราง แล้วกด ✓ จบรูปนี้">✏️ วาดเส้น (polyline)</button>
       <button class="btn sm" data-dtool="pt" title="คลิกครั้งเดียว = หมุดหลักเขต 1 จุด">• จุด (หลักเขต)</button>
       <button class="btn sm" data-dtool="del" title="คลิกใกล้รูปที่ต้องการลบ">🗑 ลบรูป</button>
-      <button class="btn sm" data-dtool="pan" title="ลากเพื่อเลื่อนภาพ (หรือกดปุ่มกลางเมาส์ลากได้ทุกเครื่องมือ)">✋ เลื่อนภาพ</button>
+      <button class="btn sm" data-dtool="pan" title="ลากเพื่อเลื่อนภาพ (หรือปุ่มกลาง/ขวาลาก หรือกด Space ค้าง+ซ้ายลาก ใช้ได้ทุกเครื่องมือ)">✋ เลื่อนภาพ</button>
       <span style="flex:1"></span>
       <button class="btn sm" id="dZoomOut" title="ซูมออก (หรือหมุนล้อเมาส์ลง)">🔍−</button>
       <span class="small" id="dZoomPct" style="min-width:46px;text-align:center">100%</span>
@@ -361,7 +361,7 @@ footer{max-width:1180px;margin:0 auto;padding:0 14px 30px;font-size:12px;color:v
         <label class="small"><input type="checkbox" id="pLDeed" checked> ⬟ เส้นที่วาดบนภาพโฉนด</label>
         <label class="small"><input type="checkbox" id="pLPins" checked> 📍 จุดอ้างอิง</label>
         <span style="flex:1"></span>
-        <span class="small">เลื่อนภาพ: ปุ่มกลางเมาส์ลาก · ซูม: ล้อเมาส์</span>
+        <span class="small">เลื่อนภาพ: ปุ่มกลาง/ขวาลาก หรือ Space ค้าง+ซ้าย · ซูม: ล้อเมาส์</span>
       </div>
       <div id="pSatMsg"></div>
       <table class="pts"><thead><tr><th style="width:26px">#</th><th>จุดอ้างอิง — พิกเซลบนภาพโฉนด</th><th>พิกัดที่อ่านได้จากภาพดาวเทียม</th><th style="width:34px"></th></tr></thead>
@@ -700,10 +700,14 @@ function draw() {
   });
 }
 
-/* เลื่อนภาพ: เครื่องมือ ✋ หรือปุ่มกลางเมาส์ (ใช้ได้ทุกเครื่องมือ) — ต้องมาก่อนตัวจัดการลากกรอบ */
+/* เลื่อนภาพแบบสากล: ✋ / ปุ่มกลาง / ปุ่มขวา / Space ค้าง+ซ้าย (ใช้ได้ทุกเครื่องมือ) — ต้องมาก่อนตัวจัดการลากกรอบ (ลุงพีอนุมัติ 12 ธ.ค. 2569) */
+let mfSpacePan = false;
+window.addEventListener('keydown', (e) => { if (e.code === 'Space' && !(e.target && e.target.closest && e.target.closest('input, textarea, select, [contenteditable="true"]'))) { mfSpacePan = true; e.preventDefault(); } });
+window.addEventListener('keyup', (e) => { if (e.code === 'Space') mfSpacePan = false; });
+window.addEventListener('blur', () => { mfSpacePan = false; });
 cv.addEventListener('pointerdown', (e) => {
   if (!st.bmp) return;
-  if (st.tool !== 'pan' && e.button !== 1) return;
+  if (st.tool !== 'pan' && e.button !== 1 && e.button !== 2 && !(mfSpacePan && e.button === 0)) return;
   e.preventDefault();
   const c = toCv(e);
   st.pan = { cx: c.x, cy: c.y, ox: st.view.ox, oy: st.view.oy, id: e.pointerId };
@@ -719,7 +723,7 @@ cv.addEventListener('pointermove', (e) => {
 const endPan = (e) => { if (st.pan && e.pointerId === st.pan.id) st.pan = null; };
 cv.addEventListener('pointerup', endPan, true);
 cv.addEventListener('pointercancel', endPan, true);
-cv.addEventListener('contextmenu', (e) => { if (st.tool === 'pan') e.preventDefault(); });
+cv.addEventListener('contextmenu', (e) => { if (st.bmp) e.preventDefault(); });
 cv.addEventListener('wheel', (e) => {
   if (!st.bmp) return;
   e.preventDefault();
@@ -730,7 +734,7 @@ $('bZoomIn').onclick = () => { if (st.bmp) zoomAt(cv.width / 2, cv.height / 2, s
 $('bZoomOut').onclick = () => { if (st.bmp) zoomAt(cv.width / 2, cv.height / 2, st.view.s / 1.5); };
 
 cv.addEventListener('pointerdown', (e) => {
-  if (!st.bmp || st.tool === 'pan' || e.button !== 0) return;
+  if (!st.bmp || st.tool === 'pan' || e.button !== 0 || mfSpacePan) return;
   const p = toImg(e);
   if (st.tool === 'gcp') {
     st.gcps.push({ u: Math.round(p.u), v: Math.round(p.v), lat: null, lng: null });
@@ -766,7 +770,7 @@ const TOOL_HELP = {
   crop: '✂️ <b>ครอบตัด</b>: ลากกรอบรอบบ้านที่จะออกแบบ (ให้เผื่อรอบ ๆ เล็กน้อย) — ภาพที่ <b>ส่งเข้าผังหลังคา/บันทึก</b> จะเหลือเฉพาะในกรอบเขียว ภาพเล็กลง โหลดเร็ว · ไม่ลาก = ใช้ทั้งภาพ · ↺ ใช้ทั้งภาพ = ยกเลิกกรอบ',
   scale: '📏 <b>สเกลบาร์</b> = แถบวัดระยะที่มุมขวาล่างของ Google Maps (เช่น ━━ 20 m) · ลากเส้นทับแถบจาก <b>ปลายซ้ายถึงปลายขวาพอดี</b> แล้วใส่ตัวเลขที่เขียนบนแถบในขั้น 3 → โปรแกรมรู้ว่า 1 พิกเซล = กี่เมตร (ใช้ให้ขนาดบ้านบนผังถูกต้อง) · <b>จำเป็นเฉพาะ URL ที่ลงท้าย z</b> (มุมมองแผนที่) · มุมมองดาวเทียม URL ลงท้าย m ไม่ต้องลาก (ลากไว้ = ใช้ตรวจไขว้)',
   gcp: '📍 <b>จุดอ้างอิง</b>: คลิกจุดบนภาพที่รู้พิกัดจริงอย่างน้อย 2–3 จุดให้ห่างกัน (มุมรั้ว เสาไฟ หัวมุมถนน) แล้วใส่ lat,lng ในขั้น 3 โหมด B — ใช้กับภาพที่ไม่มี URL เช่น Google Earth หรือโดรน<br><b>ซูมเข้าไปก่อนปักทุกครั้ง</b> (ล้อเมาส์) — ปักบนภาพย่อคลาดได้หลายเมตรบนพื้นจริง',
-  pan: '✋ <b>เลื่อนภาพ</b>: ลากเพื่อเลื่อนภาพที่ซูมไว้ · <b>ล้อเมาส์</b> = ซูมเข้า/ออกตรงตำแหน่งเคอร์เซอร์ · <b>ปุ่มกลางเมาส์</b>ลากได้ทุกเครื่องมือโดยไม่ต้องสลับมาที่นี่ · กรอบครอบตัดและสเกลบาร์ที่ลากไว้ไม่ขยับตามการซูม',
+  pan: '✋ <b>เลื่อนภาพ</b>: ลากเพื่อเลื่อนภาพที่ซูมไว้ · <b>ล้อเมาส์</b> = ซูมเข้า/ออกตรงตำแหน่งเคอร์เซอร์ · <b>ปุ่มกลาง/ขวาลาก</b> หรือกด <b>Space ค้าง+ซ้ายลาก</b> เลื่อนภาพได้ทุกเครื่องมือโดยไม่ต้องสลับมาที่นี่ · กรอบครอบตัดและสเกลบาร์ที่ลากไว้ไม่ขยับตามการซูม',
 };
 function showToolHelp() { $('toolHelp').innerHTML = TOOL_HELP[st.tool] ?? ''; }
 $('toolbar').addEventListener('click', (e) => {
@@ -1660,7 +1664,7 @@ const D_TOOL_HELP = {
   line: '✏️ <b>วาดเส้น</b>: คลิกตามแนวที่ต้องการ (แนวถนน ลำราง ท่อ แนวเขตด้านเดียว) แล้วกด <b>✓ จบรูปนี้</b>',
   pt: '• <b>จุด</b>: คลิกครั้งเดียว = หมุดหลักเขต 1 จุด (ไว้เทียบตำแหน่งบนผัง)',
   del: '🗑 <b>ลบรูป</b>: คลิกใกล้รูปที่ต้องการลบ — ลบได้ทั้งรูปปิด เส้น และจุด (จุดอ้างอิงลบที่ขั้น 3)',
-  pan: '✋ <b>เลื่อนภาพ</b>: ลากเพื่อเลื่อนภาพที่ซูมไว้ · <b>ล้อเมาส์</b> = ซูมเข้า/ออกตรงตำแหน่งเคอร์เซอร์ · <b>ปุ่มกลางเมาส์</b>ลากได้ทุกเครื่องมือโดยไม่ต้องสลับมาที่นี่',
+  pan: '✋ <b>เลื่อนภาพ</b>: ลากเพื่อเลื่อนภาพที่ซูมไว้ · <b>ล้อเมาส์</b> = ซูมเข้า/ออกตรงตำแหน่งเคอร์เซอร์ · <b>ปุ่มกลาง/ขวาลาก</b> หรือกด <b>Space ค้าง+ซ้ายลาก</b> เลื่อนภาพได้ทุกเครื่องมือโดยไม่ต้องสลับมาที่นี่',
 };
 function dShowToolHelp() { $('dToolHelp').innerHTML = D_TOOL_HELP[dd.tool] || ''; }
 $('dToolbar').addEventListener('click', (e) => {
@@ -1687,10 +1691,10 @@ function dFinishDraft() {
 $('dFinish').onclick = dFinishDraft;
 $('dUndo').onclick = () => { if (dd.draft && dd.draft.pts.length) { dd.draft.pts.pop(); if (!dd.draft.pts.length) dd.draft = null; dDraftBtns(); dDraw(); } };
 
-/* เลื่อนภาพ: เครื่องมือ ✋ หรือปุ่มกลางเมาส์ (ใช้ได้ทุกเครื่องมือ ไม่ต้องสลับ) */
+/* เลื่อนภาพแบบสากล: ✋ / ปุ่มกลาง / ปุ่มขวา / Space ค้าง+ซ้าย (ใช้ได้ทุกเครื่องมือ ไม่ต้องสลับ) */
 dcv.addEventListener('pointerdown', (e) => {
   if (!dd.bmp) return;
-  if (dd.tool !== 'pan' && e.button !== 1) return;
+  if (dd.tool !== 'pan' && e.button !== 1 && e.button !== 2 && !(mfSpacePan && e.button === 0)) return;
   e.preventDefault();
   const c = dToCv(e);
   dd.pan = { cx: c.x, cy: c.y, ox: dd.view.ox, oy: dd.view.oy, id: e.pointerId };
@@ -1706,7 +1710,7 @@ dcv.addEventListener('pointermove', (e) => {
 const dEndPan = (e) => { if (dd.pan && e.pointerId === dd.pan.id) dd.pan = null; };
 dcv.addEventListener('pointerup', dEndPan);
 dcv.addEventListener('pointercancel', dEndPan);
-dcv.addEventListener('contextmenu', (e) => { if (dd.tool === 'pan') e.preventDefault(); });
+dcv.addEventListener('contextmenu', (e) => { if (dd.bmp) e.preventDefault(); });
 /* ล้อเมาส์ = ซูมที่เคอร์เซอร์ (touchpad บีบนิ้วส่ง ctrl+wheel มาทางเดียวกัน) */
 dcv.addEventListener('wheel', (e) => {
   if (!dd.bmp) return;
@@ -1719,7 +1723,7 @@ $('dZoomOut').onclick = () => { if (dd.bmp) dZoomAt(dcv.width / 2, dcv.height / 
 $('dZoomFit').onclick = () => { if (dd.bmp) { dFit(); dDraw(); dZoomLabel(); } };
 
 dcv.addEventListener('pointerdown', (e) => {
-  if (!dd.bmp || dd.tool === 'pan' || e.button !== 0) return;
+  if (!dd.bmp || dd.tool === 'pan' || e.button !== 0 || mfSpacePan) return;
   const p = dToImg(e), u = Math.round(p.u * 10) / 10, v = Math.round(p.v * 10) / 10;
   if (dd.tool === 'gcp') { dd.gcps.push({ u, v, lat: null, lng: null }); dRenderGcps(); dDraw(); dRecompute(); return; }
   if (dd.tool === 'pt') { dd.shapes.push({ kind: 'point', pts: [{ u, v }], label: '' }); dDraw(); dRecompute(); return; }
@@ -2111,9 +2115,9 @@ $('dPickWrap').addEventListener('click', (e) => { if (e.target === $('dPickWrap'
 
 ['L', 'R'].forEach((side) => {
   const cv = PCV[side];
-  /* เลื่อนภาพด้วยปุ่มกลางเมาส์ (คลิกซ้ายสงวนไว้ให้การปักจุด) */
+  /* เลื่อนภาพแบบสากล: ปุ่มกลาง/ขวา หรือ Space ค้าง+ซ้าย (คลิกซ้ายสงวนไว้ให้การปักจุด) */
   cv.addEventListener('pointerdown', (e) => {
-    if (e.button !== 1) return;
+    if (e.button !== 1 && e.button !== 2 && !(mfSpacePan && e.button === 0)) return;
     e.preventDefault();
     const c = pkCv(side, e);
     PK.pan = { side, cx: c.x, cy: c.y, ox: PK.V[side].ox, oy: PK.V[side].oy, id: e.pointerId };
@@ -2129,6 +2133,7 @@ $('dPickWrap').addEventListener('click', (e) => { if (e.target === $('dPickWrap'
   const end = (e) => { if (PK.pan && e.pointerId === PK.pan.id) PK.pan = null; };
   cv.addEventListener('pointerup', end);
   cv.addEventListener('pointercancel', end);
+  cv.addEventListener('contextmenu', (e) => e.preventDefault());
   cv.addEventListener('wheel', (e) => {
     e.preventDefault();
     const c = pkCv(side, e);
@@ -2136,7 +2141,7 @@ $('dPickWrap').addEventListener('click', (e) => { if (e.target === $('dPickWrap'
   }, { passive: false });
   /* คลิกซ้าย = ปักจุด */
   cv.addEventListener('click', (e) => {
-    if (e.button !== 0 || !pkBmp(side)) return;
+    if (e.button !== 0 || mfSpacePan || !pkBmp(side)) return;
     const p = pkImg(side, e), u = Math.round(p.u * 10) / 10, v2 = Math.round(p.v * 10) / 10;
     if (side === 'R' && PK.tool !== 'pair') {
       if (PK.tool === 'pt') { PK.satShapes.push({ kind: 'point', pts: [{ u, v: v2 }], label: '' }); pkDraw('L'); pkDraw('R'); pkSatInfo(); return; }

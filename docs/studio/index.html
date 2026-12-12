@@ -14,14 +14,14 @@
   <meta name="google" content="notranslate" />
     <script>window.LP_PDPA_APP = "ASC Studio";</script>
     <script src="lungpee-pdpa.js"></script>
-  <script type="module" crossorigin src="./assets/main-DJ0UMNIU.js"></script>
-  <link rel="modulepreload" crossorigin href="./assets/tariffSets-CU9vRF0q.js">
-  <link rel="modulepreload" crossorigin href="./assets/finance-jEX7TDgB.js">
-  <link rel="modulepreload" crossorigin href="./assets/constructEquip-DvhBT_dg.js">
-  <link rel="modulepreload" crossorigin href="./assets/panelDxf-C3xTJfkq.js">
+  <script type="module" crossorigin src="./assets/main-C5Jfi-iG.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/tariffSets-kG9fFuf5.js">
+  <link rel="modulepreload" crossorigin href="./assets/finance-BamBa_BW.js">
+  <link rel="modulepreload" crossorigin href="./assets/constructEquip-oH9hBuVV.js">
+  <link rel="modulepreload" crossorigin href="./assets/panelDxf-06B85hTN.js">
   <link rel="modulepreload" crossorigin href="./assets/providers-B8Rc_iHS.js">
   <link rel="stylesheet" crossorigin href="./assets/finance-BiU0x1JI.css">
-  <link rel="stylesheet" crossorigin href="./assets/main-BrXpO5Fq.css">
+  <link rel="stylesheet" crossorigin href="./assets/main-ombOu-Qd.css">
   <script src="../supabase-config.js"></script>
   <script src="../asc-cloud.js"></script>
 </head>
@@ -66,17 +66,15 @@
         <button id="xrayBtn" data-i18n="view.xray"></button>
         <button id="floorsBtn" hidden></button>
         <button id="roofBtn"></button>
-        <button id="mapBtn" hidden></button>
-        <button id="refMapBtn" hidden></button>
         <button id="colorBtn"></button>
         <button id="gridBtn"></button>
         <button id="mountBtn"></button>
         <button id="planesBtn"></button>
-        <button id="labelBtn"></button>
-        <label class="op"><span data-i18n="view.labelSizeShort"></span><input id="labelSize" type="number" min="8" max="40" step="1" value="14" inputmode="numeric" /></label>
+        <span class="vgroup" id="labelGroup"><button id="labelBtn"></button><label class="op" id="labelSizeWrap"><span data-i18n="view.labelSizeShort"></span><input id="labelSize" type="number" min="8" max="40" step="1" value="14" inputmode="numeric" /></label></span>
         <button id="maxBtn"></button>
-        <label class="op"><span data-i18n="f.opacity"></span><input id="opacity" type="number" min="0" max="100" step="5" value="100" inputmode="numeric" /><span class="unit">%</span></label>
-        <label class="op" id="refOpacityWrap" hidden><span data-i18n="f.refOpacity"></span><input id="refOpacity" type="number" min="0" max="100" step="5" value="100" inputmode="numeric" /><span class="unit">%</span></label>
+        <span class="vgroup" id="mapGroup" hidden><button id="mapBtn"></button><label class="op" id="mapOpacityWrap"><span data-i18n="f.opacity"></span><input id="opacity" type="number" min="0" max="100" step="5" value="100" inputmode="numeric" /><span class="unit">%</span></label></span>
+        <span class="vgroup" id="refGroup" hidden><button id="refMapBtn"></button><label class="op" id="refOpacityWrap"><span data-i18n="f.refOpacity"></span><input id="refOpacity" type="number" min="0" max="100" step="5" value="100" inputmode="numeric" /><span class="unit">%</span></label></span>
+        <button id="refAdjustBtn" hidden></button>
         <span id="attrib" class="attrib"></span>
       </div>
       </div>
