@@ -1,20 +1,20 @@
 {
  "app": "ASC Studio",
- "version": "0.276.5",
+ "version": "0.276.6",
  "published": "2026-12-16",
  "notes": [
-  "ผู้ช่วยใช้โมเดลตามประเภทงานที่ตั้งเองไว้แม้ตัวหลักเป็นผู้ช่วยในเครื่อง (ไม่ตกไปเซิร์ฟเวอร์/Ollama) โดย ลุงพี"
+  "แก้ Gateway ในเครื่องตอบ 403 forbidden origin ให้เบราว์เซอร์ โดยส่งผ่านเซิร์ฟเวอร์ในเครื่องต่ออัตโนมัติ ไม่ต้องใส่คีย์ โดย ลุงพี"
  ],
  "requirements": "5f5cf1c500ceec77",
  "package": {
-  "file": "ascs-app-0.276.5.bin",
-  "size": 26724068,
-  "sha256": "95b6209dbf10871799efa32c21bbf881079633851e59344b4ba02206794555b4"
+  "file": "ascs-app-0.276.6.bin",
+  "size": 26724112,
+  "sha256": "f0c24889b7f0edc829482e8378d035c2de20fa7c4e30ab98fcaed4c1cc9406b4"
  },
  "setup": {
-  "file": "ascs-setup-0.276.5.bin",
-  "size": 60550193,
-  "sha256": "18a3653099c2eebcbdf79578ab69e61cfc3fffcad717193cf10d4e1ae3e5ebbe",
-  "name": "ASC-Studio-Setup-0.276.5.exe"
+  "file": "ascs-setup-0.276.6.bin",
+  "size": 60550705,
+  "sha256": "26f33a46688f9989f3f187bb069f9d6f2643aa13c0e446af163c7707a4243eeb",
+  "name": "ASC-Studio-Setup-0.276.6.exe"
  }
 }
