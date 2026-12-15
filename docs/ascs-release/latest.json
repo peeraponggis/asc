@@ -1,20 +1,20 @@
 {
  "app": "ASC Studio",
- "version": "0.276.3",
- "published": "2026-12-15",
+ "version": "0.276.4",
+ "published": "2026-12-16",
  "notes": [
-  "ตัวติดตั้งสร้างไอคอน ASC Studio บน Desktop เองตั้งแต่หลังคัดลอกไฟล์ และตรวจซ้ำหลังติดตั้ง + ตัว build เก็บไฟล์ .rar ไว้ที่ setup_prg\\installers อัตโนมัติ โดย ลุงพี"
+  "ตัวติดตั้ง ASCSAI สร้างไอคอน ASCSAI บน Desktop ให้เครื่องอื่น + ตัวติดตั้ง Desktop สร้างไอคอน ASCSAI คู่กัน และ build เก็บ zip ASCSAI ไว้ที่ setup_prg\\installers อัตโนมัติ โดย ลุงพี"
  ],
  "requirements": "5f5cf1c500ceec77",
  "package": {
-  "file": "ascs-app-0.276.3.bin",
-  "size": 26723898,
-  "sha256": "2059a4d650a8d9909d5903663a01790e79b4717fa767547717fea7112687c7d4"
+  "file": "ascs-app-0.276.4.bin",
+  "size": 26724053,
+  "sha256": "13540c9aab5d61a0b466df17db433a7ef2ea560db0f95c9db8c8958b2d805a2d"
  },
  "setup": {
-  "file": "ascs-setup-0.276.3.bin",
-  "size": 60543025,
-  "sha256": "8ab9eb682b37d632e478e34c2d7f81da144b235fa57c73a734bcc484b3b3a9b8",
-  "name": "ASC-Studio-Setup-0.276.3.exe"
+  "file": "ascs-setup-0.276.4.bin",
+  "size": 60549681,
+  "sha256": "336813fe3db622e03affbb06446f04d56b5cfab446b55beddbcd413fa13cb025",
+  "name": "ASC-Studio-Setup-0.276.4.exe"
  }
 }
