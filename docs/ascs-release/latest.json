@@ -1,20 +1,20 @@
 {
  "app": "ASC Studio",
- "version": "0.276.0",
+ "version": "0.276.1",
  "published": "2026-12-15",
  "notes": [
-  "piBot ใช้โมเดลฟรี (Gateway ในเครื่อง/OpenRouter ฟรี/Requesty/NVIDIA) เลือกตามประเภทงานและสลับตัวอัตโนมัติเมื่อโควต้าเต็ม + อ่านชุดกฎตั้งต้นและ RAG มาตรฐานก่อนทำงานทุกครั้ง + วงจรงานหลายขั้นในโหมดทำเองไม่ต้องถาม + …"
+  "แก้ยูวนคำสั่งในวงจรงานอัตโนมัติของ piBot (ตัดคำสั่งซ้ำและหยุดเมื่อวนชุดเดิม) + ใช้คีย์จาก Environment ของเครื่องผ่านเซิร์ฟเวอร์ในเครื่อง + ตั้งค่าเริ่มต้นโมเดลตามประเภทงานเป็นชุดฟรีผ่าน Gateway โดย ลุงพี"
  ],
  "requirements": "5f5cf1c500ceec77",
  "package": {
-  "file": "ascs-app-0.276.0.bin",
-  "size": 26721813,
-  "sha256": "236500295a3462368a72bc579cda4d42e24d2754cf9b13739da84671644ad3da"
+  "file": "ascs-app-0.276.1.bin",
+  "size": 26723503,
+  "sha256": "6700cc7b63aa709f0cf7484bb5038d0a2cbc869184bf49932788b387e3de9906"
  },
  "setup": {
-  "file": "ascs-setup-0.276.0.bin",
-  "size": 60534833,
-  "sha256": "226ca0bed9bf4dfd2c0d375c8c7716400294e1ddd8f253984adf58a9d4bf21f6",
-  "name": "ASC-Studio-Setup-0.276.0.exe"
+  "file": "ascs-setup-0.276.1.bin",
+  "size": 60540465,
+  "sha256": "b0a5e08506a64667ba34338f30e7321e6c664d1b5e2134f2ed37042144145164",
+  "name": "ASC-Studio-Setup-0.276.1.exe"
  }
 }
