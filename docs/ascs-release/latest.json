@@ -1,20 +1,20 @@
 {
  "app": "ASC Studio",
- "version": "0.276.2",
+ "version": "0.276.3",
  "published": "2026-12-15",
  "notes": [
-  "หน้ารายงานแบบก่อสร้าง: เส้นโยงป้ายสตริงหักฉากไม่ทับกันและไม่ล้นกรอบชื่อแบบ + แผงแยกสีตามสตริงตรงกับอินเวอร์เตอร์แทนน้ำเงินทึบ โดย ลุงพี"
+  "ตัวติดตั้งสร้างไอคอน ASC Studio บน Desktop เองตั้งแต่หลังคัดลอกไฟล์ และตรวจซ้ำหลังติดตั้ง + ตัว build เก็บไฟล์ .rar ไว้ที่ setup_prg\\installers อัตโนมัติ โดย ลุงพี"
  ],
  "requirements": "5f5cf1c500ceec77",
  "package": {
-  "file": "ascs-app-0.276.2.bin",
-  "size": 26723713,
-  "sha256": "4c94f41ee1d914f875654d1990ba24e90b7383378d7aa42d314e717227b090cf"
+  "file": "ascs-app-0.276.3.bin",
+  "size": 26723898,
+  "sha256": "2059a4d650a8d9909d5903663a01790e79b4717fa767547717fea7112687c7d4"
  },
  "setup": {
-  "file": "ascs-setup-0.276.2.bin",
-  "size": 60541489,
-  "sha256": "23ae0e9f12fd15cc1dd19e1f10c44948f770496c00c8bef343f5cb3b3b8c5412",
-  "name": "ASC-Studio-Setup-0.276.2.exe"
+  "file": "ascs-setup-0.276.3.bin",
+  "size": 60543025,
+  "sha256": "8ab9eb682b37d632e478e34c2d7f81da144b235fa57c73a734bcc484b3b3a9b8",
+  "name": "ASC-Studio-Setup-0.276.3.exe"
  }
 }
