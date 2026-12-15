@@ -1,20 +1,20 @@
 {
  "app": "ASC Studio",
- "version": "0.275.0",
+ "version": "0.276.0",
  "published": "2026-12-15",
  "notes": [
-  "ปกแบบก่อสร้างตรงตัวอย่างหน้าปก + ช่องติ๊กแสดงภาพหน้าปกในเอกสาร + หัวข้อในเล่มโชว์รายชื่อแผ่นย่อยและจำนวนหน้าต่อหัวข้อ โดย ลุงพี"
+  "piBot ใช้โมเดลฟรี (Gateway ในเครื่อง/OpenRouter ฟรี/Requesty/NVIDIA) เลือกตามประเภทงานและสลับตัวอัตโนมัติเมื่อโควต้าเต็ม + อ่านชุดกฎตั้งต้นและ RAG มาตรฐานก่อนทำงานทุกครั้ง + วงจรงานหลายขั้นในโหมดทำเองไม่ต้องถาม + …"
  ],
  "requirements": "5f5cf1c500ceec77",
  "package": {
-  "file": "ascs-app-0.275.0.bin",
-  "size": 26711621,
-  "sha256": "1a12928a71a032743439f77de07fe4ab8ea7084fef7fa2f47715995c0f208019"
+  "file": "ascs-app-0.276.0.bin",
+  "size": 26721813,
+  "sha256": "236500295a3462368a72bc579cda4d42e24d2754cf9b13739da84671644ad3da"
  },
  "setup": {
-  "file": "ascs-setup-0.275.0.bin",
-  "size": 60511281,
-  "sha256": "1a379fa441f5e547528db9349b6c5db5575708af1d0c1183e363dbc3e75022ea",
-  "name": "ASC-Studio-Setup-0.275.0.exe"
+  "file": "ascs-setup-0.276.0.bin",
+  "size": 60534833,
+  "sha256": "226ca0bed9bf4dfd2c0d375c8c7716400294e1ddd8f253984adf58a9d4bf21f6",
+  "name": "ASC-Studio-Setup-0.276.0.exe"
  }
 }
