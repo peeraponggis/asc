@@ -1,20 +1,20 @@
 {
  "app": "ASC Studio",
- "version": "0.276.4",
+ "version": "0.276.5",
  "published": "2026-12-16",
  "notes": [
-  "ตัวติดตั้ง ASCSAI สร้างไอคอน ASCSAI บน Desktop ให้เครื่องอื่น + ตัวติดตั้ง Desktop สร้างไอคอน ASCSAI คู่กัน และ build เก็บ zip ASCSAI ไว้ที่ setup_prg\\installers อัตโนมัติ โดย ลุงพี"
+  "ผู้ช่วยใช้โมเดลตามประเภทงานที่ตั้งเองไว้แม้ตัวหลักเป็นผู้ช่วยในเครื่อง (ไม่ตกไปเซิร์ฟเวอร์/Ollama) โดย ลุงพี"
  ],
  "requirements": "5f5cf1c500ceec77",
  "package": {
-  "file": "ascs-app-0.276.4.bin",
-  "size": 26724053,
-  "sha256": "13540c9aab5d61a0b466df17db433a7ef2ea560db0f95c9db8c8958b2d805a2d"
+  "file": "ascs-app-0.276.5.bin",
+  "size": 26724068,
+  "sha256": "95b6209dbf10871799efa32c21bbf881079633851e59344b4ba02206794555b4"
  },
  "setup": {
-  "file": "ascs-setup-0.276.4.bin",
-  "size": 60549681,
-  "sha256": "336813fe3db622e03affbb06446f04d56b5cfab446b55beddbcd413fa13cb025",
-  "name": "ASC-Studio-Setup-0.276.4.exe"
+  "file": "ascs-setup-0.276.5.bin",
+  "size": 60550193,
+  "sha256": "18a3653099c2eebcbdf79578ab69e61cfc3fffcad717193cf10d4e1ae3e5ebbe",
+  "name": "ASC-Studio-Setup-0.276.5.exe"
  }
 }
