@@ -1,20 +1,20 @@
 {
  "app": "ASC Studio",
- "version": "0.276.6",
+ "version": "0.276.7",
  "published": "2026-12-16",
  "notes": [
-  "แก้ Gateway ในเครื่องตอบ 403 forbidden origin ให้เบราว์เซอร์ โดยส่งผ่านเซิร์ฟเวอร์ในเครื่องต่ออัตโนมัติ ไม่ต้องใส่คีย์ โดย ลุงพี"
+  "ตา piBot กะพริบสลับสีแดงฟ้าเหลืองขณะทำงาน + หน้าต่างผู้ช่วยกางออกอัตโนมัติเมื่อมีงานรอตรวจ/คำตอบ + สอน piBot ขอบเขตงานเทียบ OC ห้ามตอบว่าจะทำให้ถ้าไม่มีคำสั่งทำได้จริง โดย ลุงพี"
  ],
  "requirements": "5f5cf1c500ceec77",
  "package": {
-  "file": "ascs-app-0.276.6.bin",
-  "size": 26724112,
-  "sha256": "f0c24889b7f0edc829482e8378d035c2de20fa7c4e30ab98fcaed4c1cc9406b4"
+  "file": "ascs-app-0.276.7.bin",
+  "size": 26726815,
+  "sha256": "3b7aa2ea701e0097e4538d64c70d48113635acbc3b07cce501585f3ab9900584"
  },
  "setup": {
-  "file": "ascs-setup-0.276.6.bin",
-  "size": 60550705,
-  "sha256": "26f33a46688f9989f3f187bb069f9d6f2643aa13c0e446af163c7707a4243eeb",
-  "name": "ASC-Studio-Setup-0.276.6.exe"
+  "file": "ascs-setup-0.276.7.bin",
+  "size": 60555313,
+  "sha256": "f31f3b4580210002b540ec0e413a20d1578b8a5ab8df1e37382dd24814f34cda",
+  "name": "ASC-Studio-Setup-0.276.7.exe"
  }
 }
