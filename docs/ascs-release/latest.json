@@ -1,20 +1,20 @@
 {
  "app": "ASC Studio",
- "version": "0.276.12",
+ "version": "0.282.0",
  "published": "2026-12-17",
  "notes": [
-  "piBot ตอบการเปิดไฟล์งานจากพาธถูกต้อง (ไฟล์ .json · ไฟล์ › เปิด / นำเข้าไฟล์… · เปิดงานอื่น… · ลากมาวาง) ไม่แต่งชื่อเมนู"
+  "จัดกรอบชื่อแบบใหม่ตามตัวอย่าง: DEVELOPER/DESIGNER AND CONTRACTOR แยกโปรไฟล์ชัดเจน สถานะแบบเป็นวงกลม 4 ตัวเลือก กล่องเซ็นชื่อวิศวกรไฟฟ้า/โยธา + APPROVED ตัด GENERAL NOTE/MODIFY ออก + …"
  ],
  "requirements": "5f5cf1c500ceec77",
  "package": {
-  "file": "ascs-app-0.276.12.bin",
-  "size": 26756740,
-  "sha256": "b04f3c7a1b87275e335941a4955835fef4987da495ab420a7aa5c22498346f0a"
+  "file": "ascs-app-0.282.0.bin",
+  "size": 26760522,
+  "sha256": "088824d9357864cf2c86f9e0d63c18201fb2fc89ab3cdfe0d329d51d2772ce4b"
  },
  "setup": {
-  "file": "ascs-setup-0.276.12.bin",
-  "size": 60634161,
-  "sha256": "9998b794186af8eb53ced42d01ffc26a7034ba19c2e0082df1ee18ce948a19a3",
-  "name": "ASC-Studio-Setup-0.276.12.exe"
+  "file": "ascs-setup-0.282.0.bin",
+  "size": 60647985,
+  "sha256": "c546291ab436a5a62e74a0b8b5d81e97c8226a622598c656c83a540d36101ad7",
+  "name": "ASC-Studio-Setup-0.282.0.exe"
  }
 }
