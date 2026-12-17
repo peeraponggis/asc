@@ -1,20 +1,20 @@
 {
  "app": "ASC Studio",
- "version": "0.276.10",
+ "version": "0.276.12",
  "published": "2026-12-17",
  "notes": [
-  "piBot: Muse Ember 1.1 เลิกฟรี (17 ธ.ค. 2569) ย้ายค่าเริ่มต้นงานมาตรฐาน/Gateway/OpenRouter เป็น GLM 5.3 ฟรี + ย้ายค่าที่เคยบันทึกไว้อัตโนมัติ + error เลิกฟรี/404/402 สลับไปเจ้าฟรีถัดไปเอง"
+  "piBot ตอบการเปิดไฟล์งานจากพาธถูกต้อง (ไฟล์ .json · ไฟล์ › เปิด / นำเข้าไฟล์… · เปิดงานอื่น… · ลากมาวาง) ไม่แต่งชื่อเมนู"
  ],
  "requirements": "5f5cf1c500ceec77",
  "package": {
-  "file": "ascs-app-0.276.10.bin",
-  "size": 26754819,
-  "sha256": "2d5eae093c90db8cd23105d55d7ea69619a30e0dca0740a2924c65d5fb921088"
+  "file": "ascs-app-0.276.12.bin",
+  "size": 26756740,
+  "sha256": "b04f3c7a1b87275e335941a4955835fef4987da495ab420a7aa5c22498346f0a"
  },
  "setup": {
-  "file": "ascs-setup-0.276.10.bin",
-  "size": 60627505,
-  "sha256": "f9b1dd693e669a852d92ccdd360f5dcaa47a2ad4544993166a8c11eddcc9fdc2",
-  "name": "ASC-Studio-Setup-0.276.10.exe"
+  "file": "ascs-setup-0.276.12.bin",
+  "size": 60634161,
+  "sha256": "9998b794186af8eb53ced42d01ffc26a7034ba19c2e0082df1ee18ce948a19a3",
+  "name": "ASC-Studio-Setup-0.276.12.exe"
  }
 }
