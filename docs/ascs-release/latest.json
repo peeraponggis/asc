@@ -1,20 +1,20 @@
 {
  "app": "ASC Studio",
- "version": "0.283.0",
+ "version": "0.284.0",
  "published": "2026-12-18",
  "notes": [
-  "เพิ่ม OC Console ใน piBot: คีย์สิทธิ์ oc_console/oc_drive + ประตูสิทธิ์ server /api/oc + แท็บ OC Console preset 3 แบบ streaming SSE"
+  "ปกชุดแบบก่อสร้าง: หัวข้อ PROJECT + รายละเอียดโครงการจริงตามประเภทติดตั้ง (หลังคา/พื้นดิน/คาร์พอร์ต/ลอยน้ำ) แทนชื่อชุดแบบ+จังหวัด · ปรับความหนาเส้นประแดงแนวเขตที่ดินบนจอได้ (1-30 px คลิกเส้นแล้วปรับในแผงรายละเอียด)"
  ],
- "requirements": "7a2cbc1e41cda987",
+ "requirements": "5f5cf1c500ceec77",
  "package": {
-  "file": "ascs-app-0.283.0.bin",
-  "size": 26388624,
-  "sha256": "0a78a9a6728de3a9d4b10c11c6b52e1c4e2e4ec16b6e30f7c1fee79d8d9d6721"
+  "file": "ascs-app-0.284.0.bin",
+  "size": 26772263,
+  "sha256": "b7575fffaf002bd713116e392a4b8da4517a18ac39b0e84cb8f8c727fb83df6e"
  },
  "setup": {
-  "file": "ascs-setup-0.283.0.bin",
-  "size": 59937329,
-  "sha256": "3dcd6674eddfedba6c02b9fb02e911ed525ab1807f292de3d343f370e509cde3",
-  "name": "ASC-Studio-Setup-0.283.0.exe"
+  "file": "ascs-setup-0.284.0.bin",
+  "size": 60666929,
+  "sha256": "30943fd2956c32dd2d320e3ab2294c0b7a4e0048b4198e149b5bcdf0e1afabc8",
+  "name": "ASC-Studio-Setup-0.284.0.exe"
  }
 }
