@@ -1,20 +1,20 @@
 {
  "app": "ASC Studio",
- "version": "0.282.1",
+ "version": "0.283.0",
  "published": "2026-12-18",
  "notes": [
-  "ปรับ OCBridge auto-start กับ ASC Studio.bat + อัปเดต README ติดตั้ง"
+  "เพิ่ม OC Console ใน piBot: คีย์สิทธิ์ oc_console/oc_drive + ประตูสิทธิ์ server /api/oc + แท็บ OC Console preset 3 แบบ streaming SSE"
  ],
  "requirements": "7a2cbc1e41cda987",
  "package": {
-  "file": "ascs-app-0.282.1.bin",
-  "size": 26742895,
-  "sha256": "730d4ea3f63f5a98bf5cc4a93a5ada97400c9c7aee86bf9f06a4c0c82b42d035"
+  "file": "ascs-app-0.283.0.bin",
+  "size": 26388624,
+  "sha256": "0a78a9a6728de3a9d4b10c11c6b52e1c4e2e4ec16b6e30f7c1fee79d8d9d6721"
  },
  "setup": {
-  "file": "ascs-setup-0.282.1.bin",
-  "size": 60646961,
-  "sha256": "3c376afa7e7ad657bc2524ee88aba44773f0da8b33a53c569f778e1b88e4c28d",
-  "name": "ASC-Studio-Setup-0.282.1.exe"
+  "file": "ascs-setup-0.283.0.bin",
+  "size": 59937329,
+  "sha256": "3dcd6674eddfedba6c02b9fb02e911ed525ab1807f292de3d343f370e509cde3",
+  "name": "ASC-Studio-Setup-0.283.0.exe"
  }
 }
