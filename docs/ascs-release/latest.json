@@ -1,20 +1,20 @@
 {
  "app": "ASC Studio",
- "version": "0.282.0",
- "published": "2026-12-17",
+ "version": "0.282.1",
+ "published": "2026-12-18",
  "notes": [
-  "จัดกรอบชื่อแบบใหม่ตามตัวอย่าง: DEVELOPER/DESIGNER AND CONTRACTOR แยกโปรไฟล์ชัดเจน สถานะแบบเป็นวงกลม 4 ตัวเลือก กล่องเซ็นชื่อวิศวกรไฟฟ้า/โยธา + APPROVED ตัด GENERAL NOTE/MODIFY ออก + …"
+  "ปรับ OCBridge auto-start กับ ASC Studio.bat + อัปเดต README ติดตั้ง"
  ],
- "requirements": "5f5cf1c500ceec77",
+ "requirements": "7a2cbc1e41cda987",
  "package": {
-  "file": "ascs-app-0.282.0.bin",
-  "size": 26760522,
-  "sha256": "088824d9357864cf2c86f9e0d63c18201fb2fc89ab3cdfe0d329d51d2772ce4b"
+  "file": "ascs-app-0.282.1.bin",
+  "size": 26742895,
+  "sha256": "730d4ea3f63f5a98bf5cc4a93a5ada97400c9c7aee86bf9f06a4c0c82b42d035"
  },
  "setup": {
-  "file": "ascs-setup-0.282.0.bin",
-  "size": 60647985,
-  "sha256": "c546291ab436a5a62e74a0b8b5d81e97c8226a622598c656c83a540d36101ad7",
-  "name": "ASC-Studio-Setup-0.282.0.exe"
+  "file": "ascs-setup-0.282.1.bin",
+  "size": 60646961,
+  "sha256": "3c376afa7e7ad657bc2524ee88aba44773f0da8b33a53c569f778e1b88e4c28d",
+  "name": "ASC-Studio-Setup-0.282.1.exe"
  }
 }
