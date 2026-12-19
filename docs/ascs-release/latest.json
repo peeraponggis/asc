@@ -1,20 +1,60 @@
 {
  "app": "ASC Studio",
- "version": "0.288.0",
+ "version": "0.289.0",
  "published": "2026-12-19",
  "notes": [
-  "เลือกหลายชิ้นย้าย/ลบ/หมุนรอบกึ่งกลางกลุ่ม (รวมอาคารทั้งหลัง) + ปุ่มย้าย/หมุนอยู่หัวแถบแก้ไขตั้งแต่เข้าโหมด + ปุ่มตามรูปทรงอาคารต่อท้ายปุ่มโค้ง"
+  "แยกตัวติดตั้ง Public/Admin edition: Public ไม่มีซอร์สโค้ด ใช้ server.exe (PyInstaller) · Admin เหมือนเดิม · ระบบอัปเดตรองรับ 2 edition แยกกัน"
  ],
  "requirements": "5f5cf1c500ceec77",
  "package": {
-  "file": "ascs-app-0.288.0.bin",
-  "size": 26787844,
-  "sha256": "11304f2829708dfa1d84cf234582ab7aad2736c20956fac838b8b9560318dc94"
+  "file": "ascs-app-admin-0.289.0.bin",
+  "size": 26788792,
+  "sha256": "2cae24d7d144c36742a5c0ebc1d3661d905d85023aa03e85cf160280a1057763"
  },
  "setup": {
-  "file": "ascs-setup-0.288.0.bin",
-  "size": 60710961,
-  "sha256": "19eb0411e393ba06c70017ded162065def6a9e42b5f75cf5180bc9fa196498ce",
-  "name": "ASC-Studio-Setup-0.288.0.exe"
+  "file": "ascs-setup-admin-0.289.0.bin",
+  "size": 60713521,
+  "sha256": "cc2385b6312be699b6af893b4dcf7fc283d0441ba3d372c3773a5bdae6ffc24d",
+  "name": "ASC-Studio-Setup-Admin-0.289.0.exe"
+ },
+ "editions": {
+  "admin": {
+   "version": "0.289.0",
+   "published": "2026-12-19",
+   "notes": [
+    "แยกตัวติดตั้ง Public/Admin edition: Public ไม่มีซอร์สโค้ด ใช้ server.exe (PyInstaller) · Admin เหมือนเดิม · ระบบอัปเดตรองรับ 2 edition แยกกัน"
+   ],
+   "requirements": "5f5cf1c500ceec77",
+   "package": {
+    "file": "ascs-app-admin-0.289.0.bin",
+    "size": 26788792,
+    "sha256": "2cae24d7d144c36742a5c0ebc1d3661d905d85023aa03e85cf160280a1057763"
+   },
+   "setup": {
+    "file": "ascs-setup-admin-0.289.0.bin",
+    "size": 60713521,
+    "sha256": "cc2385b6312be699b6af893b4dcf7fc283d0441ba3d372c3773a5bdae6ffc24d",
+    "name": "ASC-Studio-Setup-Admin-0.289.0.exe"
+   }
+  },
+  "public": {
+   "version": "0.289.0",
+   "published": "2026-12-19",
+   "notes": [
+    "แยกตัวติดตั้ง Public/Admin edition: Public ไม่มีซอร์สโค้ด ใช้ server.exe (PyInstaller) · Admin เหมือนเดิม · ระบบอัปเดตรองรับ 2 edition แยกกัน"
+   ],
+   "requirements": null,
+   "package": {
+    "file": "ascs-app-public-0.289.0.bin",
+    "size": 50322204,
+    "sha256": "3d9a6d6847f1089baea99b7804e416df4ffe3b0a696d046e813ebb3866930cdf"
+   },
+   "setup": {
+    "file": "ascs-setup-public-0.289.0.bin",
+    "size": 50516017,
+    "sha256": "ab918d866fb538449edadfa7a80c8002673054015c38455edc523e9b103c475b",
+    "name": "ASC-Studio-Setup-0.289.0.exe"
+   }
+  }
  }
 }
