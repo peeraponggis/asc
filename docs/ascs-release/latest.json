@@ -1,20 +1,20 @@
 {
  "app": "ASC Studio",
- "version": "0.285.0",
+ "version": "0.286.0",
  "published": "2026-12-19",
  "notes": [
-  "แปลงเส้นม่วงแนวเขตโฉนดเป็นเขตที่ดินแก้จุดได้ + เมนูโครงการ แก้ไข/ลบเขตที่ดิน เปิดโหมดแก้จุดพร้อมปุ่มลบ"
+  "แก้เส้นม่วงแนวเขตโฉนดและเขตที่ดินด้วยตัวเลขทีละด้าน+ลากจุดบนผัง + โหมดแก้เต็มแถบแก้ไข (เพิ่มจุด/ลบจุด/ลบทั้งเส้น/เสร็จ)"
  ],
  "requirements": "5f5cf1c500ceec77",
  "package": {
-  "file": "ascs-app-0.285.0.bin",
-  "size": 26773541,
-  "sha256": "913dcba57b62d47bc8be77a63ac2f794d0776e1b14b790c418bea32765004966"
+  "file": "ascs-app-0.286.0.bin",
+  "size": 26776157,
+  "sha256": "f82a554a08c763c250f857efcc8e1bb4ec1f3b71324ddf52ff0cfbd5d0bed0cd"
  },
  "setup": {
-  "file": "ascs-setup-0.285.0.bin",
-  "size": 60670513,
-  "sha256": "803ca1ec139965ec6d8d776ce256b17043da0e2aa4ac045bb8b7f909cc5eb08e",
-  "name": "ASC-Studio-Setup-0.285.0.exe"
+  "file": "ascs-setup-0.286.0.bin",
+  "size": 60676657,
+  "sha256": "c91ddf0318db2971ca05afc12675f450ce4ab2b72b07d78741e066ead8647f47",
+  "name": "ASC-Studio-Setup-0.286.0.exe"
  }
 }
