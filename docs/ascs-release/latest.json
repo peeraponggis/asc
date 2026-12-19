@@ -1,20 +1,20 @@
 {
  "app": "ASC Studio",
- "version": "0.287.0",
+ "version": "0.287.1",
  "published": "2026-12-19",
  "notes": [
-  "เส้นเขตที่ดินแก้ด้านปิดรูปอิสระทุกด้าน + สี/ขนาดเส้น/ชื่อ + ปุ่มแสดง-ไม่แสดงทีละเส้น + ย้ายช่องอุปกรณ์ใต้ปุ่มลัด"
+  "ป้ายระยะรอบรูปทุกวัตถุเมื่อคลิก (กว้างยาวสูงเป็นเมตร) + แก้ช่องอุปกรณ์ตกแถวใต้ปุ่มลัด + เปลี่ยนชื่อทรงเพิง"
  ],
  "requirements": "5f5cf1c500ceec77",
  "package": {
-  "file": "ascs-app-0.287.0.bin",
-  "size": 26778268,
-  "sha256": "b3e6a20e050431b66fbb829ff40a5a9ee390fdbed62ffc143a7c4cf8e9e89cc1"
+  "file": "ascs-app-0.287.1.bin",
+  "size": 26780412,
+  "sha256": "cac804f153899a8d016f00fe3d629450618ae0b8181c45ada47cba0cda74f601"
  },
  "setup": {
-  "file": "ascs-setup-0.287.0.bin",
-  "size": 60681265,
-  "sha256": "1b2b5a71af55f9dcb75bc52558440b292aa47493602d45a659d3f78ee6c1a73a",
-  "name": "ASC-Studio-Setup-0.287.0.exe"
+  "file": "ascs-setup-0.287.1.bin",
+  "size": 60688945,
+  "sha256": "e3178c92eac43d829431801d36f37a40c387b7a195059ff9509183119200a823",
+  "name": "ASC-Studio-Setup-0.287.1.exe"
  }
 }
