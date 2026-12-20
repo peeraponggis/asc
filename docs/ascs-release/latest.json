@@ -1,59 +1,59 @@
 {
  "app": "ASC Studio",
- "version": "0.291.0",
+ "version": "0.291.1",
  "published": "2026-12-20",
  "notes": [
-  "รวมภาพภาคผนวก/ภาพรายงาน/ภาพแชร์เข้าขั้นตอนส่งออกทั้งหมด + เลิกจำกัด 8 ภาพภาคผนวก (เก็บ IndexedDB ไม่จำกัดจำนวนแทน localStorage)"
+  "แก้ป้ายภาพภาคผนวกค้างและแคชภาพเก่าทับภาพล่าสุด, หน้าปกเว้นระยะบรรทัดรูปไม่ทับข้อความและแก้ข้อความหัวข้อปกเองได้, ปลดล็อก checkbox หัวข้อรายงานให้เลือกอิสระทุกจุดโดยคงค่าเริ่มต้นเดิม"
  ],
  "requirements": "5f5cf1c500ceec77",
  "package": {
-  "file": "ascs-app-admin-0.291.0.bin",
-  "size": 26789814,
-  "sha256": "89f98725d53662b6b35eae2278471753aa3ce3665c0f1a62986775f9d47c89ad"
+  "file": "ascs-app-admin-0.291.1.bin",
+  "size": 26790556,
+  "sha256": "f0dbe984bbb94cb02bd845698a4d105d485715992bf2dee3af6403cc5d39d606"
  },
  "setup": {
-  "file": "ascs-setup-admin-0.291.0.bin",
-  "size": 60736049,
-  "sha256": "6a9b18cdd942aa25cb9f3fcd54d19d9b9ed1540196237f4affd87d0693cbc785",
-  "name": "ASC-Studio-Setup-Admin-0.291.0.exe"
+  "file": "ascs-setup-admin-0.291.1.bin",
+  "size": 60741681,
+  "sha256": "650bc63b44044a2d55ce5d9866589e4bde8bc325281066bdf7435ad6fbd65fba",
+  "name": "ASC-Studio-Setup-Admin-0.291.1.exe"
  },
  "editions": {
   "admin": {
-   "version": "0.291.0",
+   "version": "0.291.1",
    "published": "2026-12-20",
    "notes": [
-    "รวมภาพภาคผนวก/ภาพรายงาน/ภาพแชร์เข้าขั้นตอนส่งออกทั้งหมด + เลิกจำกัด 8 ภาพภาคผนวก (เก็บ IndexedDB ไม่จำกัดจำนวนแทน localStorage)"
+    "แก้ป้ายภาพภาคผนวกค้างและแคชภาพเก่าทับภาพล่าสุด, หน้าปกเว้นระยะบรรทัดรูปไม่ทับข้อความและแก้ข้อความหัวข้อปกเองได้, ปลดล็อก checkbox หัวข้อรายงานให้เลือกอิสระทุกจุดโดยคงค่าเริ่มต้นเดิม"
    ],
    "requirements": "5f5cf1c500ceec77",
    "package": {
-    "file": "ascs-app-admin-0.291.0.bin",
-    "size": 26789814,
-    "sha256": "89f98725d53662b6b35eae2278471753aa3ce3665c0f1a62986775f9d47c89ad"
+    "file": "ascs-app-admin-0.291.1.bin",
+    "size": 26790556,
+    "sha256": "f0dbe984bbb94cb02bd845698a4d105d485715992bf2dee3af6403cc5d39d606"
    },
    "setup": {
-    "file": "ascs-setup-admin-0.291.0.bin",
-    "size": 60736049,
-    "sha256": "6a9b18cdd942aa25cb9f3fcd54d19d9b9ed1540196237f4affd87d0693cbc785",
-    "name": "ASC-Studio-Setup-Admin-0.291.0.exe"
+    "file": "ascs-setup-admin-0.291.1.bin",
+    "size": 60741681,
+    "sha256": "650bc63b44044a2d55ce5d9866589e4bde8bc325281066bdf7435ad6fbd65fba",
+    "name": "ASC-Studio-Setup-Admin-0.291.1.exe"
    }
   },
   "public": {
-   "version": "0.291.0",
+   "version": "0.291.1",
    "published": "2026-12-20",
    "notes": [
-    "รวมภาพภาคผนวก/ภาพรายงาน/ภาพแชร์เข้าขั้นตอนส่งออกทั้งหมด + เลิกจำกัด 8 ภาพภาคผนวก (เก็บ IndexedDB ไม่จำกัดจำนวนแทน localStorage)"
+    "แก้ป้ายภาพภาคผนวกค้างและแคชภาพเก่าทับภาพล่าสุด, หน้าปกเว้นระยะบรรทัดรูปไม่ทับข้อความและแก้ข้อความหัวข้อปกเองได้, ปลดล็อก checkbox หัวข้อรายงานให้เลือกอิสระทุกจุดโดยคงค่าเริ่มต้นเดิม"
    ],
    "requirements": null,
    "package": {
-    "file": "ascs-app-public-0.291.0.bin",
-    "size": 50322434,
-    "sha256": "9ea71b15f82390e8f5d8f9707dceea89089b97862f161a8cd4f80aa4c5af3388"
+    "file": "ascs-app-public-0.291.1.bin",
+    "size": 50323835,
+    "sha256": "35a6733e42020cc1e5041c8ed4560a6ad2e078880c4ef13e5a4d1265bba4686e"
    },
    "setup": {
-    "file": "ascs-setup-public-0.291.0.bin",
-    "size": 50517041,
-    "sha256": "af382f59dd28978ac81ac2a2728e5c40c3afd1b0a3089d4bbc43a90c42e47022",
-    "name": "ASC-Studio-Setup-0.291.0.exe"
+    "file": "ascs-setup-public-0.291.1.bin",
+    "size": 50518577,
+    "sha256": "b4dddb8bd1104416297d162fd35a3ff117e5439b47059c8724b0bb544973ba19",
+    "name": "ASC-Studio-Setup-0.291.1.exe"
    }
   }
  }
