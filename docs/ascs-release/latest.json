@@ -1,59 +1,59 @@
 {
  "app": "ASC Studio",
- "version": "0.290.2",
+ "version": "0.290.3",
  "published": "2026-12-20",
  "notes": [
-  "แก้ตัวหนังสือแท็บการแสดงทับกัน (รายการล้นทับเชิงอรรถ)"
+  "แก้ ASC Studio.bat ที่พังจาก PowerShell หลายบรรทัดในไฟล์ bat: รวมเป็นบรรทัดเดียว + ตรวจ /api/health ของ server 11437 โดย ลุงพี"
  ],
  "requirements": "5f5cf1c500ceec77",
  "package": {
-  "file": "ascs-app-admin-0.290.2.bin",
-  "size": 26793909,
-  "sha256": "9010920c21b5fb5054c2ebb93e1269d1bd6763c021bebd8ac17e88a72b61b113"
+  "file": "ascs-app-admin-0.290.3.bin",
+  "size": 26793787,
+  "sha256": "bbe965441bacadfb09cf4aa85eccd46b0aa24a766b6e0b2f51f51d564bf92e9d"
  },
  "setup": {
-  "file": "ascs-setup-admin-0.290.2.bin",
+  "file": "ascs-setup-admin-0.290.3.bin",
   "size": 60735025,
-  "sha256": "cc3aa6773d78caa5df20392da3fa71474ff95e18e1d84d0570e62daa16c5f873",
-  "name": "ASC-Studio-Setup-Admin-0.290.2.exe"
+  "sha256": "f0f86564d61101c7f1db64a496926e6e7bafca6b8efd0fafd9215d59cc4d490e",
+  "name": "ASC-Studio-Setup-Admin-0.290.3.exe"
  },
  "editions": {
   "admin": {
-   "version": "0.290.2",
+   "version": "0.290.3",
    "published": "2026-12-20",
    "notes": [
-    "แก้ตัวหนังสือแท็บการแสดงทับกัน (รายการล้นทับเชิงอรรถ)"
+    "แก้ ASC Studio.bat ที่พังจาก PowerShell หลายบรรทัดในไฟล์ bat: รวมเป็นบรรทัดเดียว + ตรวจ /api/health ของ server 11437 โดย ลุงพี"
    ],
    "requirements": "5f5cf1c500ceec77",
    "package": {
-    "file": "ascs-app-admin-0.290.2.bin",
-    "size": 26793909,
-    "sha256": "9010920c21b5fb5054c2ebb93e1269d1bd6763c021bebd8ac17e88a72b61b113"
+    "file": "ascs-app-admin-0.290.3.bin",
+    "size": 26793787,
+    "sha256": "bbe965441bacadfb09cf4aa85eccd46b0aa24a766b6e0b2f51f51d564bf92e9d"
    },
    "setup": {
-    "file": "ascs-setup-admin-0.290.2.bin",
+    "file": "ascs-setup-admin-0.290.3.bin",
     "size": 60735025,
-    "sha256": "cc3aa6773d78caa5df20392da3fa71474ff95e18e1d84d0570e62daa16c5f873",
-    "name": "ASC-Studio-Setup-Admin-0.290.2.exe"
+    "sha256": "f0f86564d61101c7f1db64a496926e6e7bafca6b8efd0fafd9215d59cc4d490e",
+    "name": "ASC-Studio-Setup-Admin-0.290.3.exe"
    }
   },
   "public": {
-   "version": "0.290.2",
+   "version": "0.290.3",
    "published": "2026-12-20",
    "notes": [
-    "แก้ตัวหนังสือแท็บการแสดงทับกัน (รายการล้นทับเชิงอรรถ)"
+    "แก้ ASC Studio.bat ที่พังจาก PowerShell หลายบรรทัดในไฟล์ bat: รวมเป็นบรรทัดเดียว + ตรวจ /api/health ของ server 11437 โดย ลุงพี"
    ],
    "requirements": null,
    "package": {
-    "file": "ascs-app-public-0.290.2.bin",
-    "size": 50326323,
-    "sha256": "1d6ef1863defadb010c2c4e215cb468445a15e9f1a0fac458a0690ade57304ed"
+    "file": "ascs-app-public-0.290.3.bin",
+    "size": 50326064,
+    "sha256": "39e6ea4eb53f89a23e03970287aeaef4ea181e6a2523259cc3cb9a89b4104586"
    },
    "setup": {
-    "file": "ascs-setup-public-0.290.2.bin",
+    "file": "ascs-setup-public-0.290.3.bin",
     "size": 50520113,
-    "sha256": "dc8f161a64790defef83cefe2365529cb66b0495a498e38fcbdc85a999bc2b64",
-    "name": "ASC-Studio-Setup-0.290.2.exe"
+    "sha256": "90a9d5ada42c0db878ac78b2ef6162fbd6200ff1837de72538e1a332f3077a75",
+    "name": "ASC-Studio-Setup-0.290.3.exe"
    }
   }
  }
