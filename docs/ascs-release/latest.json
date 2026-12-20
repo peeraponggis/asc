@@ -1,59 +1,59 @@
 {
  "app": "ASC Studio",
- "version": "0.289.0",
- "published": "2026-12-19",
+ "version": "0.290.2",
+ "published": "2026-12-20",
  "notes": [
-  "แยกตัวติดตั้ง Public/Admin edition: Public ไม่มีซอร์สโค้ด ใช้ server.exe (PyInstaller) · Admin เหมือนเดิม · ระบบอัปเดตรองรับ 2 edition แยกกัน"
+  "แก้ตัวหนังสือแท็บการแสดงทับกัน (รายการล้นทับเชิงอรรถ)"
  ],
  "requirements": "5f5cf1c500ceec77",
  "package": {
-  "file": "ascs-app-admin-0.289.0.bin",
-  "size": 26788792,
-  "sha256": "2cae24d7d144c36742a5c0ebc1d3661d905d85023aa03e85cf160280a1057763"
+  "file": "ascs-app-admin-0.290.2.bin",
+  "size": 26793909,
+  "sha256": "9010920c21b5fb5054c2ebb93e1269d1bd6763c021bebd8ac17e88a72b61b113"
  },
  "setup": {
-  "file": "ascs-setup-admin-0.289.0.bin",
-  "size": 60713521,
-  "sha256": "cc2385b6312be699b6af893b4dcf7fc283d0441ba3d372c3773a5bdae6ffc24d",
-  "name": "ASC-Studio-Setup-Admin-0.289.0.exe"
+  "file": "ascs-setup-admin-0.290.2.bin",
+  "size": 60735025,
+  "sha256": "cc3aa6773d78caa5df20392da3fa71474ff95e18e1d84d0570e62daa16c5f873",
+  "name": "ASC-Studio-Setup-Admin-0.290.2.exe"
  },
  "editions": {
   "admin": {
-   "version": "0.289.0",
-   "published": "2026-12-19",
+   "version": "0.290.2",
+   "published": "2026-12-20",
    "notes": [
-    "แยกตัวติดตั้ง Public/Admin edition: Public ไม่มีซอร์สโค้ด ใช้ server.exe (PyInstaller) · Admin เหมือนเดิม · ระบบอัปเดตรองรับ 2 edition แยกกัน"
+    "แก้ตัวหนังสือแท็บการแสดงทับกัน (รายการล้นทับเชิงอรรถ)"
    ],
    "requirements": "5f5cf1c500ceec77",
    "package": {
-    "file": "ascs-app-admin-0.289.0.bin",
-    "size": 26788792,
-    "sha256": "2cae24d7d144c36742a5c0ebc1d3661d905d85023aa03e85cf160280a1057763"
+    "file": "ascs-app-admin-0.290.2.bin",
+    "size": 26793909,
+    "sha256": "9010920c21b5fb5054c2ebb93e1269d1bd6763c021bebd8ac17e88a72b61b113"
    },
    "setup": {
-    "file": "ascs-setup-admin-0.289.0.bin",
-    "size": 60713521,
-    "sha256": "cc2385b6312be699b6af893b4dcf7fc283d0441ba3d372c3773a5bdae6ffc24d",
-    "name": "ASC-Studio-Setup-Admin-0.289.0.exe"
+    "file": "ascs-setup-admin-0.290.2.bin",
+    "size": 60735025,
+    "sha256": "cc3aa6773d78caa5df20392da3fa71474ff95e18e1d84d0570e62daa16c5f873",
+    "name": "ASC-Studio-Setup-Admin-0.290.2.exe"
    }
   },
   "public": {
-   "version": "0.289.0",
-   "published": "2026-12-19",
+   "version": "0.290.2",
+   "published": "2026-12-20",
    "notes": [
-    "แยกตัวติดตั้ง Public/Admin edition: Public ไม่มีซอร์สโค้ด ใช้ server.exe (PyInstaller) · Admin เหมือนเดิม · ระบบอัปเดตรองรับ 2 edition แยกกัน"
+    "แก้ตัวหนังสือแท็บการแสดงทับกัน (รายการล้นทับเชิงอรรถ)"
    ],
    "requirements": null,
    "package": {
-    "file": "ascs-app-public-0.289.0.bin",
-    "size": 50322204,
-    "sha256": "3d9a6d6847f1089baea99b7804e416df4ffe3b0a696d046e813ebb3866930cdf"
+    "file": "ascs-app-public-0.290.2.bin",
+    "size": 50326323,
+    "sha256": "1d6ef1863defadb010c2c4e215cb468445a15e9f1a0fac458a0690ade57304ed"
    },
    "setup": {
-    "file": "ascs-setup-public-0.289.0.bin",
-    "size": 50516017,
-    "sha256": "ab918d866fb538449edadfa7a80c8002673054015c38455edc523e9b103c475b",
-    "name": "ASC-Studio-Setup-0.289.0.exe"
+    "file": "ascs-setup-public-0.290.2.bin",
+    "size": 50520113,
+    "sha256": "dc8f161a64790defef83cefe2365529cb66b0495a498e38fcbdc85a999bc2b64",
+    "name": "ASC-Studio-Setup-0.290.2.exe"
    }
   }
  }
