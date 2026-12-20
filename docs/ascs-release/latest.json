@@ -1,59 +1,59 @@
 {
  "app": "ASC Studio",
- "version": "0.290.3",
+ "version": "0.291.0",
  "published": "2026-12-20",
  "notes": [
-  "แก้ ASC Studio.bat ที่พังจาก PowerShell หลายบรรทัดในไฟล์ bat: รวมเป็นบรรทัดเดียว + ตรวจ /api/health ของ server 11437 โดย ลุงพี"
+  "รวมภาพภาคผนวก/ภาพรายงาน/ภาพแชร์เข้าขั้นตอนส่งออกทั้งหมด + เลิกจำกัด 8 ภาพภาคผนวก (เก็บ IndexedDB ไม่จำกัดจำนวนแทน localStorage)"
  ],
  "requirements": "5f5cf1c500ceec77",
  "package": {
-  "file": "ascs-app-admin-0.290.3.bin",
-  "size": 26793787,
-  "sha256": "bbe965441bacadfb09cf4aa85eccd46b0aa24a766b6e0b2f51f51d564bf92e9d"
+  "file": "ascs-app-admin-0.291.0.bin",
+  "size": 26789814,
+  "sha256": "89f98725d53662b6b35eae2278471753aa3ce3665c0f1a62986775f9d47c89ad"
  },
  "setup": {
-  "file": "ascs-setup-admin-0.290.3.bin",
-  "size": 60735025,
-  "sha256": "f0f86564d61101c7f1db64a496926e6e7bafca6b8efd0fafd9215d59cc4d490e",
-  "name": "ASC-Studio-Setup-Admin-0.290.3.exe"
+  "file": "ascs-setup-admin-0.291.0.bin",
+  "size": 60736049,
+  "sha256": "6a9b18cdd942aa25cb9f3fcd54d19d9b9ed1540196237f4affd87d0693cbc785",
+  "name": "ASC-Studio-Setup-Admin-0.291.0.exe"
  },
  "editions": {
   "admin": {
-   "version": "0.290.3",
+   "version": "0.291.0",
    "published": "2026-12-20",
    "notes": [
-    "แก้ ASC Studio.bat ที่พังจาก PowerShell หลายบรรทัดในไฟล์ bat: รวมเป็นบรรทัดเดียว + ตรวจ /api/health ของ server 11437 โดย ลุงพี"
+    "รวมภาพภาคผนวก/ภาพรายงาน/ภาพแชร์เข้าขั้นตอนส่งออกทั้งหมด + เลิกจำกัด 8 ภาพภาคผนวก (เก็บ IndexedDB ไม่จำกัดจำนวนแทน localStorage)"
    ],
    "requirements": "5f5cf1c500ceec77",
    "package": {
-    "file": "ascs-app-admin-0.290.3.bin",
-    "size": 26793787,
-    "sha256": "bbe965441bacadfb09cf4aa85eccd46b0aa24a766b6e0b2f51f51d564bf92e9d"
+    "file": "ascs-app-admin-0.291.0.bin",
+    "size": 26789814,
+    "sha256": "89f98725d53662b6b35eae2278471753aa3ce3665c0f1a62986775f9d47c89ad"
    },
    "setup": {
-    "file": "ascs-setup-admin-0.290.3.bin",
-    "size": 60735025,
-    "sha256": "f0f86564d61101c7f1db64a496926e6e7bafca6b8efd0fafd9215d59cc4d490e",
-    "name": "ASC-Studio-Setup-Admin-0.290.3.exe"
+    "file": "ascs-setup-admin-0.291.0.bin",
+    "size": 60736049,
+    "sha256": "6a9b18cdd942aa25cb9f3fcd54d19d9b9ed1540196237f4affd87d0693cbc785",
+    "name": "ASC-Studio-Setup-Admin-0.291.0.exe"
    }
   },
   "public": {
-   "version": "0.290.3",
+   "version": "0.291.0",
    "published": "2026-12-20",
    "notes": [
-    "แก้ ASC Studio.bat ที่พังจาก PowerShell หลายบรรทัดในไฟล์ bat: รวมเป็นบรรทัดเดียว + ตรวจ /api/health ของ server 11437 โดย ลุงพี"
+    "รวมภาพภาคผนวก/ภาพรายงาน/ภาพแชร์เข้าขั้นตอนส่งออกทั้งหมด + เลิกจำกัด 8 ภาพภาคผนวก (เก็บ IndexedDB ไม่จำกัดจำนวนแทน localStorage)"
    ],
    "requirements": null,
    "package": {
-    "file": "ascs-app-public-0.290.3.bin",
-    "size": 50326064,
-    "sha256": "39e6ea4eb53f89a23e03970287aeaef4ea181e6a2523259cc3cb9a89b4104586"
+    "file": "ascs-app-public-0.291.0.bin",
+    "size": 50322434,
+    "sha256": "9ea71b15f82390e8f5d8f9707dceea89089b97862f161a8cd4f80aa4c5af3388"
    },
    "setup": {
-    "file": "ascs-setup-public-0.290.3.bin",
-    "size": 50520113,
-    "sha256": "90a9d5ada42c0db878ac78b2ef6162fbd6200ff1837de72538e1a332f3077a75",
-    "name": "ASC-Studio-Setup-0.290.3.exe"
+    "file": "ascs-setup-public-0.291.0.bin",
+    "size": 50517041,
+    "sha256": "af382f59dd28978ac81ac2a2728e5c40c3afd1b0a3089d4bbc43a90c42e47022",
+    "name": "ASC-Studio-Setup-0.291.0.exe"
    }
   }
  }
