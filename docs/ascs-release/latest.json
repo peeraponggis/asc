@@ -1,59 +1,59 @@
 {
  "app": "ASC Studio",
- "version": "0.291.4",
+ "version": "0.291.5",
  "published": "2026-12-20",
  "notes": [
-  "หน้ารายงานตาม mockup v2: เมนูซ้าย ตรวจสอบ/รายงาน ข้อมูลที่ยังขาดคอลัมน์แรก กล่องปก 3 กล่อง พรีวิวหน้าตามที่ติ๊กด้านขวา แก้ช่องค้นหาถูกบีบ ครบ 3 ภาษา"
+  "แก้พรีวิวหน้ารายงาน: ติ๊กไม่แสดงแล้วยังเห็นรูปตัวอย่าง และการ์ดดีดกลับรูปแรก — การ์ดกับภาพมาจากรอบสร้างเดียวกันเป๊ะ ติ๊กแล้วพรีวิวเลื่อนไปแช่ที่การ์ดนั้น"
  ],
  "requirements": "5f5cf1c500ceec77",
  "package": {
-  "file": "ascs-app-admin-0.291.4.bin",
-  "size": 26800254,
-  "sha256": "fb7ae838ceb66cb505d408c80e42948313a4f7a31d58c6e08c14efa01ff09e52"
+  "file": "ascs-app-admin-0.291.5.bin",
+  "size": 26801296,
+  "sha256": "a0a7cc2922892ea6d9b8c710323d193d98846fc021a886d5dc8bc745a353a1aa"
  },
  "setup": {
-  "file": "ascs-setup-admin-0.291.4.bin",
-  "size": 60771377,
-  "sha256": "4fa2ccb0f6038ac1db68d291fdc5abda21fa6f7dc1c7c491e9bc411b03d8f3b6",
-  "name": "ASC-Studio-Setup-Admin-0.291.4.exe"
+  "file": "ascs-setup-admin-0.291.5.bin",
+  "size": 60777521,
+  "sha256": "313a713422e087b91c0b0c1892fc6f418e8aeea1f54a2cb1993223d2f9b22363",
+  "name": "ASC-Studio-Setup-Admin-0.291.5.exe"
  },
  "editions": {
   "admin": {
-   "version": "0.291.4",
+   "version": "0.291.5",
    "published": "2026-12-20",
    "notes": [
-    "หน้ารายงานตาม mockup v2: เมนูซ้าย ตรวจสอบ/รายงาน ข้อมูลที่ยังขาดคอลัมน์แรก กล่องปก 3 กล่อง พรีวิวหน้าตามที่ติ๊กด้านขวา แก้ช่องค้นหาถูกบีบ ครบ 3 ภาษา"
+    "แก้พรีวิวหน้ารายงาน: ติ๊กไม่แสดงแล้วยังเห็นรูปตัวอย่าง และการ์ดดีดกลับรูปแรก — การ์ดกับภาพมาจากรอบสร้างเดียวกันเป๊ะ ติ๊กแล้วพรีวิวเลื่อนไปแช่ที่การ์ดนั้น"
    ],
    "requirements": "5f5cf1c500ceec77",
    "package": {
-    "file": "ascs-app-admin-0.291.4.bin",
-    "size": 26800254,
-    "sha256": "fb7ae838ceb66cb505d408c80e42948313a4f7a31d58c6e08c14efa01ff09e52"
+    "file": "ascs-app-admin-0.291.5.bin",
+    "size": 26801296,
+    "sha256": "a0a7cc2922892ea6d9b8c710323d193d98846fc021a886d5dc8bc745a353a1aa"
    },
    "setup": {
-    "file": "ascs-setup-admin-0.291.4.bin",
-    "size": 60771377,
-    "sha256": "4fa2ccb0f6038ac1db68d291fdc5abda21fa6f7dc1c7c491e9bc411b03d8f3b6",
-    "name": "ASC-Studio-Setup-Admin-0.291.4.exe"
+    "file": "ascs-setup-admin-0.291.5.bin",
+    "size": 60777521,
+    "sha256": "313a713422e087b91c0b0c1892fc6f418e8aeea1f54a2cb1993223d2f9b22363",
+    "name": "ASC-Studio-Setup-Admin-0.291.5.exe"
    }
   },
   "public": {
-   "version": "0.291.4",
+   "version": "0.291.5",
    "published": "2026-12-20",
    "notes": [
-    "หน้ารายงานตาม mockup v2: เมนูซ้าย ตรวจสอบ/รายงาน ข้อมูลที่ยังขาดคอลัมน์แรก กล่องปก 3 กล่อง พรีวิวหน้าตามที่ติ๊กด้านขวา แก้ช่องค้นหาถูกบีบ ครบ 3 ภาษา"
+    "แก้พรีวิวหน้ารายงาน: ติ๊กไม่แสดงแล้วยังเห็นรูปตัวอย่าง และการ์ดดีดกลับรูปแรก — การ์ดกับภาพมาจากรอบสร้างเดียวกันเป๊ะ ติ๊กแล้วพรีวิวเลื่อนไปแช่ที่การ์ดนั้น"
    ],
    "requirements": null,
    "package": {
-    "file": "ascs-app-public-0.291.4.bin",
-    "size": 50333097,
-    "sha256": "5995d1dc2b2862d1f61a219033c80600a3d40ffac941cb8b3d18b34ad51750d0"
+    "file": "ascs-app-public-0.291.5.bin",
+    "size": 50333835,
+    "sha256": "25dd484d5e10ff6e5d4de89e7b8c3f68538d340069cee128b95889bb77760409"
    },
    "setup": {
-    "file": "ascs-setup-public-0.291.4.bin",
-    "size": 50527793,
-    "sha256": "7573521b2c860327957d7a1a34b2d1a3acba74d74cd41b24a80778fc3b5a6385",
-    "name": "ASC-Studio-Setup-0.291.4.exe"
+    "file": "ascs-setup-public-0.291.5.bin",
+    "size": 50528305,
+    "sha256": "a26767c0c5bea45de55f951b5b697c255e45b4ad094fdc9ba7800945d8edf987",
+    "name": "ASC-Studio-Setup-0.291.5.exe"
    }
   }
  }
