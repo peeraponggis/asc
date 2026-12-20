@@ -1,59 +1,59 @@
 {
  "app": "ASC Studio",
- "version": "0.291.3",
+ "version": "0.291.4",
  "published": "2026-12-20",
  "notes": [
-  "คอลัมน์ขวาหน้ารายงานตามต้นแบบที่อนุมัติ: ช่องหัวข้อปกเป็นกล่องข้อความหลายบรรทัด + หัวข้อในเล่มพับหัวข้อหลายหน้าเป็นค่าเริ่มต้น มีแถบสรุปจำนวนพิมพ์จริง ค้นหา ตัวกรองแสดงอยู่/ไม่แสดง …"
+  "หน้ารายงานตาม mockup v2: เมนูซ้าย ตรวจสอบ/รายงาน ข้อมูลที่ยังขาดคอลัมน์แรก กล่องปก 3 กล่อง พรีวิวหน้าตามที่ติ๊กด้านขวา แก้ช่องค้นหาถูกบีบ ครบ 3 ภาษา"
  ],
  "requirements": "5f5cf1c500ceec77",
  "package": {
-  "file": "ascs-app-admin-0.291.3.bin",
-  "size": 26796139,
-  "sha256": "aa4baff770b7fd5fdebfb3bf39a82ebfa321a13a008dd598bc8e88d9136c439d"
+  "file": "ascs-app-admin-0.291.4.bin",
+  "size": 26800254,
+  "sha256": "fb7ae838ceb66cb505d408c80e42948313a4f7a31d58c6e08c14efa01ff09e52"
  },
  "setup": {
-  "file": "ascs-setup-admin-0.291.3.bin",
-  "size": 60760625,
-  "sha256": "2c29b4972ff60ce2d7b8f017b036cb7dc7ceaf54a56082cdeec6c25a4994b2f6",
-  "name": "ASC-Studio-Setup-Admin-0.291.3.exe"
+  "file": "ascs-setup-admin-0.291.4.bin",
+  "size": 60771377,
+  "sha256": "4fa2ccb0f6038ac1db68d291fdc5abda21fa6f7dc1c7c491e9bc411b03d8f3b6",
+  "name": "ASC-Studio-Setup-Admin-0.291.4.exe"
  },
  "editions": {
   "admin": {
-   "version": "0.291.3",
+   "version": "0.291.4",
    "published": "2026-12-20",
    "notes": [
-    "คอลัมน์ขวาหน้ารายงานตามต้นแบบที่อนุมัติ: ช่องหัวข้อปกเป็นกล่องข้อความหลายบรรทัด + หัวข้อในเล่มพับหัวข้อหลายหน้าเป็นค่าเริ่มต้น มีแถบสรุปจำนวนพิมพ์จริง ค้นหา ตัวกรองแสดงอยู่/ไม่แสดง …"
+    "หน้ารายงานตาม mockup v2: เมนูซ้าย ตรวจสอบ/รายงาน ข้อมูลที่ยังขาดคอลัมน์แรก กล่องปก 3 กล่อง พรีวิวหน้าตามที่ติ๊กด้านขวา แก้ช่องค้นหาถูกบีบ ครบ 3 ภาษา"
    ],
    "requirements": "5f5cf1c500ceec77",
    "package": {
-    "file": "ascs-app-admin-0.291.3.bin",
-    "size": 26796139,
-    "sha256": "aa4baff770b7fd5fdebfb3bf39a82ebfa321a13a008dd598bc8e88d9136c439d"
+    "file": "ascs-app-admin-0.291.4.bin",
+    "size": 26800254,
+    "sha256": "fb7ae838ceb66cb505d408c80e42948313a4f7a31d58c6e08c14efa01ff09e52"
    },
    "setup": {
-    "file": "ascs-setup-admin-0.291.3.bin",
-    "size": 60760625,
-    "sha256": "2c29b4972ff60ce2d7b8f017b036cb7dc7ceaf54a56082cdeec6c25a4994b2f6",
-    "name": "ASC-Studio-Setup-Admin-0.291.3.exe"
+    "file": "ascs-setup-admin-0.291.4.bin",
+    "size": 60771377,
+    "sha256": "4fa2ccb0f6038ac1db68d291fdc5abda21fa6f7dc1c7c491e9bc411b03d8f3b6",
+    "name": "ASC-Studio-Setup-Admin-0.291.4.exe"
    }
   },
   "public": {
-   "version": "0.291.3",
+   "version": "0.291.4",
    "published": "2026-12-20",
    "notes": [
-    "คอลัมน์ขวาหน้ารายงานตามต้นแบบที่อนุมัติ: ช่องหัวข้อปกเป็นกล่องข้อความหลายบรรทัด + หัวข้อในเล่มพับหัวข้อหลายหน้าเป็นค่าเริ่มต้น มีแถบสรุปจำนวนพิมพ์จริง ค้นหา ตัวกรองแสดงอยู่/ไม่แสดง …"
+    "หน้ารายงานตาม mockup v2: เมนูซ้าย ตรวจสอบ/รายงาน ข้อมูลที่ยังขาดคอลัมน์แรก กล่องปก 3 กล่อง พรีวิวหน้าตามที่ติ๊กด้านขวา แก้ช่องค้นหาถูกบีบ ครบ 3 ภาษา"
    ],
    "requirements": null,
    "package": {
-    "file": "ascs-app-public-0.291.3.bin",
-    "size": 50328417,
-    "sha256": "2ff96d14e151d435e6292fe340b52c2ec64ed3819cfbbf45fe3b6d0191b21581"
+    "file": "ascs-app-public-0.291.4.bin",
+    "size": 50333097,
+    "sha256": "5995d1dc2b2862d1f61a219033c80600a3d40ffac941cb8b3d18b34ad51750d0"
    },
    "setup": {
-    "file": "ascs-setup-public-0.291.3.bin",
-    "size": 50523185,
-    "sha256": "8e1b414d9f47b7c7b21f7f412d29c4eb33c236619d7fba888156ec223d99abed",
-    "name": "ASC-Studio-Setup-0.291.3.exe"
+    "file": "ascs-setup-public-0.291.4.bin",
+    "size": 50527793,
+    "sha256": "7573521b2c860327957d7a1a34b2d1a3acba74d74cd41b24a80778fc3b5a6385",
+    "name": "ASC-Studio-Setup-0.291.4.exe"
    }
   }
  }
