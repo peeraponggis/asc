@@ -1,40 +1,40 @@
 {
  "app": "ASC Studio",
- "version": "0.291.1",
+ "version": "0.291.2",
  "published": "2026-12-20",
  "notes": [
-  "แก้ป้ายภาพภาคผนวกค้างและแคชภาพเก่าทับภาพล่าสุด, หน้าปกเว้นระยะบรรทัดรูปไม่ทับข้อความและแก้ข้อความหัวข้อปกเองได้, ปลดล็อก checkbox หัวข้อรายงานให้เลือกอิสระทุกจุดโดยคงค่าเริ่มต้นเดิม"
+  "ช่องหัวข้อปกเหนือตัวอย่างหน้าปก+ติ๊กซ่อนรายหน้า+carportตรงโมเดล"
  ],
  "requirements": "5f5cf1c500ceec77",
  "package": {
-  "file": "ascs-app-admin-0.291.1.bin",
-  "size": 26790556,
-  "sha256": "f0dbe984bbb94cb02bd845698a4d105d485715992bf2dee3af6403cc5d39d606"
+  "file": "ascs-app-admin-0.291.2.bin",
+  "size": 26792108,
+  "sha256": "238abb02379d9310a5b5f0790e982e95ae09417683de0f801a7c7ce15c3107f6"
  },
  "setup": {
-  "file": "ascs-setup-admin-0.291.1.bin",
-  "size": 60741681,
-  "sha256": "650bc63b44044a2d55ce5d9866589e4bde8bc325281066bdf7435ad6fbd65fba",
-  "name": "ASC-Studio-Setup-Admin-0.291.1.exe"
+  "file": "ascs-setup-admin-0.291.2.bin",
+  "size": 60749873,
+  "sha256": "6113abfb41a6da33cc03c6b758bcb45e7524342e2ee6620a7e0826a3df76879a",
+  "name": "ASC-Studio-Setup-Admin-0.291.2.exe"
  },
  "editions": {
   "admin": {
-   "version": "0.291.1",
+   "version": "0.291.2",
    "published": "2026-12-20",
    "notes": [
-    "แก้ป้ายภาพภาคผนวกค้างและแคชภาพเก่าทับภาพล่าสุด, หน้าปกเว้นระยะบรรทัดรูปไม่ทับข้อความและแก้ข้อความหัวข้อปกเองได้, ปลดล็อก checkbox หัวข้อรายงานให้เลือกอิสระทุกจุดโดยคงค่าเริ่มต้นเดิม"
+    "ช่องหัวข้อปกเหนือตัวอย่างหน้าปก+ติ๊กซ่อนรายหน้า+carportตรงโมเดล"
    ],
    "requirements": "5f5cf1c500ceec77",
    "package": {
-    "file": "ascs-app-admin-0.291.1.bin",
-    "size": 26790556,
-    "sha256": "f0dbe984bbb94cb02bd845698a4d105d485715992bf2dee3af6403cc5d39d606"
+    "file": "ascs-app-admin-0.291.2.bin",
+    "size": 26792108,
+    "sha256": "238abb02379d9310a5b5f0790e982e95ae09417683de0f801a7c7ce15c3107f6"
    },
    "setup": {
-    "file": "ascs-setup-admin-0.291.1.bin",
-    "size": 60741681,
-    "sha256": "650bc63b44044a2d55ce5d9866589e4bde8bc325281066bdf7435ad6fbd65fba",
-    "name": "ASC-Studio-Setup-Admin-0.291.1.exe"
+    "file": "ascs-setup-admin-0.291.2.bin",
+    "size": 60749873,
+    "sha256": "6113abfb41a6da33cc03c6b758bcb45e7524342e2ee6620a7e0826a3df76879a",
+    "name": "ASC-Studio-Setup-Admin-0.291.2.exe"
    }
   },
   "public": {
