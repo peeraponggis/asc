@@ -1,59 +1,59 @@
 {
  "app": "ASC Studio",
- "version": "0.291.5",
- "published": "2026-12-20",
+ "version": "0.291.6",
+ "published": "2026-12-21",
  "notes": [
-  "แก้พรีวิวหน้ารายงาน: ติ๊กไม่แสดงแล้วยังเห็นรูปตัวอย่าง และการ์ดดีดกลับรูปแรก — การ์ดกับภาพมาจากรอบสร้างเดียวกันเป๊ะ ติ๊กแล้วพรีวิวเลื่อนไปแช่ที่การ์ดนั้น"
+  "แบบก่อสร้าง: PV MODULE LAYOUT ตัดอุปกรณ์ขยายเต็มเฟรมพร้อมทางเดิน · ทิศเหนือหมุนตามมุมแผนจริง · SLD อินเวอร์เตอร์รวมแผ่นตามกำลัง kW"
  ],
  "requirements": "5f5cf1c500ceec77",
  "package": {
-  "file": "ascs-app-admin-0.291.5.bin",
-  "size": 26801296,
-  "sha256": "a0a7cc2922892ea6d9b8c710323d193d98846fc021a886d5dc8bc745a353a1aa"
+  "file": "ascs-app-admin-0.291.6.bin",
+  "size": 26806314,
+  "sha256": "972ad77e63d2e6188f31250a5a6e4d93aa6f46ac7688df4cef4c43da3c2e0108"
  },
  "setup": {
-  "file": "ascs-setup-admin-0.291.5.bin",
-  "size": 60777521,
-  "sha256": "313a713422e087b91c0b0c1892fc6f418e8aeea1f54a2cb1993223d2f9b22363",
-  "name": "ASC-Studio-Setup-Admin-0.291.5.exe"
+  "file": "ascs-setup-admin-0.291.6.bin",
+  "size": 60793905,
+  "sha256": "38d935323ce3d3ac2da75fd780d04121989ce05ee94603c0e0282adf1a896dc8",
+  "name": "ASC-Studio-Setup-Admin-0.291.6.exe"
  },
  "editions": {
   "admin": {
-   "version": "0.291.5",
-   "published": "2026-12-20",
+   "version": "0.291.6",
+   "published": "2026-12-21",
    "notes": [
-    "แก้พรีวิวหน้ารายงาน: ติ๊กไม่แสดงแล้วยังเห็นรูปตัวอย่าง และการ์ดดีดกลับรูปแรก — การ์ดกับภาพมาจากรอบสร้างเดียวกันเป๊ะ ติ๊กแล้วพรีวิวเลื่อนไปแช่ที่การ์ดนั้น"
+    "แบบก่อสร้าง: PV MODULE LAYOUT ตัดอุปกรณ์ขยายเต็มเฟรมพร้อมทางเดิน · ทิศเหนือหมุนตามมุมแผนจริง · SLD อินเวอร์เตอร์รวมแผ่นตามกำลัง kW"
    ],
    "requirements": "5f5cf1c500ceec77",
    "package": {
-    "file": "ascs-app-admin-0.291.5.bin",
-    "size": 26801296,
-    "sha256": "a0a7cc2922892ea6d9b8c710323d193d98846fc021a886d5dc8bc745a353a1aa"
+    "file": "ascs-app-admin-0.291.6.bin",
+    "size": 26806314,
+    "sha256": "972ad77e63d2e6188f31250a5a6e4d93aa6f46ac7688df4cef4c43da3c2e0108"
    },
    "setup": {
-    "file": "ascs-setup-admin-0.291.5.bin",
-    "size": 60777521,
-    "sha256": "313a713422e087b91c0b0c1892fc6f418e8aeea1f54a2cb1993223d2f9b22363",
-    "name": "ASC-Studio-Setup-Admin-0.291.5.exe"
+    "file": "ascs-setup-admin-0.291.6.bin",
+    "size": 60793905,
+    "sha256": "38d935323ce3d3ac2da75fd780d04121989ce05ee94603c0e0282adf1a896dc8",
+    "name": "ASC-Studio-Setup-Admin-0.291.6.exe"
    }
   },
   "public": {
-   "version": "0.291.5",
-   "published": "2026-12-20",
+   "version": "0.291.6",
+   "published": "2026-12-21",
    "notes": [
-    "แก้พรีวิวหน้ารายงาน: ติ๊กไม่แสดงแล้วยังเห็นรูปตัวอย่าง และการ์ดดีดกลับรูปแรก — การ์ดกับภาพมาจากรอบสร้างเดียวกันเป๊ะ ติ๊กแล้วพรีวิวเลื่อนไปแช่ที่การ์ดนั้น"
+    "แบบก่อสร้าง: PV MODULE LAYOUT ตัดอุปกรณ์ขยายเต็มเฟรมพร้อมทางเดิน · ทิศเหนือหมุนตามมุมแผนจริง · SLD อินเวอร์เตอร์รวมแผ่นตามกำลัง kW"
    ],
    "requirements": null,
    "package": {
-    "file": "ascs-app-public-0.291.5.bin",
-    "size": 50333835,
-    "sha256": "25dd484d5e10ff6e5d4de89e7b8c3f68538d340069cee128b95889bb77760409"
+    "file": "ascs-app-public-0.291.6.bin",
+    "size": 50338490,
+    "sha256": "3648305a0df06c6bd93496e11c195fb133b78e8028332022dbcbcf40612e86cc"
    },
    "setup": {
-    "file": "ascs-setup-public-0.291.5.bin",
-    "size": 50528305,
-    "sha256": "a26767c0c5bea45de55f951b5b697c255e45b4ad094fdc9ba7800945d8edf987",
-    "name": "ASC-Studio-Setup-0.291.5.exe"
+    "file": "ascs-setup-public-0.291.6.bin",
+    "size": 50533425,
+    "sha256": "aea82938ba14d22e3e8fedfd4d471c1cc4c57f154b7a6e549c9a1fd35b64e646",
+    "name": "ASC-Studio-Setup-0.291.6.exe"
    }
   }
  }
