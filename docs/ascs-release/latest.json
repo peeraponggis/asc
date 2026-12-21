@@ -1,59 +1,59 @@
 {
  "app": "ASC Studio",
- "version": "0.291.12",
+ "version": "0.291.13",
  "published": "2026-12-21",
  "notes": [
-  "นำเข้าไฟล์งานคืนภาพภาคผนวก+หน้าปก, หัวข้อปก PROJECT ในแผ่นแบบก่อสร้าง, แก้ข้อความกล่องข้อมูลขาดล้น, ติ๊กภาคผนวกเลื่อนพรีวิวพร้อมกรอบแดงกะพริบ"
+  "คืนภาพภาคผนวก/หน้าปกตอนนำเข้าครบทุกทางเปิดงาน (ศูนย์กลาง App.importFiles) + คำแนะนำเปิดไฟล์ _design-auto.json แทนไฟล์ ASC + ไม่โชว์ปุ่มเปิดโฟลเดอร์หลังส่งออก zip"
  ],
  "requirements": "5f5cf1c500ceec77",
  "package": {
-  "file": "ascs-app-admin-0.291.12.bin",
-  "size": 26813241,
-  "sha256": "396931a4cf8933c1a29b9c6afcf8be692d327776ae7c60f4d18f8fea3af31e3c"
+  "file": "ascs-app-admin-0.291.13.bin",
+  "size": 26813662,
+  "sha256": "e33ef38c5bcf62406ff88ed9f0a927cd59d7bcd5b4bc57999f91e1d3c9141b07"
  },
  "setup": {
-  "file": "ascs-setup-admin-0.291.12.bin",
-  "size": 60832305,
-  "sha256": "4d49bc19a74e4a0354a8fa1f2a4220a2457308e1433cad2400daa82e504e2db8",
-  "name": "ASC-Studio-Setup-Admin-0.291.12.exe"
+  "file": "ascs-setup-admin-0.291.13.bin",
+  "size": 60834353,
+  "sha256": "9060168b716a980baca1095d21fb4fcb4154f159bd9fbedd0a96d4586f61c22c",
+  "name": "ASC-Studio-Setup-Admin-0.291.13.exe"
  },
  "editions": {
   "admin": {
-   "version": "0.291.12",
+   "version": "0.291.13",
    "published": "2026-12-21",
    "notes": [
-    "นำเข้าไฟล์งานคืนภาพภาคผนวก+หน้าปก, หัวข้อปก PROJECT ในแผ่นแบบก่อสร้าง, แก้ข้อความกล่องข้อมูลขาดล้น, ติ๊กภาคผนวกเลื่อนพรีวิวพร้อมกรอบแดงกะพริบ"
+    "คืนภาพภาคผนวก/หน้าปกตอนนำเข้าครบทุกทางเปิดงาน (ศูนย์กลาง App.importFiles) + คำแนะนำเปิดไฟล์ _design-auto.json แทนไฟล์ ASC + ไม่โชว์ปุ่มเปิดโฟลเดอร์หลังส่งออก zip"
    ],
    "requirements": "5f5cf1c500ceec77",
    "package": {
-    "file": "ascs-app-admin-0.291.12.bin",
-    "size": 26813241,
-    "sha256": "396931a4cf8933c1a29b9c6afcf8be692d327776ae7c60f4d18f8fea3af31e3c"
+    "file": "ascs-app-admin-0.291.13.bin",
+    "size": 26813662,
+    "sha256": "e33ef38c5bcf62406ff88ed9f0a927cd59d7bcd5b4bc57999f91e1d3c9141b07"
    },
    "setup": {
-    "file": "ascs-setup-admin-0.291.12.bin",
-    "size": 60832305,
-    "sha256": "4d49bc19a74e4a0354a8fa1f2a4220a2457308e1433cad2400daa82e504e2db8",
-    "name": "ASC-Studio-Setup-Admin-0.291.12.exe"
+    "file": "ascs-setup-admin-0.291.13.bin",
+    "size": 60834353,
+    "sha256": "9060168b716a980baca1095d21fb4fcb4154f159bd9fbedd0a96d4586f61c22c",
+    "name": "ASC-Studio-Setup-Admin-0.291.13.exe"
    }
   },
   "public": {
-   "version": "0.291.12",
+   "version": "0.291.13",
    "published": "2026-12-21",
    "notes": [
-    "นำเข้าไฟล์งานคืนภาพภาคผนวก+หน้าปก, หัวข้อปก PROJECT ในแผ่นแบบก่อสร้าง, แก้ข้อความกล่องข้อมูลขาดล้น, ติ๊กภาคผนวกเลื่อนพรีวิวพร้อมกรอบแดงกะพริบ"
+    "คืนภาพภาคผนวก/หน้าปกตอนนำเข้าครบทุกทางเปิดงาน (ศูนย์กลาง App.importFiles) + คำแนะนำเปิดไฟล์ _design-auto.json แทนไฟล์ ASC + ไม่โชว์ปุ่มเปิดโฟลเดอร์หลังส่งออก zip"
    ],
    "requirements": null,
    "package": {
-    "file": "ascs-app-public-0.291.12.bin",
-    "size": 50344969,
-    "sha256": "0f582999dedf7252d16db28feacd9f9bd49481a8f12c359f34fee318cd7616cd"
+    "file": "ascs-app-public-0.291.13.bin",
+    "size": 50346215,
+    "sha256": "b1f127c88e9d08a0e42eaeb4fc3112a94daca50e0db8c9d8e9e2e41104d328ff"
    },
    "setup": {
-    "file": "ascs-setup-public-0.291.12.bin",
-    "size": 50540593,
-    "sha256": "865f4b94be86b19b958591a2419916faad66c1be4d069b31555cadb0b6df50e0",
-    "name": "ASC-Studio-Setup-0.291.12.exe"
+    "file": "ascs-setup-public-0.291.13.bin",
+    "size": 50541617,
+    "sha256": "f67b9de113280f75dad2e7c6c99b0617e96c71d996ba19c2d93aa73fe21ff4a1",
+    "name": "ASC-Studio-Setup-0.291.13.exe"
    }
   }
  }
