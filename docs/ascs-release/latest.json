@@ -1,59 +1,59 @@
 {
  "app": "ASC Studio",
- "version": "0.291.13",
+ "version": "0.291.14",
  "published": "2026-12-21",
  "notes": [
-  "คืนภาพภาคผนวก/หน้าปกตอนนำเข้าครบทุกทางเปิดงาน (ศูนย์กลาง App.importFiles) + คำแนะนำเปิดไฟล์ _design-auto.json แทนไฟล์ ASC + ไม่โชว์ปุ่มเปิดโฟลเดอร์หลังส่งออก zip"
+  "ลากวางโฟลเดอร์ได้ไฟล์ข้างเคียงครบ, เตือนเปิดไฟล์เดี่ยว, งานล่าสุดจากเซิร์ฟเวอร์พาภาพและคำบรรยาย, บันทึกข้อความหัวข้อปกไว้ใช้ข้ามงานใหม่"
  ],
  "requirements": "5f5cf1c500ceec77",
  "package": {
-  "file": "ascs-app-admin-0.291.13.bin",
-  "size": 26813662,
-  "sha256": "e33ef38c5bcf62406ff88ed9f0a927cd59d7bcd5b4bc57999f91e1d3c9141b07"
+  "file": "ascs-app-admin-0.291.14.bin",
+  "size": 26816608,
+  "sha256": "08508ec3b307b6c9fbca5622a848decd96ba32c2d49c45db74443b2b3ba853e2"
  },
  "setup": {
-  "file": "ascs-setup-admin-0.291.13.bin",
-  "size": 60834353,
-  "sha256": "9060168b716a980baca1095d21fb4fcb4154f159bd9fbedd0a96d4586f61c22c",
-  "name": "ASC-Studio-Setup-Admin-0.291.13.exe"
+  "file": "ascs-setup-admin-0.291.14.bin",
+  "size": 60848177,
+  "sha256": "67d8446a792fae70036eb1e4a1a1013a1133dc29575a11217a179f1ce39f76ae",
+  "name": "ASC-Studio-Setup-Admin-0.291.14.exe"
  },
  "editions": {
   "admin": {
-   "version": "0.291.13",
+   "version": "0.291.14",
    "published": "2026-12-21",
    "notes": [
-    "คืนภาพภาคผนวก/หน้าปกตอนนำเข้าครบทุกทางเปิดงาน (ศูนย์กลาง App.importFiles) + คำแนะนำเปิดไฟล์ _design-auto.json แทนไฟล์ ASC + ไม่โชว์ปุ่มเปิดโฟลเดอร์หลังส่งออก zip"
+    "ลากวางโฟลเดอร์ได้ไฟล์ข้างเคียงครบ, เตือนเปิดไฟล์เดี่ยว, งานล่าสุดจากเซิร์ฟเวอร์พาภาพและคำบรรยาย, บันทึกข้อความหัวข้อปกไว้ใช้ข้ามงานใหม่"
    ],
    "requirements": "5f5cf1c500ceec77",
    "package": {
-    "file": "ascs-app-admin-0.291.13.bin",
-    "size": 26813662,
-    "sha256": "e33ef38c5bcf62406ff88ed9f0a927cd59d7bcd5b4bc57999f91e1d3c9141b07"
+    "file": "ascs-app-admin-0.291.14.bin",
+    "size": 26816608,
+    "sha256": "08508ec3b307b6c9fbca5622a848decd96ba32c2d49c45db74443b2b3ba853e2"
    },
    "setup": {
-    "file": "ascs-setup-admin-0.291.13.bin",
-    "size": 60834353,
-    "sha256": "9060168b716a980baca1095d21fb4fcb4154f159bd9fbedd0a96d4586f61c22c",
-    "name": "ASC-Studio-Setup-Admin-0.291.13.exe"
+    "file": "ascs-setup-admin-0.291.14.bin",
+    "size": 60848177,
+    "sha256": "67d8446a792fae70036eb1e4a1a1013a1133dc29575a11217a179f1ce39f76ae",
+    "name": "ASC-Studio-Setup-Admin-0.291.14.exe"
    }
   },
   "public": {
-   "version": "0.291.13",
+   "version": "0.291.14",
    "published": "2026-12-21",
    "notes": [
-    "คืนภาพภาคผนวก/หน้าปกตอนนำเข้าครบทุกทางเปิดงาน (ศูนย์กลาง App.importFiles) + คำแนะนำเปิดไฟล์ _design-auto.json แทนไฟล์ ASC + ไม่โชว์ปุ่มเปิดโฟลเดอร์หลังส่งออก zip"
+    "ลากวางโฟลเดอร์ได้ไฟล์ข้างเคียงครบ, เตือนเปิดไฟล์เดี่ยว, งานล่าสุดจากเซิร์ฟเวอร์พาภาพและคำบรรยาย, บันทึกข้อความหัวข้อปกไว้ใช้ข้ามงานใหม่"
    ],
    "requirements": null,
    "package": {
-    "file": "ascs-app-public-0.291.13.bin",
-    "size": 50346215,
-    "sha256": "b1f127c88e9d08a0e42eaeb4fc3112a94daca50e0db8c9d8e9e2e41104d328ff"
+    "file": "ascs-app-public-0.291.14.bin",
+    "size": 50349753,
+    "sha256": "ea1747bb855696cd33e45c451df9ce7905ae291a9d628b8b6492704bc47219ab"
    },
    "setup": {
-    "file": "ascs-setup-public-0.291.13.bin",
-    "size": 50541617,
-    "sha256": "f67b9de113280f75dad2e7c6c99b0617e96c71d996ba19c2d93aa73fe21ff4a1",
-    "name": "ASC-Studio-Setup-0.291.13.exe"
+    "file": "ascs-setup-public-0.291.14.bin",
+    "size": 50545201,
+    "sha256": "2f6aeb6b6f0374d171aa315f980d91e12e16f5c3e8d4660be3be5e43edb2e25d",
+    "name": "ASC-Studio-Setup-0.291.14.exe"
    }
   }
  }
