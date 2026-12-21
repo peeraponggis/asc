@@ -1,59 +1,59 @@
 {
  "app": "ASC Studio",
- "version": "0.291.8",
+ "version": "0.291.9",
  "published": "2026-12-21",
  "notes": [
-  "SLD INVERTER วงจรเดียวทั้งโปรเจกต์ INV.01 ถึงสุดท้าย ลงบัสร่วม MDB เดียวกัน แทนวางรูปเรียงและแยกตามยี่ห้อ/ขนาด (เฉพาะแผ่น c07)"
+  "แก้บันทึกอัตโนมัติชนโควตา localStorage: ย้าย autosave หลักไป IndexedDB + หน้ารายงานดึงงานจาก IndexedDB เอง เลิกมิเรอร์ภาพภาคผนวกกลับ localStorage กวาดคีย์ภาพค้างเมื่อโควตาตึง + migration งานเดิม"
  ],
  "requirements": "5f5cf1c500ceec77",
  "package": {
-  "file": "ascs-app-admin-0.291.8.bin",
-  "size": 26808280,
-  "sha256": "77c54924209ea100bdc5f0fbd18c1071aaa6f9c060b4e80c1fd3b6b960ab08f7"
+  "file": "ascs-app-admin-0.291.9.bin",
+  "size": 26809457,
+  "sha256": "4a338f8be50d991900c1f12d46145c67449ed591c342f2bf47ad93aa7ed3e468"
  },
  "setup": {
-  "file": "ascs-setup-admin-0.291.8.bin",
-  "size": 60806193,
-  "sha256": "f8fe204a212a7004d3c225c7f421b8135380d89cb0841445f39256e314250604",
-  "name": "ASC-Studio-Setup-Admin-0.291.8.exe"
+  "file": "ascs-setup-admin-0.291.9.bin",
+  "size": 60813873,
+  "sha256": "02a6f822fd110c417baac269d24dbf9feba9623ceb2fff9cbc180a4dd940f7eb",
+  "name": "ASC-Studio-Setup-Admin-0.291.9.exe"
  },
  "editions": {
   "admin": {
-   "version": "0.291.8",
+   "version": "0.291.9",
    "published": "2026-12-21",
    "notes": [
-    "SLD INVERTER วงจรเดียวทั้งโปรเจกต์ INV.01 ถึงสุดท้าย ลงบัสร่วม MDB เดียวกัน แทนวางรูปเรียงและแยกตามยี่ห้อ/ขนาด (เฉพาะแผ่น c07)"
+    "แก้บันทึกอัตโนมัติชนโควตา localStorage: ย้าย autosave หลักไป IndexedDB + หน้ารายงานดึงงานจาก IndexedDB เอง เลิกมิเรอร์ภาพภาคผนวกกลับ localStorage กวาดคีย์ภาพค้างเมื่อโควตาตึง + migration งานเดิม"
    ],
    "requirements": "5f5cf1c500ceec77",
    "package": {
-    "file": "ascs-app-admin-0.291.8.bin",
-    "size": 26808280,
-    "sha256": "77c54924209ea100bdc5f0fbd18c1071aaa6f9c060b4e80c1fd3b6b960ab08f7"
+    "file": "ascs-app-admin-0.291.9.bin",
+    "size": 26809457,
+    "sha256": "4a338f8be50d991900c1f12d46145c67449ed591c342f2bf47ad93aa7ed3e468"
    },
    "setup": {
-    "file": "ascs-setup-admin-0.291.8.bin",
-    "size": 60806193,
-    "sha256": "f8fe204a212a7004d3c225c7f421b8135380d89cb0841445f39256e314250604",
-    "name": "ASC-Studio-Setup-Admin-0.291.8.exe"
+    "file": "ascs-setup-admin-0.291.9.bin",
+    "size": 60813873,
+    "sha256": "02a6f822fd110c417baac269d24dbf9feba9623ceb2fff9cbc180a4dd940f7eb",
+    "name": "ASC-Studio-Setup-Admin-0.291.9.exe"
    }
   },
   "public": {
-   "version": "0.291.8",
+   "version": "0.291.9",
    "published": "2026-12-21",
    "notes": [
-    "SLD INVERTER วงจรเดียวทั้งโปรเจกต์ INV.01 ถึงสุดท้าย ลงบัสร่วม MDB เดียวกัน แทนวางรูปเรียงและแยกตามยี่ห้อ/ขนาด (เฉพาะแผ่น c07)"
+    "แก้บันทึกอัตโนมัติชนโควตา localStorage: ย้าย autosave หลักไป IndexedDB + หน้ารายงานดึงงานจาก IndexedDB เอง เลิกมิเรอร์ภาพภาคผนวกกลับ localStorage กวาดคีย์ภาพค้างเมื่อโควตาตึง + migration งานเดิม"
    ],
    "requirements": null,
    "package": {
-    "file": "ascs-app-public-0.291.8.bin",
-    "size": 50341264,
-    "sha256": "8eff8497767c5d80341d1a5af0f3a14e6d2b6de38680c17c24f03072cdf8cc3b"
+    "file": "ascs-app-public-0.291.9.bin",
+    "size": 50341990,
+    "sha256": "fcef3a1c3d3aca7564b835f1ebc994ca9eb09c95764ec537f1b28df5ee380be6"
    },
    "setup": {
-    "file": "ascs-setup-public-0.291.8.bin",
-    "size": 50535985,
-    "sha256": "cc32bce1e83a39f8dcdbd9a4cd7c5f436e270ae97cc36ad41ecc93c385de8396",
-    "name": "ASC-Studio-Setup-0.291.8.exe"
+    "file": "ascs-setup-public-0.291.9.bin",
+    "size": 50537009,
+    "sha256": "66bddb548c418ba0401a077d299f9a56e2ec9016fe1f7184d7e4f650fad537e5",
+    "name": "ASC-Studio-Setup-0.291.9.exe"
    }
   }
  }
