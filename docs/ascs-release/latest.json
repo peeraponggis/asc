@@ -1,59 +1,59 @@
 {
  "app": "ASC Studio",
- "version": "0.291.9",
+ "version": "0.291.11",
  "published": "2026-12-21",
  "notes": [
-  "แก้บันทึกอัตโนมัติชนโควตา localStorage: ย้าย autosave หลักไป IndexedDB + หน้ารายงานดึงงานจาก IndexedDB เอง เลิกมิเรอร์ภาพภาคผนวกกลับ localStorage กวาดคีย์ภาพค้างเมื่อโควตาตึง + migration งานเดิม"
+  "เก็บตกช่องจัดทำโดยว่าง: หน้ารายงานโหลดบริษัทใหม่ทุกครั้งที่กลับมาแท็บ+พรีวิวรวมชื่อบริษัท/ตัวเลือก · missing/ลายน้ำร่างนับจากบริษัทที่เลือกแสดง · กรอบชื่อฟาร์มใช้วิศวกรของโปรไฟล์ที่เลือก · server …"
  ],
  "requirements": "5f5cf1c500ceec77",
  "package": {
-  "file": "ascs-app-admin-0.291.9.bin",
-  "size": 26809457,
-  "sha256": "4a338f8be50d991900c1f12d46145c67449ed591c342f2bf47ad93aa7ed3e468"
+  "file": "ascs-app-admin-0.291.11.bin",
+  "size": 26811960,
+  "sha256": "21235b6b2a0feaca5f97ce53bca5cc54ce56b192fea98e0c7b8ce411cea8d420"
  },
  "setup": {
-  "file": "ascs-setup-admin-0.291.9.bin",
-  "size": 60813873,
-  "sha256": "02a6f822fd110c417baac269d24dbf9feba9623ceb2fff9cbc180a4dd940f7eb",
-  "name": "ASC-Studio-Setup-Admin-0.291.9.exe"
+  "file": "ascs-setup-admin-0.291.11.bin",
+  "size": 60825649,
+  "sha256": "09ec5b10d31e4f9d1c9ac928fa8c38ef304264a9285f7e34167f733712311251",
+  "name": "ASC-Studio-Setup-Admin-0.291.11.exe"
  },
  "editions": {
   "admin": {
-   "version": "0.291.9",
+   "version": "0.291.11",
    "published": "2026-12-21",
    "notes": [
-    "แก้บันทึกอัตโนมัติชนโควตา localStorage: ย้าย autosave หลักไป IndexedDB + หน้ารายงานดึงงานจาก IndexedDB เอง เลิกมิเรอร์ภาพภาคผนวกกลับ localStorage กวาดคีย์ภาพค้างเมื่อโควตาตึง + migration งานเดิม"
+    "เก็บตกช่องจัดทำโดยว่าง: หน้ารายงานโหลดบริษัทใหม่ทุกครั้งที่กลับมาแท็บ+พรีวิวรวมชื่อบริษัท/ตัวเลือก · missing/ลายน้ำร่างนับจากบริษัทที่เลือกแสดง · กรอบชื่อฟาร์มใช้วิศวกรของโปรไฟล์ที่เลือก · server …"
    ],
    "requirements": "5f5cf1c500ceec77",
    "package": {
-    "file": "ascs-app-admin-0.291.9.bin",
-    "size": 26809457,
-    "sha256": "4a338f8be50d991900c1f12d46145c67449ed591c342f2bf47ad93aa7ed3e468"
+    "file": "ascs-app-admin-0.291.11.bin",
+    "size": 26811960,
+    "sha256": "21235b6b2a0feaca5f97ce53bca5cc54ce56b192fea98e0c7b8ce411cea8d420"
    },
    "setup": {
-    "file": "ascs-setup-admin-0.291.9.bin",
-    "size": 60813873,
-    "sha256": "02a6f822fd110c417baac269d24dbf9feba9623ceb2fff9cbc180a4dd940f7eb",
-    "name": "ASC-Studio-Setup-Admin-0.291.9.exe"
+    "file": "ascs-setup-admin-0.291.11.bin",
+    "size": 60825649,
+    "sha256": "09ec5b10d31e4f9d1c9ac928fa8c38ef304264a9285f7e34167f733712311251",
+    "name": "ASC-Studio-Setup-Admin-0.291.11.exe"
    }
   },
   "public": {
-   "version": "0.291.9",
+   "version": "0.291.11",
    "published": "2026-12-21",
    "notes": [
-    "แก้บันทึกอัตโนมัติชนโควตา localStorage: ย้าย autosave หลักไป IndexedDB + หน้ารายงานดึงงานจาก IndexedDB เอง เลิกมิเรอร์ภาพภาคผนวกกลับ localStorage กวาดคีย์ภาพค้างเมื่อโควตาตึง + migration งานเดิม"
+    "เก็บตกช่องจัดทำโดยว่าง: หน้ารายงานโหลดบริษัทใหม่ทุกครั้งที่กลับมาแท็บ+พรีวิวรวมชื่อบริษัท/ตัวเลือก · missing/ลายน้ำร่างนับจากบริษัทที่เลือกแสดง · กรอบชื่อฟาร์มใช้วิศวกรของโปรไฟล์ที่เลือก · server …"
    ],
    "requirements": null,
    "package": {
-    "file": "ascs-app-public-0.291.9.bin",
-    "size": 50341990,
-    "sha256": "fcef3a1c3d3aca7564b835f1ebc994ca9eb09c95764ec537f1b28df5ee380be6"
+    "file": "ascs-app-public-0.291.11.bin",
+    "size": 50343172,
+    "sha256": "0151d2c87a155ba49541a2c894f8ad0d289924bd23875c03eaf8fa4e2e3820eb"
    },
    "setup": {
-    "file": "ascs-setup-public-0.291.9.bin",
-    "size": 50537009,
-    "sha256": "66bddb548c418ba0401a077d299f9a56e2ec9016fe1f7184d7e4f650fad537e5",
-    "name": "ASC-Studio-Setup-0.291.9.exe"
+    "file": "ascs-setup-public-0.291.11.bin",
+    "size": 50538545,
+    "sha256": "c91267de2a3fbe591428b495b9c42204ad2ee8b48dc8029d43ed340df59683f3",
+    "name": "ASC-Studio-Setup-0.291.11.exe"
    }
   }
  }
