@@ -1,59 +1,59 @@
 {
  "app": "ASC Studio",
- "version": "0.291.11",
+ "version": "0.291.12",
  "published": "2026-12-21",
  "notes": [
-  "เก็บตกช่องจัดทำโดยว่าง: หน้ารายงานโหลดบริษัทใหม่ทุกครั้งที่กลับมาแท็บ+พรีวิวรวมชื่อบริษัท/ตัวเลือก · missing/ลายน้ำร่างนับจากบริษัทที่เลือกแสดง · กรอบชื่อฟาร์มใช้วิศวกรของโปรไฟล์ที่เลือก · server …"
+  "นำเข้าไฟล์งานคืนภาพภาคผนวก+หน้าปก, หัวข้อปก PROJECT ในแผ่นแบบก่อสร้าง, แก้ข้อความกล่องข้อมูลขาดล้น, ติ๊กภาคผนวกเลื่อนพรีวิวพร้อมกรอบแดงกะพริบ"
  ],
  "requirements": "5f5cf1c500ceec77",
  "package": {
-  "file": "ascs-app-admin-0.291.11.bin",
-  "size": 26811960,
-  "sha256": "21235b6b2a0feaca5f97ce53bca5cc54ce56b192fea98e0c7b8ce411cea8d420"
+  "file": "ascs-app-admin-0.291.12.bin",
+  "size": 26813241,
+  "sha256": "396931a4cf8933c1a29b9c6afcf8be692d327776ae7c60f4d18f8fea3af31e3c"
  },
  "setup": {
-  "file": "ascs-setup-admin-0.291.11.bin",
-  "size": 60825649,
-  "sha256": "09ec5b10d31e4f9d1c9ac928fa8c38ef304264a9285f7e34167f733712311251",
-  "name": "ASC-Studio-Setup-Admin-0.291.11.exe"
+  "file": "ascs-setup-admin-0.291.12.bin",
+  "size": 60832305,
+  "sha256": "4d49bc19a74e4a0354a8fa1f2a4220a2457308e1433cad2400daa82e504e2db8",
+  "name": "ASC-Studio-Setup-Admin-0.291.12.exe"
  },
  "editions": {
   "admin": {
-   "version": "0.291.11",
+   "version": "0.291.12",
    "published": "2026-12-21",
    "notes": [
-    "เก็บตกช่องจัดทำโดยว่าง: หน้ารายงานโหลดบริษัทใหม่ทุกครั้งที่กลับมาแท็บ+พรีวิวรวมชื่อบริษัท/ตัวเลือก · missing/ลายน้ำร่างนับจากบริษัทที่เลือกแสดง · กรอบชื่อฟาร์มใช้วิศวกรของโปรไฟล์ที่เลือก · server …"
+    "นำเข้าไฟล์งานคืนภาพภาคผนวก+หน้าปก, หัวข้อปก PROJECT ในแผ่นแบบก่อสร้าง, แก้ข้อความกล่องข้อมูลขาดล้น, ติ๊กภาคผนวกเลื่อนพรีวิวพร้อมกรอบแดงกะพริบ"
    ],
    "requirements": "5f5cf1c500ceec77",
    "package": {
-    "file": "ascs-app-admin-0.291.11.bin",
-    "size": 26811960,
-    "sha256": "21235b6b2a0feaca5f97ce53bca5cc54ce56b192fea98e0c7b8ce411cea8d420"
+    "file": "ascs-app-admin-0.291.12.bin",
+    "size": 26813241,
+    "sha256": "396931a4cf8933c1a29b9c6afcf8be692d327776ae7c60f4d18f8fea3af31e3c"
    },
    "setup": {
-    "file": "ascs-setup-admin-0.291.11.bin",
-    "size": 60825649,
-    "sha256": "09ec5b10d31e4f9d1c9ac928fa8c38ef304264a9285f7e34167f733712311251",
-    "name": "ASC-Studio-Setup-Admin-0.291.11.exe"
+    "file": "ascs-setup-admin-0.291.12.bin",
+    "size": 60832305,
+    "sha256": "4d49bc19a74e4a0354a8fa1f2a4220a2457308e1433cad2400daa82e504e2db8",
+    "name": "ASC-Studio-Setup-Admin-0.291.12.exe"
    }
   },
   "public": {
-   "version": "0.291.11",
+   "version": "0.291.12",
    "published": "2026-12-21",
    "notes": [
-    "เก็บตกช่องจัดทำโดยว่าง: หน้ารายงานโหลดบริษัทใหม่ทุกครั้งที่กลับมาแท็บ+พรีวิวรวมชื่อบริษัท/ตัวเลือก · missing/ลายน้ำร่างนับจากบริษัทที่เลือกแสดง · กรอบชื่อฟาร์มใช้วิศวกรของโปรไฟล์ที่เลือก · server …"
+    "นำเข้าไฟล์งานคืนภาพภาคผนวก+หน้าปก, หัวข้อปก PROJECT ในแผ่นแบบก่อสร้าง, แก้ข้อความกล่องข้อมูลขาดล้น, ติ๊กภาคผนวกเลื่อนพรีวิวพร้อมกรอบแดงกะพริบ"
    ],
    "requirements": null,
    "package": {
-    "file": "ascs-app-public-0.291.11.bin",
-    "size": 50343172,
-    "sha256": "0151d2c87a155ba49541a2c894f8ad0d289924bd23875c03eaf8fa4e2e3820eb"
+    "file": "ascs-app-public-0.291.12.bin",
+    "size": 50344969,
+    "sha256": "0f582999dedf7252d16db28feacd9f9bd49481a8f12c359f34fee318cd7616cd"
    },
    "setup": {
-    "file": "ascs-setup-public-0.291.11.bin",
-    "size": 50538545,
-    "sha256": "c91267de2a3fbe591428b495b9c42204ad2ee8b48dc8029d43ed340df59683f3",
-    "name": "ASC-Studio-Setup-0.291.11.exe"
+    "file": "ascs-setup-public-0.291.12.bin",
+    "size": 50540593,
+    "sha256": "865f4b94be86b19b958591a2419916faad66c1be4d069b31555cadb0b6df50e0",
+    "name": "ASC-Studio-Setup-0.291.12.exe"
    }
   }
  }
