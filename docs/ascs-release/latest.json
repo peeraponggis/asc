@@ -1,59 +1,59 @@
 {
  "app": "ASC Studio",
- "version": "0.291.7",
+ "version": "0.291.8",
  "published": "2026-12-21",
  "notes": [
-  "PV MODULE LAYOUT เลือกแนวเต็มเฟรม อาคารข้างเคียงติดกันไม่หาย SLD อินเวอร์เตอร์รวมตามยี่ห้อและขนาด"
+  "SLD INVERTER วงจรเดียวทั้งโปรเจกต์ INV.01 ถึงสุดท้าย ลงบัสร่วม MDB เดียวกัน แทนวางรูปเรียงและแยกตามยี่ห้อ/ขนาด (เฉพาะแผ่น c07)"
  ],
  "requirements": "5f5cf1c500ceec77",
  "package": {
-  "file": "ascs-app-admin-0.291.7.bin",
-  "size": 26807095,
-  "sha256": "f873ff44540f7a85fc625a58584dc24679e0e7feb3aee13d19ec12d227aab873"
+  "file": "ascs-app-admin-0.291.8.bin",
+  "size": 26808280,
+  "sha256": "77c54924209ea100bdc5f0fbd18c1071aaa6f9c060b4e80c1fd3b6b960ab08f7"
  },
  "setup": {
-  "file": "ascs-setup-admin-0.291.7.bin",
-  "size": 60799537,
-  "sha256": "10ee63720e528c13a7c1acbd2c1dc01fe0aeb9855b56024b9dfdc82ef949c0ef",
-  "name": "ASC-Studio-Setup-Admin-0.291.7.exe"
+  "file": "ascs-setup-admin-0.291.8.bin",
+  "size": 60806193,
+  "sha256": "f8fe204a212a7004d3c225c7f421b8135380d89cb0841445f39256e314250604",
+  "name": "ASC-Studio-Setup-Admin-0.291.8.exe"
  },
  "editions": {
   "admin": {
-   "version": "0.291.7",
+   "version": "0.291.8",
    "published": "2026-12-21",
    "notes": [
-    "PV MODULE LAYOUT เลือกแนวเต็มเฟรม อาคารข้างเคียงติดกันไม่หาย SLD อินเวอร์เตอร์รวมตามยี่ห้อและขนาด"
+    "SLD INVERTER วงจรเดียวทั้งโปรเจกต์ INV.01 ถึงสุดท้าย ลงบัสร่วม MDB เดียวกัน แทนวางรูปเรียงและแยกตามยี่ห้อ/ขนาด (เฉพาะแผ่น c07)"
    ],
    "requirements": "5f5cf1c500ceec77",
    "package": {
-    "file": "ascs-app-admin-0.291.7.bin",
-    "size": 26807095,
-    "sha256": "f873ff44540f7a85fc625a58584dc24679e0e7feb3aee13d19ec12d227aab873"
+    "file": "ascs-app-admin-0.291.8.bin",
+    "size": 26808280,
+    "sha256": "77c54924209ea100bdc5f0fbd18c1071aaa6f9c060b4e80c1fd3b6b960ab08f7"
    },
    "setup": {
-    "file": "ascs-setup-admin-0.291.7.bin",
-    "size": 60799537,
-    "sha256": "10ee63720e528c13a7c1acbd2c1dc01fe0aeb9855b56024b9dfdc82ef949c0ef",
-    "name": "ASC-Studio-Setup-Admin-0.291.7.exe"
+    "file": "ascs-setup-admin-0.291.8.bin",
+    "size": 60806193,
+    "sha256": "f8fe204a212a7004d3c225c7f421b8135380d89cb0841445f39256e314250604",
+    "name": "ASC-Studio-Setup-Admin-0.291.8.exe"
    }
   },
   "public": {
-   "version": "0.291.7",
+   "version": "0.291.8",
    "published": "2026-12-21",
    "notes": [
-    "PV MODULE LAYOUT เลือกแนวเต็มเฟรม อาคารข้างเคียงติดกันไม่หาย SLD อินเวอร์เตอร์รวมตามยี่ห้อและขนาด"
+    "SLD INVERTER วงจรเดียวทั้งโปรเจกต์ INV.01 ถึงสุดท้าย ลงบัสร่วม MDB เดียวกัน แทนวางรูปเรียงและแยกตามยี่ห้อ/ขนาด (เฉพาะแผ่น c07)"
    ],
    "requirements": null,
    "package": {
-    "file": "ascs-app-public-0.291.7.bin",
-    "size": 50339211,
-    "sha256": "5f39dffe59564dc24e3483a54b3b11f432675a80624ff84652e09572c9f0601e"
+    "file": "ascs-app-public-0.291.8.bin",
+    "size": 50341264,
+    "sha256": "8eff8497767c5d80341d1a5af0f3a14e6d2b6de38680c17c24f03072cdf8cc3b"
    },
    "setup": {
-    "file": "ascs-setup-public-0.291.7.bin",
-    "size": 50533937,
-    "sha256": "7b21b9280eb1d9f841e5087fff43005759963a91ba1e44bc738e38f6e7c6febd",
-    "name": "ASC-Studio-Setup-0.291.7.exe"
+    "file": "ascs-setup-public-0.291.8.bin",
+    "size": 50535985,
+    "sha256": "cc32bce1e83a39f8dcdbd9a4cd7c5f436e270ae97cc36ad41ecc93c385de8396",
+    "name": "ASC-Studio-Setup-0.291.8.exe"
    }
   }
  }
