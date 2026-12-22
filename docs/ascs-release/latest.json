@@ -1,59 +1,59 @@
 {
  "app": "ASC Studio",
- "version": "0.291.14",
- "published": "2026-12-21",
+ "version": "0.292.0",
+ "published": "2026-12-22",
  "notes": [
-  "ลากวางโฟลเดอร์ได้ไฟล์ข้างเคียงครบ, เตือนเปิดไฟล์เดี่ยว, งานล่าสุดจากเซิร์ฟเวอร์พาภาพและคำบรรยาย, บันทึกข้อความหัวข้อปกไว้ใช้ข้ามงานใหม่"
+  "แบบ CAD เต็มระบบ (ทรัส/รูปตัดโครงสร้าง/แปลนสัญลักษณ์มาตรฐาน/สมการย่อประมาณการ), P9 ครอปพื้นที่ติดตั้งเคสชิดอาคารพร้อมป้ายผนังอาคารข้างเคียง, SLD แยกหลายตู้+ตารางสาย, เมนูช่วยเหลือเป็น การใช้งานโปรแกรม, คลัง RAG …"
  ],
  "requirements": "5f5cf1c500ceec77",
  "package": {
-  "file": "ascs-app-admin-0.291.14.bin",
-  "size": 26816608,
-  "sha256": "08508ec3b307b6c9fbca5622a848decd96ba32c2d49c45db74443b2b3ba853e2"
+  "file": "ascs-app-admin-0.292.0.bin",
+  "size": 26956919,
+  "sha256": "83993fe72b320a049da68c26a88f2d5b3ab37d2af099e6a1e407a5682ecba01c"
  },
  "setup": {
-  "file": "ascs-setup-admin-0.291.14.bin",
-  "size": 60848177,
-  "sha256": "67d8446a792fae70036eb1e4a1a1013a1133dc29575a11217a179f1ce39f76ae",
-  "name": "ASC-Studio-Setup-Admin-0.291.14.exe"
+  "file": "ascs-setup-admin-0.292.0.bin",
+  "size": 61256241,
+  "sha256": "c0979c0a2608b29985bbdc727dbd34eacd86fac564934a426a88b229251d500c",
+  "name": "ASC-Studio-Setup-Admin-0.292.0.exe"
  },
  "editions": {
   "admin": {
-   "version": "0.291.14",
-   "published": "2026-12-21",
+   "version": "0.292.0",
+   "published": "2026-12-22",
    "notes": [
-    "ลากวางโฟลเดอร์ได้ไฟล์ข้างเคียงครบ, เตือนเปิดไฟล์เดี่ยว, งานล่าสุดจากเซิร์ฟเวอร์พาภาพและคำบรรยาย, บันทึกข้อความหัวข้อปกไว้ใช้ข้ามงานใหม่"
+    "แบบ CAD เต็มระบบ (ทรัส/รูปตัดโครงสร้าง/แปลนสัญลักษณ์มาตรฐาน/สมการย่อประมาณการ), P9 ครอปพื้นที่ติดตั้งเคสชิดอาคารพร้อมป้ายผนังอาคารข้างเคียง, SLD แยกหลายตู้+ตารางสาย, เมนูช่วยเหลือเป็น การใช้งานโปรแกรม, คลัง RAG …"
    ],
    "requirements": "5f5cf1c500ceec77",
    "package": {
-    "file": "ascs-app-admin-0.291.14.bin",
-    "size": 26816608,
-    "sha256": "08508ec3b307b6c9fbca5622a848decd96ba32c2d49c45db74443b2b3ba853e2"
+    "file": "ascs-app-admin-0.292.0.bin",
+    "size": 26956919,
+    "sha256": "83993fe72b320a049da68c26a88f2d5b3ab37d2af099e6a1e407a5682ecba01c"
    },
    "setup": {
-    "file": "ascs-setup-admin-0.291.14.bin",
-    "size": 60848177,
-    "sha256": "67d8446a792fae70036eb1e4a1a1013a1133dc29575a11217a179f1ce39f76ae",
-    "name": "ASC-Studio-Setup-Admin-0.291.14.exe"
+    "file": "ascs-setup-admin-0.292.0.bin",
+    "size": 61256241,
+    "sha256": "c0979c0a2608b29985bbdc727dbd34eacd86fac564934a426a88b229251d500c",
+    "name": "ASC-Studio-Setup-Admin-0.292.0.exe"
    }
   },
   "public": {
-   "version": "0.291.14",
-   "published": "2026-12-21",
+   "version": "0.292.0",
+   "published": "2026-12-22",
    "notes": [
-    "ลากวางโฟลเดอร์ได้ไฟล์ข้างเคียงครบ, เตือนเปิดไฟล์เดี่ยว, งานล่าสุดจากเซิร์ฟเวอร์พาภาพและคำบรรยาย, บันทึกข้อความหัวข้อปกไว้ใช้ข้ามงานใหม่"
+    "แบบ CAD เต็มระบบ (ทรัส/รูปตัดโครงสร้าง/แปลนสัญลักษณ์มาตรฐาน/สมการย่อประมาณการ), P9 ครอปพื้นที่ติดตั้งเคสชิดอาคารพร้อมป้ายผนังอาคารข้างเคียง, SLD แยกหลายตู้+ตารางสาย, เมนูช่วยเหลือเป็น การใช้งานโปรแกรม, คลัง RAG …"
    ],
    "requirements": null,
    "package": {
-    "file": "ascs-app-public-0.291.14.bin",
-    "size": 50349753,
-    "sha256": "ea1747bb855696cd33e45c451df9ce7905ae291a9d628b8b6492704bc47219ab"
+    "file": "ascs-app-public-0.292.0.bin",
+    "size": 50495185,
+    "sha256": "63b40cbfb301abcb095dbb6abca1e5ee9f8a0f27fb533db9b954350f6abc0cc5"
    },
    "setup": {
-    "file": "ascs-setup-public-0.291.14.bin",
-    "size": 50545201,
-    "sha256": "2f6aeb6b6f0374d171aa315f980d91e12e16f5c3e8d4660be3be5e43edb2e25d",
-    "name": "ASC-Studio-Setup-0.291.14.exe"
+    "file": "ascs-setup-public-0.292.0.bin",
+    "size": 50691633,
+    "sha256": "9ecd576a43c5b55529144f39643cad151dfdb6dde20b79ec851c7b5a81117c58",
+    "name": "ASC-Studio-Setup-0.292.0.exe"
    }
   }
  }
