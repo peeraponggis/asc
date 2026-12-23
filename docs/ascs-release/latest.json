@@ -1,59 +1,59 @@
 {
  "app": "ASC Studio",
- "version": "0.293.0",
- "published": "2026-12-22",
+ "version": "0.295.2",
+ "published": "2026-12-23",
  "notes": [
-  "Frame Fit ทุกแผ่นรายงานเต็มพื้นที่ว่างกึ่งกลางไม่ล้นกรอบ + แบบไฟฟ้าใหม่สไตล์แบบแนบ (MONITOR/TR รายลูก/กราวด์ G-BAR/เลขแผงในสตริง) + แผนทางเดินและแบบขยายทางเดินจริง c10/c11 แทนภาพตัวอย่าง"
+  "ฟอร์มเปล่า CSV แถม prompt-e-bill.txt + README วิธีใช้ภาษาไทยไปในชุด zip เดียวกัน · แก้ปุ่มนำเข้า CSV/JSON ที่ดูเป็นแค่ข้อความให้เป็นปุ่มจริง"
  ],
  "requirements": "5f5cf1c500ceec77",
  "package": {
-  "file": "ascs-app-admin-0.293.0.bin",
-  "size": 26964002,
-  "sha256": "da2971e589ccc148c8c148f4fcfbf9e1fd89c568af5cf6ffc7dbf81b5c3397d5"
+  "file": "ascs-app-admin-0.295.2.bin",
+  "size": 26969600,
+  "sha256": "78de608f917e1ce6743119576cfad5bfe2baf283a624b23b5364f4177ff72a07"
  },
  "setup": {
-  "file": "ascs-setup-admin-0.293.0.bin",
-  "size": 61289009,
-  "sha256": "00278cd69fe1d9a846168d5dc75dbf726a7be3316fed07d9e2d9a099c37d5036",
-  "name": "ASC-Studio-Setup-Admin-0.293.0.exe"
+  "file": "ascs-setup-admin-0.295.2.bin",
+  "size": 61300273,
+  "sha256": "148fc37df016495d474913eaaccc9f71d82fadb596d3f9ab3d724a85531cbdea",
+  "name": "ASC-Studio-Setup-Admin-0.295.2.exe"
  },
  "editions": {
   "admin": {
-   "version": "0.293.0",
-   "published": "2026-12-22",
+   "version": "0.295.2",
+   "published": "2026-12-23",
    "notes": [
-    "Frame Fit ทุกแผ่นรายงานเต็มพื้นที่ว่างกึ่งกลางไม่ล้นกรอบ + แบบไฟฟ้าใหม่สไตล์แบบแนบ (MONITOR/TR รายลูก/กราวด์ G-BAR/เลขแผงในสตริง) + แผนทางเดินและแบบขยายทางเดินจริง c10/c11 แทนภาพตัวอย่าง"
+    "ฟอร์มเปล่า CSV แถม prompt-e-bill.txt + README วิธีใช้ภาษาไทยไปในชุด zip เดียวกัน · แก้ปุ่มนำเข้า CSV/JSON ที่ดูเป็นแค่ข้อความให้เป็นปุ่มจริง"
    ],
    "requirements": "5f5cf1c500ceec77",
    "package": {
-    "file": "ascs-app-admin-0.293.0.bin",
-    "size": 26964002,
-    "sha256": "da2971e589ccc148c8c148f4fcfbf9e1fd89c568af5cf6ffc7dbf81b5c3397d5"
+    "file": "ascs-app-admin-0.295.2.bin",
+    "size": 26969600,
+    "sha256": "78de608f917e1ce6743119576cfad5bfe2baf283a624b23b5364f4177ff72a07"
    },
    "setup": {
-    "file": "ascs-setup-admin-0.293.0.bin",
-    "size": 61289009,
-    "sha256": "00278cd69fe1d9a846168d5dc75dbf726a7be3316fed07d9e2d9a099c37d5036",
-    "name": "ASC-Studio-Setup-Admin-0.293.0.exe"
+    "file": "ascs-setup-admin-0.295.2.bin",
+    "size": 61300273,
+    "sha256": "148fc37df016495d474913eaaccc9f71d82fadb596d3f9ab3d724a85531cbdea",
+    "name": "ASC-Studio-Setup-Admin-0.295.2.exe"
    }
   },
   "public": {
-   "version": "0.293.0",
-   "published": "2026-12-22",
+   "version": "0.295.2",
+   "published": "2026-12-23",
    "notes": [
-    "Frame Fit ทุกแผ่นรายงานเต็มพื้นที่ว่างกึ่งกลางไม่ล้นกรอบ + แบบไฟฟ้าใหม่สไตล์แบบแนบ (MONITOR/TR รายลูก/กราวด์ G-BAR/เลขแผงในสตริง) + แผนทางเดินและแบบขยายทางเดินจริง c10/c11 แทนภาพตัวอย่าง"
+    "ฟอร์มเปล่า CSV แถม prompt-e-bill.txt + README วิธีใช้ภาษาไทยไปในชุด zip เดียวกัน · แก้ปุ่มนำเข้า CSV/JSON ที่ดูเป็นแค่ข้อความให้เป็นปุ่มจริง"
    ],
    "requirements": null,
    "package": {
-    "file": "ascs-app-public-0.293.0.bin",
-    "size": 50501727,
-    "sha256": "f846e321c2cba2995a1746fc155f0bccfbe464e142aa4c3feca715ec5417100b"
+    "file": "ascs-app-public-0.295.2.bin",
+    "size": 50508333,
+    "sha256": "b69e15f7994d3766fb006cbf0d9da9781876d274d3841d4eb7e54d1b8c0c7d5d"
    },
    "setup": {
-    "file": "ascs-setup-public-0.293.0.bin",
-    "size": 50698289,
-    "sha256": "5dc03c5342793433f0643ae4ee5c9e8f97f59f04232248a6eff1f787ba233e09",
-    "name": "ASC-Studio-Setup-0.293.0.exe"
+    "file": "ascs-setup-public-0.295.2.bin",
+    "size": 50704433,
+    "sha256": "1bcb9a95a710ae645aeb2ab61d5e391b10c25e8ce4c3bf2214abb7ef077f800e",
+    "name": "ASC-Studio-Setup-0.295.2.exe"
    }
   }
  }
