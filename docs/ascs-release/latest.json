@@ -1,59 +1,59 @@
 {
  "app": "ASC Studio",
- "version": "0.296.0",
+ "version": "0.297.0",
  "published": "2026-12-24",
  "notes": [
-  "เพิ่มพอร์ตควบคุม MCP ให้หน้าต่าง ASC Studio (Edge 9338 · โปรไฟล์ studio-edge) + ascs_agent.py --target asai|studio + ascs-control target/ascs_targets + skill ascs-control"
+  "หน้าต่าง 'นำเข้าอุปกรณ์' หน้าต่างเดียว: ดึงจากคลาวด์/ไฟล์ .txt หลายไฟล์/คลังในเครื่อง · เลือกหลายชนิดพร้อมกัน · ตารางสถานะครบ/ขาดพารามิเตอร์บังคับ (คลาวด์และไฟล์ตรวจด้วย) · รายการขาดไม่ถูกนำเข้า · แก้ค่าในแถวได้ · …"
  ],
  "requirements": "5f5cf1c500ceec77",
  "package": {
-  "file": "ascs-app-admin-0.296.0.bin",
-  "size": 26988687,
-  "sha256": "eccd851e9ea75c2390a9d94b9ac68b4800b73aa216602fae9882872c18361cb6"
+  "file": "ascs-app-admin-0.297.0.bin",
+  "size": 26995779,
+  "sha256": "2d13e527ecd4485b63901fc7c41c1887f046d7f00e02f882ebcd7189c71ae403"
  },
  "setup": {
-  "file": "ascs-setup-admin-0.296.0.bin",
-  "size": 61344817,
-  "sha256": "628091344186500e7452fb0e94c031f63824ad3033afbbb3d624ed59c8f26b1c",
-  "name": "ASC-Studio-Setup-Admin-0.296.0.exe"
+  "file": "ascs-setup-admin-0.297.0.bin",
+  "size": 61364785,
+  "sha256": "fa3b749dee58ef9f03138bfd8cd8c5e837fc7cd3010b8316abbcbca7d01fe57e",
+  "name": "ASC-Studio-Setup-Admin-0.297.0.exe"
  },
  "editions": {
   "admin": {
-   "version": "0.296.0",
+   "version": "0.297.0",
    "published": "2026-12-24",
    "notes": [
-    "เพิ่มพอร์ตควบคุม MCP ให้หน้าต่าง ASC Studio (Edge 9338 · โปรไฟล์ studio-edge) + ascs_agent.py --target asai|studio + ascs-control target/ascs_targets + skill ascs-control"
+    "หน้าต่าง 'นำเข้าอุปกรณ์' หน้าต่างเดียว: ดึงจากคลาวด์/ไฟล์ .txt หลายไฟล์/คลังในเครื่อง · เลือกหลายชนิดพร้อมกัน · ตารางสถานะครบ/ขาดพารามิเตอร์บังคับ (คลาวด์และไฟล์ตรวจด้วย) · รายการขาดไม่ถูกนำเข้า · แก้ค่าในแถวได้ · …"
    ],
    "requirements": "5f5cf1c500ceec77",
    "package": {
-    "file": "ascs-app-admin-0.296.0.bin",
-    "size": 26988687,
-    "sha256": "eccd851e9ea75c2390a9d94b9ac68b4800b73aa216602fae9882872c18361cb6"
+    "file": "ascs-app-admin-0.297.0.bin",
+    "size": 26995779,
+    "sha256": "2d13e527ecd4485b63901fc7c41c1887f046d7f00e02f882ebcd7189c71ae403"
    },
    "setup": {
-    "file": "ascs-setup-admin-0.296.0.bin",
-    "size": 61344817,
-    "sha256": "628091344186500e7452fb0e94c031f63824ad3033afbbb3d624ed59c8f26b1c",
-    "name": "ASC-Studio-Setup-Admin-0.296.0.exe"
+    "file": "ascs-setup-admin-0.297.0.bin",
+    "size": 61364785,
+    "sha256": "fa3b749dee58ef9f03138bfd8cd8c5e837fc7cd3010b8316abbcbca7d01fe57e",
+    "name": "ASC-Studio-Setup-Admin-0.297.0.exe"
    }
   },
   "public": {
-   "version": "0.296.0",
+   "version": "0.297.0",
    "published": "2026-12-24",
    "notes": [
-    "เพิ่มพอร์ตควบคุม MCP ให้หน้าต่าง ASC Studio (Edge 9338 · โปรไฟล์ studio-edge) + ascs_agent.py --target asai|studio + ascs-control target/ascs_targets + skill ascs-control"
+    "หน้าต่าง 'นำเข้าอุปกรณ์' หน้าต่างเดียว: ดึงจากคลาวด์/ไฟล์ .txt หลายไฟล์/คลังในเครื่อง · เลือกหลายชนิดพร้อมกัน · ตารางสถานะครบ/ขาดพารามิเตอร์บังคับ (คลาวด์และไฟล์ตรวจด้วย) · รายการขาดไม่ถูกนำเข้า · แก้ค่าในแถวได้ · …"
    ],
    "requirements": null,
    "package": {
-    "file": "ascs-app-public-0.296.0.bin",
-    "size": 50526505,
-    "sha256": "a289714a089b840b412975765853d81776db8708cf2fcd2fa7f8f1c2ff5acd70"
+    "file": "ascs-app-public-0.297.0.bin",
+    "size": 50533122,
+    "sha256": "ee18bc61058feb48813e6dd97801cff2d83a4fba6f7e027aa7be392f29b17963"
    },
    "setup": {
-    "file": "ascs-setup-public-0.296.0.bin",
-    "size": 50723377,
-    "sha256": "593b51a39f61e9026dc55030c6889580957662d9784e8bd6d8932f3d649a999b",
-    "name": "ASC-Studio-Setup-0.296.0.exe"
+    "file": "ascs-setup-public-0.297.0.bin",
+    "size": 50729521,
+    "sha256": "1fcc571526fec8437ef2d6783b31333681ab93bc6d4de553118fd72a83ab5b60",
+    "name": "ASC-Studio-Setup-0.297.0.exe"
    }
   }
  }
