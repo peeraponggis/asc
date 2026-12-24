@@ -1,59 +1,59 @@
 {
  "app": "ASC Studio",
- "version": "0.295.2",
- "published": "2026-12-23",
+ "version": "0.295.4",
+ "published": "2026-12-24",
  "notes": [
-  "ฟอร์มเปล่า CSV แถม prompt-e-bill.txt + README วิธีใช้ภาษาไทยไปในชุด zip เดียวกัน · แก้ปุ่มนำเข้า CSV/JSON ที่ดูเป็นแค่ข้อความให้เป็นปุ่มจริง"
+  "แก้บั๊ก: กดดึงคลังจากคลาวด์แล้วช่องเลือกรุ่นที่แถบไอคอนไม่ขึ้นรายการใหม่ — วาดช่องเลือกใหม่ทันทีเมื่อคลังอุปกรณ์เปลี่ยน · เพิ่มเทสต์ 2 ข้อ"
  ],
  "requirements": "5f5cf1c500ceec77",
  "package": {
-  "file": "ascs-app-admin-0.295.2.bin",
-  "size": 26969600,
-  "sha256": "78de608f917e1ce6743119576cfad5bfe2baf283a624b23b5364f4177ff72a07"
+  "file": "ascs-app-admin-0.295.4.bin",
+  "size": 26987377,
+  "sha256": "7c1d21edfd2757e923b43d855edff6f482d7df4e4cfe21a90e188707b375a477"
  },
  "setup": {
-  "file": "ascs-setup-admin-0.295.2.bin",
-  "size": 61300273,
-  "sha256": "148fc37df016495d474913eaaccc9f71d82fadb596d3f9ab3d724a85531cbdea",
-  "name": "ASC-Studio-Setup-Admin-0.295.2.exe"
+  "file": "ascs-setup-admin-0.295.4.bin",
+  "size": 61343281,
+  "sha256": "486deb63dcb47fd459c050e272b277405d8c348f6f8f665aa8ef8089b1ede5dd",
+  "name": "ASC-Studio-Setup-Admin-0.295.4.exe"
  },
  "editions": {
   "admin": {
-   "version": "0.295.2",
-   "published": "2026-12-23",
+   "version": "0.295.4",
+   "published": "2026-12-24",
    "notes": [
-    "ฟอร์มเปล่า CSV แถม prompt-e-bill.txt + README วิธีใช้ภาษาไทยไปในชุด zip เดียวกัน · แก้ปุ่มนำเข้า CSV/JSON ที่ดูเป็นแค่ข้อความให้เป็นปุ่มจริง"
+    "แก้บั๊ก: กดดึงคลังจากคลาวด์แล้วช่องเลือกรุ่นที่แถบไอคอนไม่ขึ้นรายการใหม่ — วาดช่องเลือกใหม่ทันทีเมื่อคลังอุปกรณ์เปลี่ยน · เพิ่มเทสต์ 2 ข้อ"
    ],
    "requirements": "5f5cf1c500ceec77",
    "package": {
-    "file": "ascs-app-admin-0.295.2.bin",
-    "size": 26969600,
-    "sha256": "78de608f917e1ce6743119576cfad5bfe2baf283a624b23b5364f4177ff72a07"
+    "file": "ascs-app-admin-0.295.4.bin",
+    "size": 26987377,
+    "sha256": "7c1d21edfd2757e923b43d855edff6f482d7df4e4cfe21a90e188707b375a477"
    },
    "setup": {
-    "file": "ascs-setup-admin-0.295.2.bin",
-    "size": 61300273,
-    "sha256": "148fc37df016495d474913eaaccc9f71d82fadb596d3f9ab3d724a85531cbdea",
-    "name": "ASC-Studio-Setup-Admin-0.295.2.exe"
+    "file": "ascs-setup-admin-0.295.4.bin",
+    "size": 61343281,
+    "sha256": "486deb63dcb47fd459c050e272b277405d8c348f6f8f665aa8ef8089b1ede5dd",
+    "name": "ASC-Studio-Setup-Admin-0.295.4.exe"
    }
   },
   "public": {
-   "version": "0.295.2",
-   "published": "2026-12-23",
+   "version": "0.295.4",
+   "published": "2026-12-24",
    "notes": [
-    "ฟอร์มเปล่า CSV แถม prompt-e-bill.txt + README วิธีใช้ภาษาไทยไปในชุด zip เดียวกัน · แก้ปุ่มนำเข้า CSV/JSON ที่ดูเป็นแค่ข้อความให้เป็นปุ่มจริง"
+    "แก้บั๊ก: กดดึงคลังจากคลาวด์แล้วช่องเลือกรุ่นที่แถบไอคอนไม่ขึ้นรายการใหม่ — วาดช่องเลือกใหม่ทันทีเมื่อคลังอุปกรณ์เปลี่ยน · เพิ่มเทสต์ 2 ข้อ"
    ],
    "requirements": null,
    "package": {
-    "file": "ascs-app-public-0.295.2.bin",
-    "size": 50508333,
-    "sha256": "b69e15f7994d3766fb006cbf0d9da9781876d274d3841d4eb7e54d1b8c0c7d5d"
+    "file": "ascs-app-public-0.295.4.bin",
+    "size": 50525765,
+    "sha256": "710e02362b114513106ae64c680d148152e719cb8954398a06866baaedd5c274"
    },
    "setup": {
-    "file": "ascs-setup-public-0.295.2.bin",
-    "size": 50704433,
-    "sha256": "1bcb9a95a710ae645aeb2ab61d5e391b10c25e8ce4c3bf2214abb7ef077f800e",
-    "name": "ASC-Studio-Setup-0.295.2.exe"
+    "file": "ascs-setup-public-0.295.4.bin",
+    "size": 50722353,
+    "sha256": "fc2174e90f299413745be9b384a99d3e9fffbb1be0109af8f41d414cd7b35e05",
+    "name": "ASC-Studio-Setup-0.295.4.exe"
    }
   }
  }
