@@ -1,59 +1,59 @@
 {
  "app": "ASC Studio",
- "version": "0.297.0",
+ "version": "0.298.0",
  "published": "2026-12-24",
  "notes": [
-  "หน้าต่าง 'นำเข้าอุปกรณ์' หน้าต่างเดียว: ดึงจากคลาวด์/ไฟล์ .txt หลายไฟล์/คลังในเครื่อง · เลือกหลายชนิดพร้อมกัน · ตารางสถานะครบ/ขาดพารามิเตอร์บังคับ (คลาวด์และไฟล์ตรวจด้วย) · รายการขาดไม่ถูกนำเข้า · แก้ค่าในแถวได้ · …"
+  "ชั้นมาร์คจุด/เส้น (เครื่องมือ > มาร์คจุด/เส้น): ปักหมุดอุปกรณ์ + ลากเส้นท่อ/สาย (ฉาก 90/45/อิสระ) → ตรวจชน/ท่อซ้อน → ตกลงสร้างจริง (ล็อกวาดเอง · undo ก้อนเดียว)"
  ],
  "requirements": "5f5cf1c500ceec77",
  "package": {
-  "file": "ascs-app-admin-0.297.0.bin",
-  "size": 26995779,
-  "sha256": "2d13e527ecd4485b63901fc7c41c1887f046d7f00e02f882ebcd7189c71ae403"
+  "file": "ascs-app-admin-0.298.0.bin",
+  "size": 27007852,
+  "sha256": "b4884b22ddbfd1258b0b49a8266a87760d3ce10386c481ca52bcc3b6e539808b"
  },
  "setup": {
-  "file": "ascs-setup-admin-0.297.0.bin",
-  "size": 61364785,
-  "sha256": "fa3b749dee58ef9f03138bfd8cd8c5e837fc7cd3010b8316abbcbca7d01fe57e",
-  "name": "ASC-Studio-Setup-Admin-0.297.0.exe"
+  "file": "ascs-setup-admin-0.298.0.bin",
+  "size": 61397553,
+  "sha256": "f8c87df756beeac3b92f2b88d59602a92bb526a578dd8647813d6ca0cee612d7",
+  "name": "ASC-Studio-Setup-Admin-0.298.0.exe"
  },
  "editions": {
   "admin": {
-   "version": "0.297.0",
+   "version": "0.298.0",
    "published": "2026-12-24",
    "notes": [
-    "หน้าต่าง 'นำเข้าอุปกรณ์' หน้าต่างเดียว: ดึงจากคลาวด์/ไฟล์ .txt หลายไฟล์/คลังในเครื่อง · เลือกหลายชนิดพร้อมกัน · ตารางสถานะครบ/ขาดพารามิเตอร์บังคับ (คลาวด์และไฟล์ตรวจด้วย) · รายการขาดไม่ถูกนำเข้า · แก้ค่าในแถวได้ · …"
+    "ชั้นมาร์คจุด/เส้น (เครื่องมือ > มาร์คจุด/เส้น): ปักหมุดอุปกรณ์ + ลากเส้นท่อ/สาย (ฉาก 90/45/อิสระ) → ตรวจชน/ท่อซ้อน → ตกลงสร้างจริง (ล็อกวาดเอง · undo ก้อนเดียว)"
    ],
    "requirements": "5f5cf1c500ceec77",
    "package": {
-    "file": "ascs-app-admin-0.297.0.bin",
-    "size": 26995779,
-    "sha256": "2d13e527ecd4485b63901fc7c41c1887f046d7f00e02f882ebcd7189c71ae403"
+    "file": "ascs-app-admin-0.298.0.bin",
+    "size": 27007852,
+    "sha256": "b4884b22ddbfd1258b0b49a8266a87760d3ce10386c481ca52bcc3b6e539808b"
    },
    "setup": {
-    "file": "ascs-setup-admin-0.297.0.bin",
-    "size": 61364785,
-    "sha256": "fa3b749dee58ef9f03138bfd8cd8c5e837fc7cd3010b8316abbcbca7d01fe57e",
-    "name": "ASC-Studio-Setup-Admin-0.297.0.exe"
+    "file": "ascs-setup-admin-0.298.0.bin",
+    "size": 61397553,
+    "sha256": "f8c87df756beeac3b92f2b88d59602a92bb526a578dd8647813d6ca0cee612d7",
+    "name": "ASC-Studio-Setup-Admin-0.298.0.exe"
    }
   },
   "public": {
-   "version": "0.297.0",
+   "version": "0.298.0",
    "published": "2026-12-24",
    "notes": [
-    "หน้าต่าง 'นำเข้าอุปกรณ์' หน้าต่างเดียว: ดึงจากคลาวด์/ไฟล์ .txt หลายไฟล์/คลังในเครื่อง · เลือกหลายชนิดพร้อมกัน · ตารางสถานะครบ/ขาดพารามิเตอร์บังคับ (คลาวด์และไฟล์ตรวจด้วย) · รายการขาดไม่ถูกนำเข้า · แก้ค่าในแถวได้ · …"
+    "ชั้นมาร์คจุด/เส้น (เครื่องมือ > มาร์คจุด/เส้น): ปักหมุดอุปกรณ์ + ลากเส้นท่อ/สาย (ฉาก 90/45/อิสระ) → ตรวจชน/ท่อซ้อน → ตกลงสร้างจริง (ล็อกวาดเอง · undo ก้อนเดียว)"
    ],
    "requirements": null,
    "package": {
-    "file": "ascs-app-public-0.297.0.bin",
-    "size": 50533122,
-    "sha256": "ee18bc61058feb48813e6dd97801cff2d83a4fba6f7e027aa7be392f29b17963"
+    "file": "ascs-app-public-0.298.0.bin",
+    "size": 50545159,
+    "sha256": "ce93cb192818f4c8d8544523b7e5638a024da43b2e354d2f45b62d57f3fe27b1"
    },
    "setup": {
-    "file": "ascs-setup-public-0.297.0.bin",
-    "size": 50729521,
-    "sha256": "1fcc571526fec8437ef2d6783b31333681ab93bc6d4de553118fd72a83ab5b60",
-    "name": "ASC-Studio-Setup-0.297.0.exe"
+    "file": "ascs-setup-public-0.298.0.bin",
+    "size": 50741297,
+    "sha256": "7d64e181c42f9cb39b691f865a5cb5684ed6f2555d1ebec2d47647ea85bb92b4",
+    "name": "ASC-Studio-Setup-0.298.0.exe"
    }
   }
  }
