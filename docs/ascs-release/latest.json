@@ -1,59 +1,59 @@
 {
  "app": "ASC Studio",
- "version": "0.295.4",
+ "version": "0.296.0",
  "published": "2026-12-24",
  "notes": [
-  "แก้บั๊ก: กดดึงคลังจากคลาวด์แล้วช่องเลือกรุ่นที่แถบไอคอนไม่ขึ้นรายการใหม่ — วาดช่องเลือกใหม่ทันทีเมื่อคลังอุปกรณ์เปลี่ยน · เพิ่มเทสต์ 2 ข้อ"
+  "เพิ่มพอร์ตควบคุม MCP ให้หน้าต่าง ASC Studio (Edge 9338 · โปรไฟล์ studio-edge) + ascs_agent.py --target asai|studio + ascs-control target/ascs_targets + skill ascs-control"
  ],
  "requirements": "5f5cf1c500ceec77",
  "package": {
-  "file": "ascs-app-admin-0.295.4.bin",
-  "size": 26987377,
-  "sha256": "7c1d21edfd2757e923b43d855edff6f482d7df4e4cfe21a90e188707b375a477"
+  "file": "ascs-app-admin-0.296.0.bin",
+  "size": 26988687,
+  "sha256": "eccd851e9ea75c2390a9d94b9ac68b4800b73aa216602fae9882872c18361cb6"
  },
  "setup": {
-  "file": "ascs-setup-admin-0.295.4.bin",
-  "size": 61343281,
-  "sha256": "486deb63dcb47fd459c050e272b277405d8c348f6f8f665aa8ef8089b1ede5dd",
-  "name": "ASC-Studio-Setup-Admin-0.295.4.exe"
+  "file": "ascs-setup-admin-0.296.0.bin",
+  "size": 61344817,
+  "sha256": "628091344186500e7452fb0e94c031f63824ad3033afbbb3d624ed59c8f26b1c",
+  "name": "ASC-Studio-Setup-Admin-0.296.0.exe"
  },
  "editions": {
   "admin": {
-   "version": "0.295.4",
+   "version": "0.296.0",
    "published": "2026-12-24",
    "notes": [
-    "แก้บั๊ก: กดดึงคลังจากคลาวด์แล้วช่องเลือกรุ่นที่แถบไอคอนไม่ขึ้นรายการใหม่ — วาดช่องเลือกใหม่ทันทีเมื่อคลังอุปกรณ์เปลี่ยน · เพิ่มเทสต์ 2 ข้อ"
+    "เพิ่มพอร์ตควบคุม MCP ให้หน้าต่าง ASC Studio (Edge 9338 · โปรไฟล์ studio-edge) + ascs_agent.py --target asai|studio + ascs-control target/ascs_targets + skill ascs-control"
    ],
    "requirements": "5f5cf1c500ceec77",
    "package": {
-    "file": "ascs-app-admin-0.295.4.bin",
-    "size": 26987377,
-    "sha256": "7c1d21edfd2757e923b43d855edff6f482d7df4e4cfe21a90e188707b375a477"
+    "file": "ascs-app-admin-0.296.0.bin",
+    "size": 26988687,
+    "sha256": "eccd851e9ea75c2390a9d94b9ac68b4800b73aa216602fae9882872c18361cb6"
    },
    "setup": {
-    "file": "ascs-setup-admin-0.295.4.bin",
-    "size": 61343281,
-    "sha256": "486deb63dcb47fd459c050e272b277405d8c348f6f8f665aa8ef8089b1ede5dd",
-    "name": "ASC-Studio-Setup-Admin-0.295.4.exe"
+    "file": "ascs-setup-admin-0.296.0.bin",
+    "size": 61344817,
+    "sha256": "628091344186500e7452fb0e94c031f63824ad3033afbbb3d624ed59c8f26b1c",
+    "name": "ASC-Studio-Setup-Admin-0.296.0.exe"
    }
   },
   "public": {
-   "version": "0.295.4",
+   "version": "0.296.0",
    "published": "2026-12-24",
    "notes": [
-    "แก้บั๊ก: กดดึงคลังจากคลาวด์แล้วช่องเลือกรุ่นที่แถบไอคอนไม่ขึ้นรายการใหม่ — วาดช่องเลือกใหม่ทันทีเมื่อคลังอุปกรณ์เปลี่ยน · เพิ่มเทสต์ 2 ข้อ"
+    "เพิ่มพอร์ตควบคุม MCP ให้หน้าต่าง ASC Studio (Edge 9338 · โปรไฟล์ studio-edge) + ascs_agent.py --target asai|studio + ascs-control target/ascs_targets + skill ascs-control"
    ],
    "requirements": null,
    "package": {
-    "file": "ascs-app-public-0.295.4.bin",
-    "size": 50525765,
-    "sha256": "710e02362b114513106ae64c680d148152e719cb8954398a06866baaedd5c274"
+    "file": "ascs-app-public-0.296.0.bin",
+    "size": 50526505,
+    "sha256": "a289714a089b840b412975765853d81776db8708cf2fcd2fa7f8f1c2ff5acd70"
    },
    "setup": {
-    "file": "ascs-setup-public-0.295.4.bin",
-    "size": 50722353,
-    "sha256": "fc2174e90f299413745be9b384a99d3e9fffbb1be0109af8f41d414cd7b35e05",
-    "name": "ASC-Studio-Setup-0.295.4.exe"
+    "file": "ascs-setup-public-0.296.0.bin",
+    "size": 50723377,
+    "sha256": "593b51a39f61e9026dc55030c6889580957662d9784e8bd6d8932f3d649a999b",
+    "name": "ASC-Studio-Setup-0.296.0.exe"
    }
   }
  }
