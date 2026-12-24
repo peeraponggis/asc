@@ -1,59 +1,59 @@
 {
  "app": "ASC Studio",
- "version": "0.298.0",
+ "version": "0.299.0",
  "published": "2026-12-24",
  "notes": [
-  "ชั้นมาร์คจุด/เส้น (เครื่องมือ > มาร์คจุด/เส้น): ปักหมุดอุปกรณ์ + ลากเส้นท่อ/สาย (ฉาก 90/45/อิสระ) → ตรวจชน/ท่อซ้อน → ตกลงสร้างจริง (ล็อกวาดเอง · undo ก้อนเดียว)"
+  "ระบบขนาดใหญ่ (>100 kWp): อุปกรณ์ใหม่ Comm Box/Weather Station/Switch Hub/RS485→LAN/MONITOR/Drop-out Fuse 22kV + เครื่องมือ > ระบบขนาดใหญ่ (สร้างชุดตามเช็คบ็อกซ์ · รายโซนเมื่อหลายอาคาร · undo ก้อนเดียว)"
  ],
  "requirements": "5f5cf1c500ceec77",
  "package": {
-  "file": "ascs-app-admin-0.298.0.bin",
-  "size": 27007852,
-  "sha256": "b4884b22ddbfd1258b0b49a8266a87760d3ce10386c481ca52bcc3b6e539808b"
+  "file": "ascs-app-admin-0.299.0.bin",
+  "size": 27018460,
+  "sha256": "494cb5ab203c98450f3ec7aeec6aa348626a831fbfe1bab6f30c66dc39a829f5"
  },
  "setup": {
-  "file": "ascs-setup-admin-0.298.0.bin",
-  "size": 61397553,
-  "sha256": "f8c87df756beeac3b92f2b88d59602a92bb526a578dd8647813d6ca0cee612d7",
-  "name": "ASC-Studio-Setup-Admin-0.298.0.exe"
+  "file": "ascs-setup-admin-0.299.0.bin",
+  "size": 61432369,
+  "sha256": "bf5c7645062c60b6c4b0195fc9813db1dfc536058f443f952b08836048add03c",
+  "name": "ASC-Studio-Setup-Admin-0.299.0.exe"
  },
  "editions": {
   "admin": {
-   "version": "0.298.0",
+   "version": "0.299.0",
    "published": "2026-12-24",
    "notes": [
-    "ชั้นมาร์คจุด/เส้น (เครื่องมือ > มาร์คจุด/เส้น): ปักหมุดอุปกรณ์ + ลากเส้นท่อ/สาย (ฉาก 90/45/อิสระ) → ตรวจชน/ท่อซ้อน → ตกลงสร้างจริง (ล็อกวาดเอง · undo ก้อนเดียว)"
+    "ระบบขนาดใหญ่ (>100 kWp): อุปกรณ์ใหม่ Comm Box/Weather Station/Switch Hub/RS485→LAN/MONITOR/Drop-out Fuse 22kV + เครื่องมือ > ระบบขนาดใหญ่ (สร้างชุดตามเช็คบ็อกซ์ · รายโซนเมื่อหลายอาคาร · undo ก้อนเดียว)"
    ],
    "requirements": "5f5cf1c500ceec77",
    "package": {
-    "file": "ascs-app-admin-0.298.0.bin",
-    "size": 27007852,
-    "sha256": "b4884b22ddbfd1258b0b49a8266a87760d3ce10386c481ca52bcc3b6e539808b"
+    "file": "ascs-app-admin-0.299.0.bin",
+    "size": 27018460,
+    "sha256": "494cb5ab203c98450f3ec7aeec6aa348626a831fbfe1bab6f30c66dc39a829f5"
    },
    "setup": {
-    "file": "ascs-setup-admin-0.298.0.bin",
-    "size": 61397553,
-    "sha256": "f8c87df756beeac3b92f2b88d59602a92bb526a578dd8647813d6ca0cee612d7",
-    "name": "ASC-Studio-Setup-Admin-0.298.0.exe"
+    "file": "ascs-setup-admin-0.299.0.bin",
+    "size": 61432369,
+    "sha256": "bf5c7645062c60b6c4b0195fc9813db1dfc536058f443f952b08836048add03c",
+    "name": "ASC-Studio-Setup-Admin-0.299.0.exe"
    }
   },
   "public": {
-   "version": "0.298.0",
+   "version": "0.299.0",
    "published": "2026-12-24",
    "notes": [
-    "ชั้นมาร์คจุด/เส้น (เครื่องมือ > มาร์คจุด/เส้น): ปักหมุดอุปกรณ์ + ลากเส้นท่อ/สาย (ฉาก 90/45/อิสระ) → ตรวจชน/ท่อซ้อน → ตกลงสร้างจริง (ล็อกวาดเอง · undo ก้อนเดียว)"
+    "ระบบขนาดใหญ่ (>100 kWp): อุปกรณ์ใหม่ Comm Box/Weather Station/Switch Hub/RS485→LAN/MONITOR/Drop-out Fuse 22kV + เครื่องมือ > ระบบขนาดใหญ่ (สร้างชุดตามเช็คบ็อกซ์ · รายโซนเมื่อหลายอาคาร · undo ก้อนเดียว)"
    ],
    "requirements": null,
    "package": {
-    "file": "ascs-app-public-0.298.0.bin",
-    "size": 50545159,
-    "sha256": "ce93cb192818f4c8d8544523b7e5638a024da43b2e354d2f45b62d57f3fe27b1"
+    "file": "ascs-app-public-0.299.0.bin",
+    "size": 50555822,
+    "sha256": "9edafb19922f0bffa2840f4a85cbe688fe691a63dc3dcb50005e32e4373002b4"
    },
    "setup": {
-    "file": "ascs-setup-public-0.298.0.bin",
-    "size": 50741297,
-    "sha256": "7d64e181c42f9cb39b691f865a5cb5684ed6f2555d1ebec2d47647ea85bb92b4",
-    "name": "ASC-Studio-Setup-0.298.0.exe"
+    "file": "ascs-setup-public-0.299.0.bin",
+    "size": 50752561,
+    "sha256": "df25f69a54fe01a069a3774a25896677113cb98a443887524569be9107113039",
+    "name": "ASC-Studio-Setup-0.299.0.exe"
    }
   }
  }
