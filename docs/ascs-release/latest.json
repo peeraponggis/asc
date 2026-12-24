@@ -1,59 +1,59 @@
 {
  "app": "ASC Studio",
- "version": "0.300.0",
- "published": "2026-12-24",
+ "version": "0.302.0",
+ "published": "2026-12-25",
  "notes": [
-  "ส่งออก: โฟลเดอร์ใหม่ทุกครั้งต่อท้ายรุ่น <โครงการ>_v1, _v2, ... ไม่ทับโฟลเดอร์เดิม (server/picker/zip) · หน้าแรก/MCP/ส่งไป ASC เลือกรุ่นล่าสุด"
+  "รางบันไดลงถึงตู้+ตั้งค่าจัดสายบนราง (ลอย/ขอบ/ช่องว่าง)+ข้อตรวจขนาดรางบันได; ไวร์เวย์ทาบรางบันไดไม่วาดทับ; ฟอร์มรูปตัดโครงถัก CAD + แผ่นรายการคำนวณ (มยผ.1311-50) ; วิธีวางสายบน ladder แบบแพ็กเรียง"
  ],
  "requirements": "5f5cf1c500ceec77",
  "package": {
-  "file": "ascs-app-admin-0.300.0.bin",
-  "size": 27020704,
-  "sha256": "7d6f87b2c51491fd2b8036449349ccdf3bb2143ccbb5487b1f9df9d775b128e3"
+  "file": "ascs-app-admin-0.302.0.bin",
+  "size": 27045608,
+  "sha256": "6ef5ce8aedaf733ea998cea1fe60cefcc2ee81b83971895c933fea33812adbb9"
  },
  "setup": {
-  "file": "ascs-setup-admin-0.300.0.bin",
-  "size": 61440561,
-  "sha256": "1f9c7d3316b16c49b218fe9669f074dbf02e24feabc93dc7d294769f9ef2ab99",
-  "name": "ASC-Studio-Setup-Admin-0.300.0.exe"
+  "file": "ascs-setup-admin-0.302.0.bin",
+  "size": 61518385,
+  "sha256": "a5ef3a5e1a87775f46e6e92964f2f67fc691282c5cefa12910dd52d0a1c88faa",
+  "name": "ASC-Studio-Setup-Admin-0.302.0.exe"
  },
  "editions": {
   "admin": {
-   "version": "0.300.0",
-   "published": "2026-12-24",
+   "version": "0.302.0",
+   "published": "2026-12-25",
    "notes": [
-    "ส่งออก: โฟลเดอร์ใหม่ทุกครั้งต่อท้ายรุ่น <โครงการ>_v1, _v2, ... ไม่ทับโฟลเดอร์เดิม (server/picker/zip) · หน้าแรก/MCP/ส่งไป ASC เลือกรุ่นล่าสุด"
+    "รางบันไดลงถึงตู้+ตั้งค่าจัดสายบนราง (ลอย/ขอบ/ช่องว่าง)+ข้อตรวจขนาดรางบันได; ไวร์เวย์ทาบรางบันไดไม่วาดทับ; ฟอร์มรูปตัดโครงถัก CAD + แผ่นรายการคำนวณ (มยผ.1311-50) ; วิธีวางสายบน ladder แบบแพ็กเรียง"
    ],
    "requirements": "5f5cf1c500ceec77",
    "package": {
-    "file": "ascs-app-admin-0.300.0.bin",
-    "size": 27020704,
-    "sha256": "7d6f87b2c51491fd2b8036449349ccdf3bb2143ccbb5487b1f9df9d775b128e3"
+    "file": "ascs-app-admin-0.302.0.bin",
+    "size": 27045608,
+    "sha256": "6ef5ce8aedaf733ea998cea1fe60cefcc2ee81b83971895c933fea33812adbb9"
    },
    "setup": {
-    "file": "ascs-setup-admin-0.300.0.bin",
-    "size": 61440561,
-    "sha256": "1f9c7d3316b16c49b218fe9669f074dbf02e24feabc93dc7d294769f9ef2ab99",
-    "name": "ASC-Studio-Setup-Admin-0.300.0.exe"
+    "file": "ascs-setup-admin-0.302.0.bin",
+    "size": 61518385,
+    "sha256": "a5ef3a5e1a87775f46e6e92964f2f67fc691282c5cefa12910dd52d0a1c88faa",
+    "name": "ASC-Studio-Setup-Admin-0.302.0.exe"
    }
   },
   "public": {
-   "version": "0.300.0",
-   "published": "2026-12-24",
+   "version": "0.302.0",
+   "published": "2026-12-25",
    "notes": [
-    "ส่งออก: โฟลเดอร์ใหม่ทุกครั้งต่อท้ายรุ่น <โครงการ>_v1, _v2, ... ไม่ทับโฟลเดอร์เดิม (server/picker/zip) · หน้าแรก/MCP/ส่งไป ASC เลือกรุ่นล่าสุด"
+    "รางบันไดลงถึงตู้+ตั้งค่าจัดสายบนราง (ลอย/ขอบ/ช่องว่าง)+ข้อตรวจขนาดรางบันได; ไวร์เวย์ทาบรางบันไดไม่วาดทับ; ฟอร์มรูปตัดโครงถัก CAD + แผ่นรายการคำนวณ (มยผ.1311-50) ; วิธีวางสายบน ladder แบบแพ็กเรียง"
    ],
    "requirements": null,
    "package": {
-    "file": "ascs-app-public-0.300.0.bin",
-    "size": 50558628,
-    "sha256": "a453cfd0c09ae7acb2ed3ee3ab12c877e6872065bdbd5a1a1df743612ec6d171"
+    "file": "ascs-app-public-0.302.0.bin",
+    "size": 50585212,
+    "sha256": "dd1503dd2ba6900074e046124926bc881406a92b7cccc5762ff145d8f0952299"
    },
    "setup": {
-    "file": "ascs-setup-public-0.300.0.bin",
-    "size": 50755121,
-    "sha256": "b0e7fd14a21a235272bf3400e9e998431f99ae8cc6cbd1bcaef91f7e570c9dd3",
-    "name": "ASC-Studio-Setup-0.300.0.exe"
+    "file": "ascs-setup-public-0.302.0.bin",
+    "size": 50782257,
+    "sha256": "7b44820f700f72cdd1d3336f5908ed39dea83719ec2a7668b06e1fccbf76a4fa",
+    "name": "ASC-Studio-Setup-0.302.0.exe"
    }
   }
  }
