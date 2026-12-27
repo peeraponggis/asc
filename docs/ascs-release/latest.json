@@ -1,59 +1,59 @@
 {
  "app": "ASC Studio",
- "version": "0.302.0",
- "published": "2026-12-25",
+ "version": "0.306.0",
+ "published": "2026-12-27",
  "notes": [
-  "รางบันไดลงถึงตู้+ตั้งค่าจัดสายบนราง (ลอย/ขอบ/ช่องว่าง)+ข้อตรวจขนาดรางบันได; ไวร์เวย์ทาบรางบันไดไม่วาดทับ; ฟอร์มรูปตัดโครงถัก CAD + แผ่นรายการคำนวณ (มยผ.1311-50) ; วิธีวางสายบน ladder แบบแพ็กเรียง"
+  "สายกันตก (Life line): วาดในภาพ 3D เป็นเส้นสีชมพูตามแนวพร้อมเสาจุดยึด + ป้ายชื่อ/ยาวรวม m/จำนวนจุดยึด และป้ายต่อจุดยึด · ค่าแนะนำเริ่มต้นสายใหม่ (ลุงพีอนุมัติ): ระยะจุดยึด 10 m, สาย stainless wire rope Ø8 mm อ้างอิง …"
  ],
  "requirements": "5f5cf1c500ceec77",
  "package": {
-  "file": "ascs-app-admin-0.302.0.bin",
-  "size": 27045608,
-  "sha256": "6ef5ce8aedaf733ea998cea1fe60cefcc2ee81b83971895c933fea33812adbb9"
+  "file": "ascs-app-admin-0.306.0.bin",
+  "size": 29964354,
+  "sha256": "3c9310201954ce5a9f8edb02d3ef77b63b7be996e273c3a5757460222e72709e"
  },
  "setup": {
-  "file": "ascs-setup-admin-0.302.0.bin",
-  "size": 61518385,
-  "sha256": "a5ef3a5e1a87775f46e6e92964f2f67fc691282c5cefa12910dd52d0a1c88faa",
-  "name": "ASC-Studio-Setup-Admin-0.302.0.exe"
+  "file": "ascs-setup-admin-0.306.0.bin",
+  "size": 65286705,
+  "sha256": "cba8eff89e412c642fbedc57463eee95f32e67b0916eb666d99d192c15daf0ba",
+  "name": "ASC-Studio-Setup-Admin-0.306.0.exe"
  },
  "editions": {
   "admin": {
-   "version": "0.302.0",
-   "published": "2026-12-25",
+   "version": "0.306.0",
+   "published": "2026-12-27",
    "notes": [
-    "รางบันไดลงถึงตู้+ตั้งค่าจัดสายบนราง (ลอย/ขอบ/ช่องว่าง)+ข้อตรวจขนาดรางบันได; ไวร์เวย์ทาบรางบันไดไม่วาดทับ; ฟอร์มรูปตัดโครงถัก CAD + แผ่นรายการคำนวณ (มยผ.1311-50) ; วิธีวางสายบน ladder แบบแพ็กเรียง"
+    "สายกันตก (Life line): วาดในภาพ 3D เป็นเส้นสีชมพูตามแนวพร้อมเสาจุดยึด + ป้ายชื่อ/ยาวรวม m/จำนวนจุดยึด และป้ายต่อจุดยึด · ค่าแนะนำเริ่มต้นสายใหม่ (ลุงพีอนุมัติ): ระยะจุดยึด 10 m, สาย stainless wire rope Ø8 mm อ้างอิง …"
    ],
    "requirements": "5f5cf1c500ceec77",
    "package": {
-    "file": "ascs-app-admin-0.302.0.bin",
-    "size": 27045608,
-    "sha256": "6ef5ce8aedaf733ea998cea1fe60cefcc2ee81b83971895c933fea33812adbb9"
+    "file": "ascs-app-admin-0.306.0.bin",
+    "size": 29964354,
+    "sha256": "3c9310201954ce5a9f8edb02d3ef77b63b7be996e273c3a5757460222e72709e"
    },
    "setup": {
-    "file": "ascs-setup-admin-0.302.0.bin",
-    "size": 61518385,
-    "sha256": "a5ef3a5e1a87775f46e6e92964f2f67fc691282c5cefa12910dd52d0a1c88faa",
-    "name": "ASC-Studio-Setup-Admin-0.302.0.exe"
+    "file": "ascs-setup-admin-0.306.0.bin",
+    "size": 65286705,
+    "sha256": "cba8eff89e412c642fbedc57463eee95f32e67b0916eb666d99d192c15daf0ba",
+    "name": "ASC-Studio-Setup-Admin-0.306.0.exe"
    }
   },
   "public": {
-   "version": "0.302.0",
-   "published": "2026-12-25",
+   "version": "0.306.0",
+   "published": "2026-12-27",
    "notes": [
-    "รางบันไดลงถึงตู้+ตั้งค่าจัดสายบนราง (ลอย/ขอบ/ช่องว่าง)+ข้อตรวจขนาดรางบันได; ไวร์เวย์ทาบรางบันไดไม่วาดทับ; ฟอร์มรูปตัดโครงถัก CAD + แผ่นรายการคำนวณ (มยผ.1311-50) ; วิธีวางสายบน ladder แบบแพ็กเรียง"
+    "สายกันตก (Life line): วาดในภาพ 3D เป็นเส้นสีชมพูตามแนวพร้อมเสาจุดยึด + ป้ายชื่อ/ยาวรวม m/จำนวนจุดยึด และป้ายต่อจุดยึด · ค่าแนะนำเริ่มต้นสายใหม่ (ลุงพีอนุมัติ): ระยะจุดยึด 10 m, สาย stainless wire rope Ø8 mm อ้างอิง …"
    ],
    "requirements": null,
    "package": {
-    "file": "ascs-app-public-0.302.0.bin",
-    "size": 50585212,
-    "sha256": "dd1503dd2ba6900074e046124926bc881406a92b7cccc5762ff145d8f0952299"
+    "file": "ascs-app-public-0.306.0.bin",
+    "size": 50602125,
+    "sha256": "3201e1df37de75476c5e8b8fa1cfc065683def73b8619a34bc31a45ccba95d49"
    },
    "setup": {
-    "file": "ascs-setup-public-0.302.0.bin",
-    "size": 50782257,
-    "sha256": "7b44820f700f72cdd1d3336f5908ed39dea83719ec2a7668b06e1fccbf76a4fa",
-    "name": "ASC-Studio-Setup-0.302.0.exe"
+    "file": "ascs-setup-public-0.306.0.bin",
+    "size": 50798641,
+    "sha256": "2ad034d057e90f33427a94aa39ad9d6b7b24c95f8f36cb5ca71d198e3549bc57",
+    "name": "ASC-Studio-Setup-0.306.0.exe"
    }
   }
  }
