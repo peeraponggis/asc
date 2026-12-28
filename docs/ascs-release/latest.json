@@ -1,59 +1,59 @@
 {
  "app": "ASC Studio",
- "version": "0.309.25",
- "published": "2026-12-28",
+ "version": "0.310.3",
+ "published": "2026-12-29",
  "notes": [
-  "รางอัตโนมัติไม่สร้างเส้นทะแยงนอกแกนแถว ตัดท่อนรางเฉียงเกิน 10 องศาจากแกนแถวและตั้งฉากแถวออก"
+  "หัวตาราง: ตัดบรรทัดตรงรอยต่อวรรคเดิมของ PROJECT (ไทยตัดคำ ไม่ลดขนาดตัว)"
  ],
- "requirements": "5f5cf1c500ceec77",
+ "requirements": "08c3b0bb9eea3283",
  "package": {
-  "file": "ascs-app-admin-0.309.25.bin",
-  "size": 29986655,
-  "sha256": "cff5d3ee6f64f8f0dc873ea3f3019bd0a2796e70fcab609cc3350add3420350a"
+  "file": "ascs-app-admin-0.310.3.bin",
+  "size": 30299372,
+  "sha256": "20cbf4d18dfa1eb318f9317c7d6bae5289fc8fb4588c9583a13b330d70aad450"
  },
  "setup": {
-  "file": "ascs-setup-admin-0.309.25.bin",
-  "size": 65340465,
-  "sha256": "6940fc571e78c365ef8326957dfc6b8a8ce14478cbed1cb2d9ba7cf2d181d146",
-  "name": "ASC-Studio-Setup-Admin-0.309.25.exe"
+  "file": "ascs-setup-admin-0.310.3.bin",
+  "size": 65975345,
+  "sha256": "c4476c81202598fb98dcadb39bfa2d3988eaf2bc8b900773c80230d79b196f26",
+  "name": "ASC-Studio-Setup-Admin-0.310.3.exe"
  },
  "editions": {
   "admin": {
-   "version": "0.309.25",
+   "version": "0.310.3",
    "published": "2026-12-28",
    "notes": [
-    "รางอัตโนมัติไม่สร้างเส้นทะแยงนอกแกนแถว ตัดท่อนรางเฉียงเกิน 10 องศาจากแกนแถวและตั้งฉากแถวออก"
+    "หัวตาราง: ตัดบรรทัดตรงรอยต่อวรรคเดิมของ PROJECT (ไทยตัดคำ ไม่ลดขนาดตัว)"
    ],
-   "requirements": "5f5cf1c500ceec77",
+   "requirements": "08c3b0bb9eea3283",
    "package": {
-    "file": "ascs-app-admin-0.309.25.bin",
-    "size": 29986655,
-    "sha256": "cff5d3ee6f64f8f0dc873ea3f3019bd0a2796e70fcab609cc3350add3420350a"
+    "file": "ascs-app-admin-0.310.3.bin",
+    "size": 30299372,
+    "sha256": "20cbf4d18dfa1eb318f9317c7d6bae5289fc8fb4588c9583a13b330d70aad450"
    },
    "setup": {
-    "file": "ascs-setup-admin-0.309.25.bin",
-    "size": 65340465,
-    "sha256": "6940fc571e78c365ef8326957dfc6b8a8ce14478cbed1cb2d9ba7cf2d181d146",
-    "name": "ASC-Studio-Setup-Admin-0.309.25.exe"
+    "file": "ascs-setup-admin-0.310.3.bin",
+    "size": 65975345,
+    "sha256": "c4476c81202598fb98dcadb39bfa2d3988eaf2bc8b900773c80230d79b196f26",
+    "name": "ASC-Studio-Setup-Admin-0.310.3.exe"
    }
   },
   "public": {
-   "version": "0.309.25",
-   "published": "2026-12-28",
+   "version": "0.310.3",
+   "published": "2026-12-29",
    "notes": [
-    "รางอัตโนมัติไม่สร้างเส้นทะแยงนอกแกนแถว ตัดท่อนรางเฉียงเกิน 10 องศาจากแกนแถวและตั้งฉากแถวออก"
+    "หัวตาราง: ตัดบรรทัดตรงรอยต่อวรรคเดิมของ PROJECT (ไทยตัดคำ ไม่ลดขนาดตัว)"
    ],
    "requirements": null,
    "package": {
-    "file": "ascs-app-public-0.309.25.bin",
-    "size": 60899794,
-    "sha256": "5843e3d55b787dd959e926b9fb40e9d060fbad50d03983d2d6158ccd732796ba"
+    "file": "ascs-app-public-0.310.3.bin",
+    "size": 96025815,
+    "sha256": "0458b81ce7469a9cbba0299fee6fa6e185f2e38d6dd38b316bec1951accf0d2f"
    },
    "setup": {
-    "file": "ascs-setup-public-0.309.25.bin",
-    "size": 61097009,
-    "sha256": "c11f4cf06d1a8b506628488f1d0a508b23796043343ead2f5a66a9038d919131",
-    "name": "ASC-Studio-Setup-0.309.25.exe"
+    "file": "ascs-setup-public-0.310.3.bin",
+    "size": 96233009,
+    "sha256": "99d7e528c57b5a799bbf0cf5c51e6a535d71dcb2cf567b12f748df7e014f6e80",
+    "name": "ASC-Studio-Setup-0.310.3.exe"
    }
   }
  }
