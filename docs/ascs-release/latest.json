@@ -1,59 +1,59 @@
 {
  "app": "ASC Studio",
- "version": "0.313.1",
- "published": "2026-12-29",
+ "version": "0.313.2",
+ "published": "2026-12-30",
  "notes": [
-  "แก้ทีมช่าง: ทุก T-xxxx ที่ worker รับ มีช่างเดิน (หมวกเหลือง) ผู้ช่วยเพิ่ม 3 คนที่จุดงานเดียวกัน ทำงานและตรวจตามงานหลัก (แทนคำสั่งเรียกเพิ่มเอง)"
+  "แก้ทีมช่าง: ช่างสเกลจริง 1.75 ม. ตามกล้อง (ไม่ใหญ่กว่าแผง) · ยืนบนพื้นนอกขอบอาคาร 1.3 ม. ไม่เหยียบแผงและไม่ออกนอกพื้นที่งาน (+14 ม.)"
  ],
  "requirements": "08c3b0bb9eea3283",
  "package": {
-  "file": "ascs-app-admin-0.313.1.bin",
-  "size": 30351283,
-  "sha256": "59e30d66ec4a5eb03fc5b3893a928107e10e98b73eee555b53088cbeeeba63eb"
+  "file": "ascs-app-admin-0.313.2.bin",
+  "size": 30351785,
+  "sha256": "3f56ab4cb633a1814118439275537832dbfc476785d14501934f187b648d8453"
  },
  "setup": {
-  "file": "ascs-setup-admin-0.313.1.bin",
-  "size": 66109489,
-  "sha256": "28f632b7e1c380faa2bce199335bf114cfb393cc6a625b565c2ef8efd2d91e03",
-  "name": "ASC-Studio-Setup-Admin-0.313.1.exe"
+  "file": "ascs-setup-admin-0.313.2.bin",
+  "size": 66111025,
+  "sha256": "fa36e1b8a047dbb8eaeae40c28222a29f7df78313580b78a739dd88262b1687f",
+  "name": "ASC-Studio-Setup-Admin-0.313.2.exe"
  },
  "editions": {
   "admin": {
-   "version": "0.313.1",
+   "version": "0.313.2",
    "published": "2026-12-29",
    "notes": [
-    "แก้ทีมช่าง: ทุก T-xxxx ที่ worker รับ มีช่างเดิน (หมวกเหลือง) ผู้ช่วยเพิ่ม 3 คนที่จุดงานเดียวกัน ทำงานและตรวจตามงานหลัก (แทนคำสั่งเรียกเพิ่มเอง)"
+    "แก้ทีมช่าง: ช่างสเกลจริง 1.75 ม. ตามกล้อง (ไม่ใหญ่กว่าแผง) · ยืนบนพื้นนอกขอบอาคาร 1.3 ม. ไม่เหยียบแผงและไม่ออกนอกพื้นที่งาน (+14 ม.)"
    ],
    "requirements": "08c3b0bb9eea3283",
    "package": {
-    "file": "ascs-app-admin-0.313.1.bin",
-    "size": 30351283,
-    "sha256": "59e30d66ec4a5eb03fc5b3893a928107e10e98b73eee555b53088cbeeeba63eb"
+    "file": "ascs-app-admin-0.313.2.bin",
+    "size": 30351785,
+    "sha256": "3f56ab4cb633a1814118439275537832dbfc476785d14501934f187b648d8453"
    },
    "setup": {
-    "file": "ascs-setup-admin-0.313.1.bin",
-    "size": 66109489,
-    "sha256": "28f632b7e1c380faa2bce199335bf114cfb393cc6a625b565c2ef8efd2d91e03",
-    "name": "ASC-Studio-Setup-Admin-0.313.1.exe"
+    "file": "ascs-setup-admin-0.313.2.bin",
+    "size": 66111025,
+    "sha256": "fa36e1b8a047dbb8eaeae40c28222a29f7df78313580b78a739dd88262b1687f",
+    "name": "ASC-Studio-Setup-Admin-0.313.2.exe"
    }
   },
   "public": {
-   "version": "0.313.1",
-   "published": "2026-12-29",
+   "version": "0.313.2",
+   "published": "2026-12-30",
    "notes": [
-    "แก้ทีมช่าง: ทุก T-xxxx ที่ worker รับ มีช่างเดิน (หมวกเหลือง) ผู้ช่วยเพิ่ม 3 คนที่จุดงานเดียวกัน ทำงานและตรวจตามงานหลัก (แทนคำสั่งเรียกเพิ่มเอง)"
+    "แก้ทีมช่าง: ช่างสเกลจริง 1.75 ม. ตามกล้อง (ไม่ใหญ่กว่าแผง) · ยืนบนพื้นนอกขอบอาคาร 1.3 ม. ไม่เหยียบแผงและไม่ออกนอกพื้นที่งาน (+14 ม.)"
    ],
    "requirements": null,
    "package": {
-    "file": "ascs-app-public-0.313.1.bin",
-    "size": 96071629,
-    "sha256": "5b10b7aee9f36c7dc3055f4ff6b9222a9f77bf237286edf4f853c046dfb36437"
+    "file": "ascs-app-public-0.313.2.bin",
+    "size": 96074320,
+    "sha256": "529326923811e5be29bf3558ad594dcaae9aab5b48cfc3cbbb699496c927fd9d"
    },
    "setup": {
-    "file": "ascs-setup-public-0.313.1.bin",
-    "size": 96280625,
-    "sha256": "4a002f2b92bf3c759168aea648b64e91a883142eeb16ef8d326f28acb64f9023",
-    "name": "ASC-Studio-Setup-0.313.1.exe"
+    "file": "ascs-setup-public-0.313.2.bin",
+    "size": 96282673,
+    "sha256": "69be749570a91a3c918f782159b6f739f4199afe8d0b99a876d420593d3821bc",
+    "name": "ASC-Studio-Setup-0.313.2.exe"
    }
   }
  }
