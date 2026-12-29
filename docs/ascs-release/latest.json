@@ -1,59 +1,59 @@
 {
  "app": "ASC Studio",
- "version": "0.312.0",
+ "version": "0.313.1",
  "published": "2026-12-29",
  "notes": [
-  "แจ้งเตือนออปติไมเซอร์/RSD ไม่เข้ากับอินเวอร์เตอร์ในงาน (ตามรายการ Compatible_Inverter ใน datasheet) พร้อมแนะนำอินเวอร์เตอร์ที่ระบุว่าใช้ได้จากคลัง · เทสต์ optCompat 4 ข้อ"
+  "แก้ทีมช่าง: ทุก T-xxxx ที่ worker รับ มีช่างเดิน (หมวกเหลือง) ผู้ช่วยเพิ่ม 3 คนที่จุดงานเดียวกัน ทำงานและตรวจตามงานหลัก (แทนคำสั่งเรียกเพิ่มเอง)"
  ],
  "requirements": "08c3b0bb9eea3283",
  "package": {
-  "file": "ascs-app-admin-0.312.0.bin",
-  "size": 30350969,
-  "sha256": "edf0b29283b31db4f12c9e7ece6a4c69bf725345cf5926bc1a51812a08b548dc"
+  "file": "ascs-app-admin-0.313.1.bin",
+  "size": 30351283,
+  "sha256": "59e30d66ec4a5eb03fc5b3893a928107e10e98b73eee555b53088cbeeeba63eb"
  },
  "setup": {
-  "file": "ascs-setup-admin-0.312.0.bin",
-  "size": 66108977,
-  "sha256": "22e35bafd859d45070865b399300de940f9d3cd27de0752cb4086f1634137748",
-  "name": "ASC-Studio-Setup-Admin-0.312.0.exe"
+  "file": "ascs-setup-admin-0.313.1.bin",
+  "size": 66109489,
+  "sha256": "28f632b7e1c380faa2bce199335bf114cfb393cc6a625b565c2ef8efd2d91e03",
+  "name": "ASC-Studio-Setup-Admin-0.313.1.exe"
  },
  "editions": {
   "admin": {
-   "version": "0.312.0",
+   "version": "0.313.1",
    "published": "2026-12-29",
    "notes": [
-    "แจ้งเตือนออปติไมเซอร์/RSD ไม่เข้ากับอินเวอร์เตอร์ในงาน (ตามรายการ Compatible_Inverter ใน datasheet) พร้อมแนะนำอินเวอร์เตอร์ที่ระบุว่าใช้ได้จากคลัง · เทสต์ optCompat 4 ข้อ"
+    "แก้ทีมช่าง: ทุก T-xxxx ที่ worker รับ มีช่างเดิน (หมวกเหลือง) ผู้ช่วยเพิ่ม 3 คนที่จุดงานเดียวกัน ทำงานและตรวจตามงานหลัก (แทนคำสั่งเรียกเพิ่มเอง)"
    ],
    "requirements": "08c3b0bb9eea3283",
    "package": {
-    "file": "ascs-app-admin-0.312.0.bin",
-    "size": 30350969,
-    "sha256": "edf0b29283b31db4f12c9e7ece6a4c69bf725345cf5926bc1a51812a08b548dc"
+    "file": "ascs-app-admin-0.313.1.bin",
+    "size": 30351283,
+    "sha256": "59e30d66ec4a5eb03fc5b3893a928107e10e98b73eee555b53088cbeeeba63eb"
    },
    "setup": {
-    "file": "ascs-setup-admin-0.312.0.bin",
-    "size": 66108977,
-    "sha256": "22e35bafd859d45070865b399300de940f9d3cd27de0752cb4086f1634137748",
-    "name": "ASC-Studio-Setup-Admin-0.312.0.exe"
+    "file": "ascs-setup-admin-0.313.1.bin",
+    "size": 66109489,
+    "sha256": "28f632b7e1c380faa2bce199335bf114cfb393cc6a625b565c2ef8efd2d91e03",
+    "name": "ASC-Studio-Setup-Admin-0.313.1.exe"
    }
   },
   "public": {
-   "version": "0.312.0",
+   "version": "0.313.1",
    "published": "2026-12-29",
    "notes": [
-    "แจ้งเตือนออปติไมเซอร์/RSD ไม่เข้ากับอินเวอร์เตอร์ในงาน (ตามรายการ Compatible_Inverter ใน datasheet) พร้อมแนะนำอินเวอร์เตอร์ที่ระบุว่าใช้ได้จากคลัง · เทสต์ optCompat 4 ข้อ"
+    "แก้ทีมช่าง: ทุก T-xxxx ที่ worker รับ มีช่างเดิน (หมวกเหลือง) ผู้ช่วยเพิ่ม 3 คนที่จุดงานเดียวกัน ทำงานและตรวจตามงานหลัก (แทนคำสั่งเรียกเพิ่มเอง)"
    ],
    "requirements": null,
    "package": {
-    "file": "ascs-app-public-0.312.0.bin",
-    "size": 96072539,
-    "sha256": "acf43df83cdf9afe9f81beb1f06e565a1b60457ca57fee46f0fe274308e89225"
+    "file": "ascs-app-public-0.313.1.bin",
+    "size": 96071629,
+    "sha256": "5b10b7aee9f36c7dc3055f4ff6b9222a9f77bf237286edf4f853c046dfb36437"
    },
    "setup": {
-    "file": "ascs-setup-public-0.312.0.bin",
-    "size": 96281137,
-    "sha256": "b37fe50dfd373cb30442d726a47373b72fb0cae038ec8a43879f80fb140a1c3b",
-    "name": "ASC-Studio-Setup-0.312.0.exe"
+    "file": "ascs-setup-public-0.313.1.bin",
+    "size": 96280625,
+    "sha256": "4a002f2b92bf3c759168aea648b64e91a883142eeb16ef8d326f28acb64f9023",
+    "name": "ASC-Studio-Setup-0.313.1.exe"
    }
   }
  }
