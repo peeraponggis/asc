@@ -1,59 +1,59 @@
 {
  "app": "ASC Studio",
- "version": "0.310.3",
+ "version": "0.310.10",
  "published": "2026-12-29",
  "notes": [
-  "หัวตาราง: ตัดบรรทัดตรงรอยต่อวรรคเดิมของ PROJECT (ไทยตัดคำ ไม่ลดขนาดตัว)"
+  "เพิ่มฟังก์ชันย้ายกลุ่มอุปกรณ์ตามเส้นนำทางสีฟ้า วาดเลี้ยวได้หลายจุด กึ่งกลางกลุ่มไปปลายเส้น เส้นลบเองเมื่อเสร็จ ใช้ได้ทุกชนิดอุปกรณ์ผ่าน moveMulti เดิม"
  ],
  "requirements": "08c3b0bb9eea3283",
  "package": {
-  "file": "ascs-app-admin-0.310.3.bin",
-  "size": 30299372,
-  "sha256": "20cbf4d18dfa1eb318f9317c7d6bae5289fc8fb4588c9583a13b330d70aad450"
+  "file": "ascs-app-admin-0.310.10.bin",
+  "size": 30325943,
+  "sha256": "4892c6b6d42d911060c7571d0fbaa7cde7685a715e0abf3e2b66f49cef83e270"
  },
  "setup": {
-  "file": "ascs-setup-admin-0.310.3.bin",
-  "size": 65975345,
-  "sha256": "c4476c81202598fb98dcadb39bfa2d3988eaf2bc8b900773c80230d79b196f26",
-  "name": "ASC-Studio-Setup-Admin-0.310.3.exe"
+  "file": "ascs-setup-admin-0.310.10.bin",
+  "size": 66040369,
+  "sha256": "2ef1bb90dff82a4bf4b6dec4c1c3a6387e4401333978535ecd5684fee1bd3781",
+  "name": "ASC-Studio-Setup-Admin-0.310.10.exe"
  },
  "editions": {
   "admin": {
-   "version": "0.310.3",
-   "published": "2026-12-28",
+   "version": "0.310.10",
+   "published": "2026-12-29",
    "notes": [
-    "หัวตาราง: ตัดบรรทัดตรงรอยต่อวรรคเดิมของ PROJECT (ไทยตัดคำ ไม่ลดขนาดตัว)"
+    "เพิ่มฟังก์ชันย้ายกลุ่มอุปกรณ์ตามเส้นนำทางสีฟ้า วาดเลี้ยวได้หลายจุด กึ่งกลางกลุ่มไปปลายเส้น เส้นลบเองเมื่อเสร็จ ใช้ได้ทุกชนิดอุปกรณ์ผ่าน moveMulti เดิม"
    ],
    "requirements": "08c3b0bb9eea3283",
    "package": {
-    "file": "ascs-app-admin-0.310.3.bin",
-    "size": 30299372,
-    "sha256": "20cbf4d18dfa1eb318f9317c7d6bae5289fc8fb4588c9583a13b330d70aad450"
+    "file": "ascs-app-admin-0.310.10.bin",
+    "size": 30325943,
+    "sha256": "4892c6b6d42d911060c7571d0fbaa7cde7685a715e0abf3e2b66f49cef83e270"
    },
    "setup": {
-    "file": "ascs-setup-admin-0.310.3.bin",
-    "size": 65975345,
-    "sha256": "c4476c81202598fb98dcadb39bfa2d3988eaf2bc8b900773c80230d79b196f26",
-    "name": "ASC-Studio-Setup-Admin-0.310.3.exe"
+    "file": "ascs-setup-admin-0.310.10.bin",
+    "size": 66040369,
+    "sha256": "2ef1bb90dff82a4bf4b6dec4c1c3a6387e4401333978535ecd5684fee1bd3781",
+    "name": "ASC-Studio-Setup-Admin-0.310.10.exe"
    }
   },
   "public": {
-   "version": "0.310.3",
+   "version": "0.310.10",
    "published": "2026-12-29",
    "notes": [
-    "หัวตาราง: ตัดบรรทัดตรงรอยต่อวรรคเดิมของ PROJECT (ไทยตัดคำ ไม่ลดขนาดตัว)"
+    "เพิ่มฟังก์ชันย้ายกลุ่มอุปกรณ์ตามเส้นนำทางสีฟ้า วาดเลี้ยวได้หลายจุด กึ่งกลางกลุ่มไปปลายเส้น เส้นลบเองเมื่อเสร็จ ใช้ได้ทุกชนิดอุปกรณ์ผ่าน moveMulti เดิม"
    ],
    "requirements": null,
    "package": {
-    "file": "ascs-app-public-0.310.3.bin",
-    "size": 96025815,
-    "sha256": "0458b81ce7469a9cbba0299fee6fa6e185f2e38d6dd38b316bec1951accf0d2f"
+    "file": "ascs-app-public-0.310.10.bin",
+    "size": 96050583,
+    "sha256": "f6615681b50a3051f7ef4c6be5bb741522f4008960b8f19d479cf0aeb09f044e"
    },
    "setup": {
-    "file": "ascs-setup-public-0.310.3.bin",
-    "size": 96233009,
-    "sha256": "99d7e528c57b5a799bbf0cf5c51e6a535d71dcb2cf567b12f748df7e014f6e80",
-    "name": "ASC-Studio-Setup-0.310.3.exe"
+    "file": "ascs-setup-public-0.310.10.bin",
+    "size": 96258097,
+    "sha256": "ff5b3c4627e985ebfd6039f711e45337a3c91ccd0179ba83f375b9982d3ed562",
+    "name": "ASC-Studio-Setup-0.310.10.exe"
    }
   }
  }
