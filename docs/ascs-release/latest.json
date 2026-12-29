@@ -1,59 +1,59 @@
 {
  "app": "ASC Studio",
- "version": "0.310.10",
+ "version": "0.310.13",
  "published": "2026-12-29",
  "notes": [
-  "เพิ่มฟังก์ชันย้ายกลุ่มอุปกรณ์ตามเส้นนำทางสีฟ้า วาดเลี้ยวได้หลายจุด กึ่งกลางกลุ่มไปปลายเส้น เส้นลบเองเมื่อเสร็จ ใช้ได้ทุกชนิดอุปกรณ์ผ่าน moveMulti เดิม"
+  "piBot แย้งงาน OC อัตโนมัติตลอดการทำงาน (ocGuard ทุกคำสั่งเครื่องลงมือ หยุดโซ่เมื่อแย้ง)"
  ],
  "requirements": "08c3b0bb9eea3283",
  "package": {
-  "file": "ascs-app-admin-0.310.10.bin",
-  "size": 30325943,
-  "sha256": "4892c6b6d42d911060c7571d0fbaa7cde7685a715e0abf3e2b66f49cef83e270"
+  "file": "ascs-app-admin-0.310.13.bin",
+  "size": 30333278,
+  "sha256": "52b813cc28689b9a83448c088c33763a7c836e97ecf6dae7a6919e5ee1af667e"
  },
  "setup": {
-  "file": "ascs-setup-admin-0.310.10.bin",
-  "size": 66040369,
-  "sha256": "2ef1bb90dff82a4bf4b6dec4c1c3a6387e4401333978535ecd5684fee1bd3781",
-  "name": "ASC-Studio-Setup-Admin-0.310.10.exe"
+  "file": "ascs-setup-admin-0.310.13.bin",
+  "size": 66060849,
+  "sha256": "1dc7b44eb945ace467c828d8bcd1c15df915b70a67c6ec487b187f02f781d8fa",
+  "name": "ASC-Studio-Setup-Admin-0.310.13.exe"
  },
  "editions": {
   "admin": {
-   "version": "0.310.10",
+   "version": "0.310.13",
    "published": "2026-12-29",
    "notes": [
-    "เพิ่มฟังก์ชันย้ายกลุ่มอุปกรณ์ตามเส้นนำทางสีฟ้า วาดเลี้ยวได้หลายจุด กึ่งกลางกลุ่มไปปลายเส้น เส้นลบเองเมื่อเสร็จ ใช้ได้ทุกชนิดอุปกรณ์ผ่าน moveMulti เดิม"
+    "piBot แย้งงาน OC อัตโนมัติตลอดการทำงาน (ocGuard ทุกคำสั่งเครื่องลงมือ หยุดโซ่เมื่อแย้ง)"
    ],
    "requirements": "08c3b0bb9eea3283",
    "package": {
-    "file": "ascs-app-admin-0.310.10.bin",
-    "size": 30325943,
-    "sha256": "4892c6b6d42d911060c7571d0fbaa7cde7685a715e0abf3e2b66f49cef83e270"
+    "file": "ascs-app-admin-0.310.13.bin",
+    "size": 30333278,
+    "sha256": "52b813cc28689b9a83448c088c33763a7c836e97ecf6dae7a6919e5ee1af667e"
    },
    "setup": {
-    "file": "ascs-setup-admin-0.310.10.bin",
-    "size": 66040369,
-    "sha256": "2ef1bb90dff82a4bf4b6dec4c1c3a6387e4401333978535ecd5684fee1bd3781",
-    "name": "ASC-Studio-Setup-Admin-0.310.10.exe"
+    "file": "ascs-setup-admin-0.310.13.bin",
+    "size": 66060849,
+    "sha256": "1dc7b44eb945ace467c828d8bcd1c15df915b70a67c6ec487b187f02f781d8fa",
+    "name": "ASC-Studio-Setup-Admin-0.310.13.exe"
    }
   },
   "public": {
-   "version": "0.310.10",
+   "version": "0.310.13",
    "published": "2026-12-29",
    "notes": [
-    "เพิ่มฟังก์ชันย้ายกลุ่มอุปกรณ์ตามเส้นนำทางสีฟ้า วาดเลี้ยวได้หลายจุด กึ่งกลางกลุ่มไปปลายเส้น เส้นลบเองเมื่อเสร็จ ใช้ได้ทุกชนิดอุปกรณ์ผ่าน moveMulti เดิม"
+    "piBot แย้งงาน OC อัตโนมัติตลอดการทำงาน (ocGuard ทุกคำสั่งเครื่องลงมือ หยุดโซ่เมื่อแย้ง)"
    ],
    "requirements": null,
    "package": {
-    "file": "ascs-app-public-0.310.10.bin",
-    "size": 96050583,
-    "sha256": "f6615681b50a3051f7ef4c6be5bb741522f4008960b8f19d479cf0aeb09f044e"
+    "file": "ascs-app-public-0.310.13.bin",
+    "size": 96058469,
+    "sha256": "a0b938cf76531335c229d8a78fe2bde814b200601ec5c23c1894d694c4166209"
    },
    "setup": {
-    "file": "ascs-setup-public-0.310.10.bin",
-    "size": 96258097,
-    "sha256": "ff5b3c4627e985ebfd6039f711e45337a3c91ccd0179ba83f375b9982d3ed562",
-    "name": "ASC-Studio-Setup-0.310.10.exe"
+    "file": "ascs-setup-public-0.310.13.bin",
+    "size": 96266801,
+    "sha256": "8d9f2679db21cdb45debb96939b13740b96cb5e585f4c1607bd0ec992ba99929",
+    "name": "ASC-Studio-Setup-0.310.13.exe"
    }
   }
  }
