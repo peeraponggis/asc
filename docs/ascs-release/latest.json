@@ -1,59 +1,59 @@
 {
  "app": "ASC Studio",
- "version": "0.310.13",
+ "version": "0.311.0",
  "published": "2026-12-29",
  "notes": [
-  "piBot แย้งงาน OC อัตโนมัติตลอดการทำงาน (ocGuard ทุกคำสั่งเครื่องลงมือ หยุดโซ่เมื่อแย้ง)"
+  "บันทึก (Ctrl+S) = ทับรุ่นเดิมที่เปิด/บันทึกล่าสุด (ถามยืนยันทุกครั้ง · ไฟล์ชื่อเดียวกันถูกทับ ไฟล์อื่นไม่ถูกลบ) · เพิ่มบันทึกเป็น… (Ctrl+Shift+S) สร้างรุ่น v ถัดไปเหมือนเดิม · หน้าต่างส่งออกเพิ่มตัวเลือก …"
  ],
  "requirements": "08c3b0bb9eea3283",
  "package": {
-  "file": "ascs-app-admin-0.310.13.bin",
-  "size": 30333278,
-  "sha256": "52b813cc28689b9a83448c088c33763a7c836e97ecf6dae7a6919e5ee1af667e"
+  "file": "ascs-app-admin-0.311.0.bin",
+  "size": 30347948,
+  "sha256": "f0dd437a9cc25b52344d4948d0fc0891f63673233ffbeb9ec9836f909e38c235"
  },
  "setup": {
-  "file": "ascs-setup-admin-0.310.13.bin",
-  "size": 66060849,
-  "sha256": "1dc7b44eb945ace467c828d8bcd1c15df915b70a67c6ec487b187f02f781d8fa",
-  "name": "ASC-Studio-Setup-Admin-0.310.13.exe"
+  "file": "ascs-setup-admin-0.311.0.bin",
+  "size": 66102321,
+  "sha256": "5a58ece33d99bea1ff8d9c52974835ac05f32c32552e29b6f543a933750e5d5c",
+  "name": "ASC-Studio-Setup-Admin-0.311.0.exe"
  },
  "editions": {
   "admin": {
-   "version": "0.310.13",
+   "version": "0.311.0",
    "published": "2026-12-29",
    "notes": [
-    "piBot แย้งงาน OC อัตโนมัติตลอดการทำงาน (ocGuard ทุกคำสั่งเครื่องลงมือ หยุดโซ่เมื่อแย้ง)"
+    "บันทึก (Ctrl+S) = ทับรุ่นเดิมที่เปิด/บันทึกล่าสุด (ถามยืนยันทุกครั้ง · ไฟล์ชื่อเดียวกันถูกทับ ไฟล์อื่นไม่ถูกลบ) · เพิ่มบันทึกเป็น… (Ctrl+Shift+S) สร้างรุ่น v ถัดไปเหมือนเดิม · หน้าต่างส่งออกเพิ่มตัวเลือก …"
    ],
    "requirements": "08c3b0bb9eea3283",
    "package": {
-    "file": "ascs-app-admin-0.310.13.bin",
-    "size": 30333278,
-    "sha256": "52b813cc28689b9a83448c088c33763a7c836e97ecf6dae7a6919e5ee1af667e"
+    "file": "ascs-app-admin-0.311.0.bin",
+    "size": 30347948,
+    "sha256": "f0dd437a9cc25b52344d4948d0fc0891f63673233ffbeb9ec9836f909e38c235"
    },
    "setup": {
-    "file": "ascs-setup-admin-0.310.13.bin",
-    "size": 66060849,
-    "sha256": "1dc7b44eb945ace467c828d8bcd1c15df915b70a67c6ec487b187f02f781d8fa",
-    "name": "ASC-Studio-Setup-Admin-0.310.13.exe"
+    "file": "ascs-setup-admin-0.311.0.bin",
+    "size": 66102321,
+    "sha256": "5a58ece33d99bea1ff8d9c52974835ac05f32c32552e29b6f543a933750e5d5c",
+    "name": "ASC-Studio-Setup-Admin-0.311.0.exe"
    }
   },
   "public": {
-   "version": "0.310.13",
+   "version": "0.311.0",
    "published": "2026-12-29",
    "notes": [
-    "piBot แย้งงาน OC อัตโนมัติตลอดการทำงาน (ocGuard ทุกคำสั่งเครื่องลงมือ หยุดโซ่เมื่อแย้ง)"
+    "บันทึก (Ctrl+S) = ทับรุ่นเดิมที่เปิด/บันทึกล่าสุด (ถามยืนยันทุกครั้ง · ไฟล์ชื่อเดียวกันถูกทับ ไฟล์อื่นไม่ถูกลบ) · เพิ่มบันทึกเป็น… (Ctrl+Shift+S) สร้างรุ่น v ถัดไปเหมือนเดิม · หน้าต่างส่งออกเพิ่มตัวเลือก …"
    ],
    "requirements": null,
    "package": {
-    "file": "ascs-app-public-0.310.13.bin",
-    "size": 96058469,
-    "sha256": "a0b938cf76531335c229d8a78fe2bde814b200601ec5c23c1894d694c4166209"
+    "file": "ascs-app-public-0.311.0.bin",
+    "size": 96070878,
+    "sha256": "b50b09a571951c8588015926f4d31969cae51d1afc1b77e45b0453dbc0f1379f"
    },
    "setup": {
-    "file": "ascs-setup-public-0.310.13.bin",
-    "size": 96266801,
-    "sha256": "8d9f2679db21cdb45debb96939b13740b96cb5e585f4c1607bd0ec992ba99929",
-    "name": "ASC-Studio-Setup-0.310.13.exe"
+    "file": "ascs-setup-public-0.311.0.bin",
+    "size": 96278577,
+    "sha256": "4d032ec4124ced876515b67ee4c77e91841c5010ea4710f3f78c31e6d1b700ea",
+    "name": "ASC-Studio-Setup-0.311.0.exe"
    }
   }
  }
