@@ -1025,6 +1025,22 @@
                             </div>
                         </div>
 
+                        <!-- คู่มืออุปกรณ์ที่มีใน Enterprise (อ่านอย่างเดียว · รายการเบาจาก wykoq) -->
+                        <div id="dev-manuals" class="border-b border-slate-100 bg-emerald-50/60">
+                            <div class="px-6 py-3">
+                                <div class="flex flex-wrap items-center gap-2">
+                                    <h4 class="font-bold text-slate-800 text-sm">คู่มืออุปกรณ์</h4>
+                                    <span class="text-[10px] bg-emerald-600 text-white px-1.5 py-0.5 rounded font-bold">Enterprise</span>
+                                    <span id="dev-manuals-count" class="text-xs text-slate-500"></span>
+                                    <div class="flex-1"></div>
+                                    <span class="text-[11px] text-slate-400">รายการอ่านอย่างเดียว · เนื้อคู่มือ/ไฟล์ PDF เปิดใน Enterprise</span>
+                                </div>
+                                <div id="dev-manuals-list" class="mt-2 text-sm text-slate-500">
+                                    <i class="fa-solid fa-circle-notch fa-spin mr-1"></i> กำลังโหลดรายการคู่มือ…
+                                </div>
+                            </div>
+                        </div>
+
                         <div class="px-6 py-3 border-b border-slate-100 flex flex-wrap gap-3 items-center">
                             <input type="text" id="dev-search" placeholder="ค้นหายี่ห้อหรือรุ่น..." oninput="renderDevBank()"
                                    class="flex-1 min-w-[160px] border border-slate-300 rounded-lg p-2 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500">
@@ -3452,6 +3468,48 @@ function devMsg(text, ok) {
     el.innerText = text || '';
 }
 
+/* ─── คู่มืออุปกรณ์ (รายการเบาจาก Enterprise/wykoq · อ่านอย่างเดียว) ───
+   หน้านี้ (aisolar.dev) ล็อกอินคนละฐานกับที่เก็บคู่มือ จึงอ่านได้เฉพาะรายการระบุตัวตน
+   ผ่าน RPC public.manuals_public_list (เฉพาะ anon) — เนื้อคู่มือและไฟล์ PDF ยังต้องเปิดใน Enterprise
+   โหลดไม่สำเร็จ = แจ้งสั้น ๆ ไม่ทำหน้าพัง */
+let DEVMANUALS = [];                 // รายการคู่มือที่โหลดมาแสดง
+let DEVMANUAL_MODELS = new Set();    // เซตรุ่น (ตัวพิมพ์ใหญ่) ที่มีคู่มือ — ใช้ติดป้ายในตารางสเปก
+const DEV_MANUAL_URL = 'https://wykoqvfysukohcafeegq.supabase.co';
+const DEV_MANUAL_ANON_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Ind5a29xdmZ5c3Vrb2hjYWZlZWdxIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODg1NTY2ODMsImV4cCI6MjEwNDEzMjY4M30.P01lS2MGucWZakO8rsJhSJ7hEXbnQV-gwnbrrF-dI4A';
+async function loadDevManuals() {
+    const listEl = document.getElementById('dev-manuals-list');
+    const countEl = document.getElementById('dev-manuals-count');
+    if (!listEl) return;
+    try {
+        const lib = window.supabase;
+        if (!lib || !lib.createClient) throw new Error('ไม่พบไลบรารี Supabase');
+        const mc = lib.createClient(DEV_MANUAL_URL, DEV_MANUAL_ANON_KEY, { auth: { persistSession: false, autoRefreshToken: false } });
+        const { data, error } = await mc.rpc('manuals_public_list');
+        if (error) throw error;
+        DEVMANUALS = Array.isArray(data) ? data : [];
+        DEVMANUAL_MODELS = new Set(DEVMANUALS.map(m => String(m.model || '').trim().toUpperCase()).filter(Boolean));
+        if (countEl) countEl.innerText = DEVMANUALS.length ? 'มี ' + DEVMANUALS.length + ' เล่ม' : '';
+        if (!DEVMANUALS.length) {
+            listEl.innerHTML = '<span class="text-slate-500">ยังไม่มีคู่มือใน Enterprise</span>';
+        } else {
+            listEl.innerHTML = '<div class="flex flex-wrap gap-2">' + DEVMANUALS.map(m =>
+                '<span class="inline-flex items-center gap-1.5 bg-white border border-emerald-200 rounded-full px-3 py-1 text-xs text-slate-700" title="เปิดเนื้อคู่มือและไฟล์ PDF ใน Enterprise">' +
+                '<i class="fa-solid fa-book-open text-emerald-600"></i>' +
+                '<span class="font-semibold">' + esc(m.brand || '') + ' ' + esc(m.model || '') + '</span>' +
+                (m.manual_version ? '<span class="text-slate-400">' + esc(m.manual_version) + '</span>' : '') +
+                '<span class="text-[10px] ' + (m.has_pdf ? 'text-emerald-700 font-semibold' : 'text-amber-700') + '">' + (m.has_pdf ? 'มีไฟล์ PDF' : 'ยังไม่มีไฟล์ PDF') + '</span>' +
+                '</span>').join('') + '</div>';
+        }
+        renderDevBank();
+    } catch (e) {
+        if (countEl) countEl.innerText = '';
+        listEl.innerHTML = '<span class="text-amber-700 text-xs">ยังเชื่อมรายการคู่มือจาก Enterprise ไม่ได้ (' + esc((e && e.message) || e) + ')</span>';
+    }
+}
+function devHasManual(model) {
+    return DEVMANUAL_MODELS.has(String(model || '').trim().toUpperCase());
+}
+
 async function loadDevBank(force) {
     const card = document.getElementById('devbank-card');
     if (!card) return;
@@ -3463,6 +3521,7 @@ async function loadDevBank(force) {
         /* ล้างแคชฝั่งผู้ใช้ด้วย ไม่งั้นหน้าออกแบบจะยังเห็นรายการเก่าจนกว่าตราประทับจะเปลี่ยน */
         if (force && window.AscDevices) { try { await AscDevices.refresh(); } catch (e) {} }
         renderDevBank();
+        loadDevManuals();
     } catch (e) {
         body.innerHTML = '<tr><td colspan="7" class="px-6 py-4 text-sm text-red-600">โหลดคลังไม่สำเร็จ : ' + esc(e.message) + '</td></tr>';
     }
@@ -3502,7 +3561,8 @@ function renderDevBank() {
         return '<tr class="border-t border-slate-100 hover:bg-slate-50' + (r.hidden_in_ascs ? ' opacity-50' : '') + '">' +
             '<td class="px-6 py-2 text-xs text-slate-500">' + esc(r.category) + '</td>' +
             '<td class="px-3 py-2 font-medium text-slate-700">' + esc(r.brand) + '</td>' +
-            '<td class="px-3 py-2 text-slate-700">' + esc(r.model) + sub + warn + '</td>' +
+            '<td class="px-3 py-2 text-slate-700">' + esc(r.model) + sub + warn +
+                (devHasManual(r.model) ? '<span class="ml-1 align-middle text-[10px] font-bold bg-emerald-600 text-white px-1.5 py-0.5 rounded" title="รุ่นนี้มีคู่มือใน Enterprise (' + esc((DEVMANUALS.find(m => String(m.model||'').trim().toUpperCase() === String(r.model||'').trim().toUpperCase()) || {}).manual_version || '') + ')">มีคู่มือ</span>' : '') + '</td>' +
             '<td class="px-3 py-2 text-xs text-slate-400 hidden sm:table-cell">' + esc(r.source_file || '') + '</td>' +
             '<td class="px-3 py-2 text-xs text-slate-500 whitespace-nowrap" title="' + esc(r.updated_at || '') + '">' + esc(devFmtUpdated(r.updated_at)) + '</td>' +
             '<td class="px-3 py-2 text-center whitespace-nowrap">' +
