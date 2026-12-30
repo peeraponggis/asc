@@ -1043,7 +1043,7 @@
                                     <table class="w-full text-sm">
                                         <thead class="bg-slate-50">
                                             <tr class="text-left text-xs text-slate-500">
-                                                <th class="px-6 py-2 font-semibold w-[110px]">หมวด</th>
+                                                <th class="px-3 py-2 font-semibold w-[110px]">หมวด</th>
                                                 <th class="px-3 py-2 font-semibold w-[150px]">ยี่ห้อ</th>
                                                 <th class="px-3 py-2 font-semibold">รุ่น</th>
                                                 <th class="px-3 py-2 font-semibold w-[260px]">เวอร์ชันคู่มือ</th>
@@ -1051,7 +1051,7 @@
                                                 <th class="px-3 py-2 font-semibold w-[170px] whitespace-nowrap">อัปเดตล่าสุด</th>
                                             </tr>
                                             <tr class="text-left">
-                                                <td class="px-6 pb-2"><select id="man-f-cat" onchange="renderDevManuals()" class="w-full min-w-0 border border-slate-200 rounded p-1 text-[11px] bg-white"><option value="">ทั้งหมด</option><option value="INV">INV</option><option value="ESS">ESS</option><option value="OPT">OPT</option></select></td>
+                                                <td class="px-3 pb-2"><select id="man-f-cat" onchange="renderDevManuals()" class="w-full min-w-0 border border-slate-200 rounded p-1 text-[11px] bg-white"><option value="">ทั้งหมด</option><option value="INV">INV</option><option value="ESS">ESS</option><option value="OPT">OPT</option></select></td>
                                                 <td class="px-3 pb-2"><select id="man-f-brand" onchange="renderDevManuals()" class="w-full min-w-0 border border-slate-200 rounded p-1 text-[11px] bg-white"><option value="">ทั้งหมด</option></select></td>
                                                 <td class="px-3 pb-2"></td>
                                                 <td class="px-3 pb-2"></td>
@@ -3559,7 +3559,7 @@ function renderDevManuals() {
     listEl.innerHTML = list.map(m => {
         const full = ((m.brand || '') + ' ' + (m.model || '') + (m.manual_version ? ' — ' + m.manual_version : '')).trim();
         return '<tr class="border-t border-slate-100 align-top" title="' + esc(full) + '">' +
-            '<td class="px-6 py-2">' + manCatChip(m.category) + '</td>' +
+            '<td class="px-3 py-2">' + manCatChip(m.category) + '</td>' +
             '<td class="px-3 py-2 font-semibold text-slate-700 whitespace-nowrap">' + esc(m.brand || '') + '</td>' +
             '<td class="px-3 py-2 text-slate-700">' + esc(manCleanModel(m.model)) + '</td>' +
             '<td class="px-3 py-2 text-xs text-slate-500">' + esc(m.manual_version || '-') + '</td>' +
