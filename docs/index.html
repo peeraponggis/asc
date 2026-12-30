@@ -3497,7 +3497,7 @@ async function loadDevManuals() {
                 '<i class="fa-solid fa-book-open text-emerald-600"></i>' +
                 '<span class="font-semibold">' + esc(m.brand || '') + ' ' + esc(m.model || '') + '</span>' +
                 (m.manual_version ? '<span class="text-slate-400">' + esc(m.manual_version) + '</span>' : '') +
-                '<span class="text-[10px] ' + (m.has_pdf ? 'text-emerald-700 font-semibold' : 'text-amber-700') + '">' + (m.has_pdf ? 'มีไฟล์ PDF' : 'ยังไม่มีไฟล์ PDF') + '</span>' +
+                '<span class="text-[10px] ' + (m.has_pdf ? 'text-emerald-700 font-semibold' : 'text-amber-700') + '">' + (m.has_pdf ? 'ลงรายการแล้ว' : 'ยังไม่ลงรายการ') + '</span>' +
                 '</span>').join('') + '</div>';
         }
         renderDevBank();
