@@ -1091,7 +1091,7 @@
             return true;
         },
 
-        /* ── คู่มืออุปกรณ์ (ตาราง catalog.equipment_manuals + bucket equipment-manuals) ──
+        /* ── คู่มืออุปกรณ์ (ตาราง public.equipment_manuals + bucket equipment-manuals) ──
            ค่าในคู่มือใช้ได้เฉพาะที่มีเลขหน้า+ข้อความอ้างอิง (ตรวจฝั่งหน้า Settings ก่อนบันทึก) */
 
         async listManuals() {
@@ -1099,7 +1099,7 @@
             const PAGE = 1000;
             let out = [], from = 0;
             for (;;) {
-                const { data, error } = await sb.schema('catalog').from('equipment_manuals')
+                const { data, error } = await sb.from('equipment_manuals')
                     .select('id, category, brand, model, series, manual_version, source_file, storage_path, mime_type, size_bytes, uploaded_at, updated_at, hidden_in_ascs')
                     .order('category').order('brand').order('model')
                     .range(from, from + PAGE - 1);
@@ -1115,8 +1115,8 @@
         async upsertManual(row) {
             need();
             const uid = _profile && _profile.id;
-            const { data, error } = await sb.schema('catalog').from('equipment_manuals')
-                .upsert({ ...row, uploaded_by: uid || null }, { onConflict: 'category,brand,model' })
+            const { data, error } = await sb.from('equipment_manuals')
+                .upsert({ ...row, uploaded_by: uid || null, updated_at: new Date().toISOString() }, { onConflict: 'category,brand,model' })
                 .select('id');
             if (error) throw fail(error);
             if (!data || !data.length) throw new Error('บันทึกคู่มือไม่สำเร็จ เฉพาะผู้ดูแลระบบเท่านั้น');
@@ -1145,7 +1145,7 @@
 
         async deleteManual(id) {
             need();
-            const { data, error } = await sb.schema('catalog').from('equipment_manuals').delete().eq('id', id).select('id');
+            const { data, error } = await sb.from('equipment_manuals').delete().eq('id', id).select('id');
             if (error) throw fail(error);
             if (!data || !data.length) throw new Error('ลบไม่สำเร็จ เฉพาะผู้ดูแลระบบเท่านั้นที่แก้คลังคู่มือได้');
             return true;
