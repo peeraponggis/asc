@@ -1091,6 +1091,66 @@
             return true;
         },
 
+        /* ── คู่มืออุปกรณ์ (ตาราง catalog.equipment_manuals + bucket equipment-manuals) ──
+           ค่าในคู่มือใช้ได้เฉพาะที่มีเลขหน้า+ข้อความอ้างอิง (ตรวจฝั่งหน้า Settings ก่อนบันทึก) */
+
+        async listManuals() {
+            need();
+            const PAGE = 1000;
+            let out = [], from = 0;
+            for (;;) {
+                const { data, error } = await sb.schema('catalog').from('equipment_manuals')
+                    .select('id, category, brand, model, series, manual_version, source_file, storage_path, mime_type, size_bytes, uploaded_at, updated_at, hidden_in_ascs')
+                    .order('category').order('brand').order('model')
+                    .range(from, from + PAGE - 1);
+                if (error) throw fail(error);
+                const rows = data || [];
+                out = out.concat(rows);
+                if (rows.length < PAGE) break;
+                from += PAGE;
+            }
+            return out;
+        },
+
+        async upsertManual(row) {
+            need();
+            const uid = _profile && _profile.id;
+            const { data, error } = await sb.schema('catalog').from('equipment_manuals')
+                .upsert({ ...row, uploaded_by: uid || null }, { onConflict: 'category,brand,model' })
+                .select('id');
+            if (error) throw fail(error);
+            if (!data || !data.length) throw new Error('บันทึกคู่มือไม่สำเร็จ เฉพาะผู้ดูแลระบบเท่านั้น');
+            return data[0].id;
+        },
+
+        async uploadManualPdf(path, file) {
+            need();
+            const { error } = await sb.storage.from('equipment-manuals')
+                .upload(path, file, { upsert: true, contentType: 'application/pdf' });
+            if (error) throw fail(error);
+        },
+
+        async removeManualPdf(path) {
+            need();
+            const { error } = await sb.storage.from('equipment-manuals').remove([path]);
+            if (error) throw fail(error);
+        },
+
+        async manualPdfUrl(path) {
+            need();
+            const { data, error } = await sb.storage.from('equipment-manuals').createSignedUrl(path, 3600);
+            if (error) throw fail(error);
+            return data && data.signedUrl;
+        },
+
+        async deleteManual(id) {
+            need();
+            const { data, error } = await sb.schema('catalog').from('equipment_manuals').delete().eq('id', id).select('id');
+            if (error) throw fail(error);
+            if (!data || !data.length) throw new Error('ลบไม่สำเร็จ เฉพาะผู้ดูแลระบบเท่านั้นที่แก้คลังคู่มือได้');
+            return true;
+        },
+
         /* ── คำศัพท์ ASC Studio ที่ผู้ดูแลระบบแก้ (ตาราง ascs_terms · supabase/ascs-terms.sql · 4.8.0) ──
            เก็บเฉพาะคำที่แก้ · คืนค่าเดิม = ลบแถว · ค่าเริ่มอยู่ใน studio/terms-default.json
            ASC Studio อ่านเองหลังล็อกอิน (src/cloud/terms.ts) — ฟังก์ชันชุดนี้ใช้ในหน้า Settings */
