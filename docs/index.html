@@ -1049,6 +1049,7 @@
                                                 <th class="px-3 py-2 font-semibold w-[260px]">เวอร์ชันคู่มือ</th>
                                                 <th class="px-3 py-2 font-semibold w-[150px] text-center">ไฟล์ PDF</th>
                                                 <th class="px-3 py-2 font-semibold w-[170px] whitespace-nowrap">อัปเดตล่าสุด</th>
+                                                <th class="px-3 py-2 font-semibold w-[56px]"></th>
                                             </tr>
                                             <tr class="text-left">
                                                 <td class="px-3 pb-2"><select id="man-f-cat" onchange="renderDevManuals()" class="w-full min-w-0 border border-slate-200 rounded p-1 text-[11px] bg-white"><option value="">ทั้งหมด</option><option value="INV">INV</option><option value="ESS">ESS</option><option value="OPT">OPT</option></select></td>
@@ -1057,14 +1058,15 @@
                                                 <td class="px-3 pb-2"></td>
                                                 <td class="px-3 pb-2 text-center"><select id="man-f-pdf" onchange="renderDevManuals()" class="w-full min-w-0 border border-slate-200 rounded p-1 text-[11px] bg-white"><option value="">ทั้งหมด</option><option value="has">มีไฟล์ลงรายการ</option><option value="none">ไม่มีไฟล์</option></select></td>
                                                 <td class="px-3 pb-2"></td>
+                                                <td class="px-3 pb-2"></td>
                                             </tr>
                                         </thead>
                                         <tbody id="dev-manuals-list">
-                                            <tr><td colspan="6" class="px-6 py-4 text-sm text-slate-400"><i class="fa-solid fa-circle-notch fa-spin mr-1"></i> กำลังโหลดรายการคู่มือ…</td></tr>
+                                            <tr><td colspan="7" class="px-6 py-4 text-sm text-slate-400"><i class="fa-solid fa-circle-notch fa-spin mr-1"></i> กำลังโหลดรายการคู่มือ…</td></tr>
                                         </tbody>
                                     </table>
                                 </div>
-                                <div class="text-[11px] text-slate-400 mt-1.5">รายการอ่านอย่างเดียว · เนื้อคู่มือ/ไฟล์ PDF เปิดใน Enterprise · เรียงตามยี่ห้อและรุ่น</div>
+                                <div class="text-[11px] text-slate-400 mt-1.5">เนื้อคู่มือ/ไฟล์ PDF เปิดใน Enterprise · เรียงตามยี่ห้อและรุ่น · ปุ่มถังขยะท้ายแถว = ลบรายการ (ต้องล็อกอินแอดมิน Enterprise ตอนกดลบ)</div>
                             </div>
                         </div>
 
@@ -3549,14 +3551,15 @@ function renderDevManuals() {
             : '';
     }
     if (!DEVMANUALS.length) {
-        listEl.innerHTML = '<tr><td colspan="6" class="px-6 py-4 text-sm text-slate-400 text-center">ยังไม่มีคู่มือใน Enterprise</td></tr>';
+        listEl.innerHTML = '<tr><td colspan="7" class="px-6 py-4 text-sm text-slate-400 text-center">ยังไม่มีคู่มือใน Enterprise</td></tr>';
         return;
     }
     if (!list.length) {
-        listEl.innerHTML = '<tr><td colspan="6" class="px-6 py-4 text-sm text-slate-400 text-center">ไม่พบคู่มือที่ค้นหา/กรอง</td></tr>';
+        listEl.innerHTML = '<tr><td colspan="7" class="px-6 py-4 text-sm text-slate-400 text-center">ไม่พบคู่มือที่ค้นหา/กรอง</td></tr>';
         return;
     }
     listEl.innerHTML = list.map(m => {
+        const idx = DEVMANUALS.indexOf(m);
         const full = ((m.brand || '') + ' ' + (m.model || '') + (m.manual_version ? ' — ' + m.manual_version : '')).trim();
         return '<tr class="border-t border-slate-100 align-top" title="' + esc(full) + '">' +
             '<td class="px-3 py-2">' + manCatChip(m.category) + '</td>' +
@@ -3567,8 +3570,38 @@ function renderDevManuals() {
                 ? '<span class="text-[11px] font-bold text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded">มีไฟล์ลงรายการ</span>'
                 : '<span class="text-[11px] font-bold text-amber-800 bg-amber-50 px-2 py-0.5 rounded">ไม่มีไฟล์ PDF</span>') + '</td>' +
             '<td class="px-3 py-2 text-xs text-slate-500 whitespace-nowrap">' + manFmtDate(m.uploaded_at) + '</td>' +
+            '<td class="px-3 py-2 text-center"><button type="button" data-i="' + idx + '" onclick="deleteDevManual(this.dataset.i)" title="ลบรายการคู่มือนี้ออกจาก Enterprise" class="text-red-400 hover:text-red-600 text-sm"><i class="fa-solid fa-trash"></i></button></td>' +
             '</tr>';
     }).join('');
+}
+async function deleteDevManual(i) {
+    const m = DEVMANUALS[Number(i)];
+    if (!m) return;
+    if (!confirm('ลบรายการคู่มือออกจาก Enterprise?\n\n' + (m.brand || '') + ' — ' + manCleanModel(m.model) + '\n\nลบเฉพาะรายการในคลัง (ไฟล์ PDF ในเครื่องไม่ถูกแตะ)')) return;
+    /* ตารางคู่มืออยู่ฐาน wykoq ซึ่งหน้านี้ไม่ได้ล็อกอินไว้ (ล็อกอินอยู่ rcasles) จึงให้ล็อกอินแอดมิน Enterprise เฉพาะตอนกดลบ ไม่บันทึก session */
+    const email = prompt('ล็อกอินแอดมิน Enterprise (wykoq) เพื่อลบรายการนี้\nอีเมล:');
+    if (!email) return;
+    const password = prompt('รหัสผ่านแอดมิน Enterprise:');
+    if (!password) return;
+    try {
+        const lib = window.supabase;
+        if (!lib || !lib.createClient) throw new Error('ไม่พบไลบรารี Supabase');
+        const mc = lib.createClient(DEV_MANUAL_URL, DEV_MANUAL_ANON_KEY, { auth: { persistSession: false, autoRefreshToken: false } });
+        const { error: signErr } = await mc.auth.signInWithPassword({ email: email.trim(), password: password });
+        if (signErr) { alert('ล็อกอินแอดมิน Enterprise ไม่ผ่าน: ' + signErr.message); return; }
+        const { error, count } = await mc.schema('catalog').from('equipment_manuals')
+            .delete({ count: 'exact' })
+            .eq('category', m.category).eq('brand', m.brand).eq('model', m.model);
+        await mc.auth.signOut().catch(() => {});
+        if (error) { alert('ลบรายการคู่มือไม่สำเร็จ: ' + error.message); return; }
+        if (!count) { alert('ไม่พบรายการนี้ในฐานแล้ว (อาจถูกลบไปก่อนหน้านี้)'); loadDevManuals(); return; }
+        DEVMANUALS.splice(Number(i), 1);
+        DEVMANUAL_MODELS = new Set(DEVMANUALS.map(x => String(x.model || '').trim().toUpperCase()).filter(Boolean));
+        renderDevManuals();
+        renderDevBank();
+    } catch (e) {
+        alert('ลบรายการคู่มือไม่สำเร็จ: ' + ((e && e.message) || e));
+    }
 }
 function exportDevManuals() {
     if (!DEVMANUALS.length) { alert('ยังไม่มีรายการคู่มือให้สำรอง'); return; }
@@ -3609,7 +3642,7 @@ async function loadDevManuals() {
         renderDevBank();
     } catch (e) {
         if (countEl) countEl.innerText = '';
-        listEl.innerHTML = '<tr><td colspan="6" class="px-6 py-4 text-sm text-amber-700 text-center">ยังเชื่อมรายการคู่มือจาก Enterprise ไม่ได้ (' + esc((e && e.message) || e) + ')</td></tr>';
+        listEl.innerHTML = '<tr><td colspan="7" class="px-6 py-4 text-sm text-amber-700 text-center">ยังเชื่อมรายการคู่มือจาก Enterprise ไม่ได้ (' + esc((e && e.message) || e) + ')</td></tr>';
     }
 }
 function devHasManual(model) {
