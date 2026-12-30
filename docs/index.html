@@ -1031,13 +1031,40 @@
                                 <div class="flex flex-wrap items-center gap-2">
                                     <h4 class="font-bold text-slate-800 text-sm">คู่มืออุปกรณ์</h4>
                                     <span class="text-[10px] bg-emerald-600 text-white px-1.5 py-0.5 rounded font-bold">Enterprise</span>
+                                    <input type="text" id="man-search" placeholder="ค้นหายี่ห้อหรือรุ่นคู่มือ..." oninput="renderDevManuals()"
+                                        class="flex-1 min-w-[220px] border border-slate-300 rounded px-3 py-2 text-sm bg-white">
+                                    <button type="button" onclick="loadDevManuals()" title="โหลดรายการคู่มือใหม่จาก Enterprise"
+                                        class="border border-slate-300 rounded px-2.5 py-2 text-slate-600 bg-white hover:bg-slate-50"><i class="fa-solid fa-rotate-right"></i></button>
+                                    <button type="button" onclick="exportDevManuals()" title="ดาวน์โหลดรายการคู่มือ (JSON) สำรองไว้ในเครื่อง"
+                                        class="bg-slate-900 text-white text-sm font-semibold rounded px-3 py-2 hover:bg-slate-700"><i class="fa-solid fa-download mr-1"></i>สำรองรายการคู่มือ</button>
                                     <span id="dev-manuals-count" class="text-xs text-slate-500"></span>
-                                    <div class="flex-1"></div>
-                                    <span class="text-[11px] text-slate-400">รายการอ่านอย่างเดียว · เนื้อคู่มือ/ไฟล์ PDF เปิดใน Enterprise</span>
                                 </div>
-                                <div id="dev-manuals-list" class="mt-2 text-sm text-slate-500">
-                                    <i class="fa-solid fa-circle-notch fa-spin mr-1"></i> กำลังโหลดรายการคู่มือ…
+                                <div class="max-h-80 overflow-y-auto mt-3 border border-slate-200 rounded bg-white">
+                                    <table class="w-full text-sm">
+                                        <thead class="bg-slate-50">
+                                            <tr class="text-left text-xs text-slate-500">
+                                                <th class="px-6 py-2 font-semibold w-[110px]">หมวด</th>
+                                                <th class="px-3 py-2 font-semibold w-[150px]">ยี่ห้อ</th>
+                                                <th class="px-3 py-2 font-semibold">รุ่น</th>
+                                                <th class="px-3 py-2 font-semibold w-[260px]">เวอร์ชันคู่มือ</th>
+                                                <th class="px-3 py-2 font-semibold w-[150px] text-center">ไฟล์ PDF</th>
+                                                <th class="px-3 py-2 font-semibold w-[170px] whitespace-nowrap">อัปเดตล่าสุด</th>
+                                            </tr>
+                                            <tr class="text-left">
+                                                <td class="px-6 pb-2"><select id="man-f-cat" onchange="renderDevManuals()" class="w-full min-w-0 border border-slate-200 rounded p-1 text-[11px] bg-white"><option value="">ทั้งหมด</option><option value="INV">INV</option><option value="ESS">ESS</option><option value="OPT">OPT</option></select></td>
+                                                <td class="px-3 pb-2"><select id="man-f-brand" onchange="renderDevManuals()" class="w-full min-w-0 border border-slate-200 rounded p-1 text-[11px] bg-white"><option value="">ทั้งหมด</option></select></td>
+                                                <td class="px-3 pb-2"></td>
+                                                <td class="px-3 pb-2"></td>
+                                                <td class="px-3 pb-2 text-center"><select id="man-f-pdf" onchange="renderDevManuals()" class="w-full min-w-0 border border-slate-200 rounded p-1 text-[11px] bg-white"><option value="">ทั้งหมด</option><option value="has">มีไฟล์ลงรายการ</option><option value="none">ไม่มีไฟล์</option></select></td>
+                                                <td class="px-3 pb-2"></td>
+                                            </tr>
+                                        </thead>
+                                        <tbody id="dev-manuals-list">
+                                            <tr><td colspan="6" class="px-6 py-4 text-sm text-slate-400"><i class="fa-solid fa-circle-notch fa-spin mr-1"></i> กำลังโหลดรายการคู่มือ…</td></tr>
+                                        </tbody>
+                                    </table>
                                 </div>
+                                <div class="text-[11px] text-slate-400 mt-1.5">รายการอ่านอย่างเดียว · เนื้อคู่มือ/ไฟล์ PDF เปิดใน Enterprise · เรียงตามยี่ห้อและรุ่น</div>
                             </div>
                         </div>
 
@@ -3476,6 +3503,84 @@ let DEVMANUALS = [];                 // รายการคู่มือท�
 let DEVMANUAL_MODELS = new Set();    // เซตรุ่น (ตัวพิมพ์ใหญ่) ที่มีคู่มือ — ใช้ติดป้ายในตารางสเปก
 const DEV_MANUAL_URL = 'https://wykoqvfysukohcafeegq.supabase.co';
 const DEV_MANUAL_ANON_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Ind5a29xdmZ5c3Vrb2hjYWZlZWdxIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODg1NTY2ODMsImV4cCI6MjEwNDEzMjY4M30.P01lS2MGucWZakO8rsJhSJ7hEXbnQV-gwnbrrF-dI4A';
+function manCleanModel(m) {
+    /* ชื่อรุ่นสำหรับแสดงผล: ตัดโน้ตท้ายชื่อ (เช่น "(ฉบับหลัก) · ...pdf)") ทิ้ง ข้อมูลเต็มยังอยู่ที่ title */
+    let s = String(m || '');
+    const cut = s.indexOf(' (ฉบับหลัก)');
+    if (cut > 0) s = s.slice(0, cut);
+    return s.trim();
+}
+function manCatChip(cat) {
+    const map = { INV: 'bg-blue-50 text-blue-700', ESS: 'bg-emerald-50 text-emerald-700', OPT: 'bg-violet-50 text-violet-700' };
+    const c = map[cat] || 'bg-slate-100 text-slate-600';
+    return '<span class="inline-block text-[10px] font-bold px-1.5 py-0.5 rounded ' + c + '">' + esc(cat || '-') + '</span>';
+}
+function manFmtDate(s) {
+    if (!s) return '-';
+    const d = new Date(s);
+    if (isNaN(d.getTime())) return esc(s);
+    return d.toLocaleString('th-TH', { day: 'numeric', month: 'short', year: '2-digit', hour: '2-digit', minute: '2-digit' });
+}
+function renderDevManuals() {
+    const listEl = document.getElementById('dev-manuals-list');
+    const countEl = document.getElementById('dev-manuals-count');
+    if (!listEl) return;
+    const q = String((document.getElementById('man-search') || {}).value || '').trim().toLowerCase();
+    const fCat = (document.getElementById('man-f-cat') || {}).value || '';
+    const fBrand = (document.getElementById('man-f-brand') || {}).value || '';
+    const fPdf = (document.getElementById('man-f-pdf') || {}).value || '';
+    const byCat = {};
+    DEVMANUALS.forEach(m => { byCat[m.category || '-'] = (byCat[m.category || '-'] || 0) + 1; });
+    const list = DEVMANUALS.filter(m => {
+        if (fCat && m.category !== fCat) return false;
+        if (fBrand && m.brand !== fBrand) return false;
+        if (fPdf === 'has' && !m.has_pdf) return false;
+        if (fPdf === 'none' && m.has_pdf) return false;
+        if (q) {
+            const hay = ((m.brand || '') + ' ' + (m.model || '') + ' ' + (m.manual_version || '') + ' ' + (m.category || '')).toLowerCase();
+            if (!hay.includes(q)) return false;
+        }
+        return true;
+    });
+    if (countEl) {
+        countEl.innerText = DEVMANUALS.length
+            ? 'ในคลัง ' + DEVMANUALS.length + ' เล่ม (' + Object.keys(byCat).sort().map(c => c + ' ' + byCat[c]).join(' · ') + ')' +
+              (list.length !== DEVMANUALS.length ? ' · แสดง ' + list.length : '')
+            : '';
+    }
+    if (!DEVMANUALS.length) {
+        listEl.innerHTML = '<tr><td colspan="6" class="px-6 py-4 text-sm text-slate-400 text-center">ยังไม่มีคู่มือใน Enterprise</td></tr>';
+        return;
+    }
+    if (!list.length) {
+        listEl.innerHTML = '<tr><td colspan="6" class="px-6 py-4 text-sm text-slate-400 text-center">ไม่พบคู่มือที่ค้นหา/กรอง</td></tr>';
+        return;
+    }
+    listEl.innerHTML = list.map(m => {
+        const full = ((m.brand || '') + ' ' + (m.model || '') + (m.manual_version ? ' — ' + m.manual_version : '')).trim();
+        return '<tr class="border-t border-slate-100 align-top" title="' + esc(full) + '">' +
+            '<td class="px-6 py-2">' + manCatChip(m.category) + '</td>' +
+            '<td class="px-3 py-2 font-semibold text-slate-700 whitespace-nowrap">' + esc(m.brand || '') + '</td>' +
+            '<td class="px-3 py-2 text-slate-700">' + esc(manCleanModel(m.model)) + '</td>' +
+            '<td class="px-3 py-2 text-xs text-slate-500">' + esc(m.manual_version || '-') + '</td>' +
+            '<td class="px-3 py-2 text-center whitespace-nowrap">' + (m.has_pdf
+                ? '<span class="text-[11px] font-bold text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded">มีไฟล์ลงรายการ</span>'
+                : '<span class="text-[11px] font-bold text-amber-800 bg-amber-50 px-2 py-0.5 rounded">ไม่มีไฟล์ PDF</span>') + '</td>' +
+            '<td class="px-3 py-2 text-xs text-slate-500 whitespace-nowrap">' + manFmtDate(m.uploaded_at) + '</td>' +
+            '</tr>';
+    }).join('');
+}
+function exportDevManuals() {
+    if (!DEVMANUALS.length) { alert('ยังไม่มีรายการคู่มือให้สำรอง'); return; }
+    const blob = new Blob([JSON.stringify({ exported_at: new Date().toISOString(), total: DEVMANUALS.length, manuals: DEVMANUALS }, null, 2)], { type: 'application/json' });
+    const a = document.createElement('a');
+    const d = new Date();
+    const stamp = d.getFullYear() + String(d.getMonth() + 1).padStart(2, '0') + String(d.getDate()).padStart(2, '0');
+    a.href = URL.createObjectURL(blob);
+    a.download = 'equipment-manuals-list-' + stamp + '.json';
+    a.click();
+    setTimeout(() => URL.revokeObjectURL(a.href), 2000);
+}
 async function loadDevManuals() {
     const listEl = document.getElementById('dev-manuals-list');
     const countEl = document.getElementById('dev-manuals-count');
@@ -3487,23 +3592,24 @@ async function loadDevManuals() {
         const { data, error } = await mc.rpc('manuals_public_list');
         if (error) throw error;
         DEVMANUALS = Array.isArray(data) ? data : [];
+        /* เรียงยี่ห้อ -> หมวด -> รุ่น ให้สแกนง่ายแบบตารางสเปกด้านล่าง */
+        DEVMANUALS.sort((a, b) =>
+            String(a.brand || '').localeCompare(String(b.brand || ''), 'th') ||
+            String(a.category || '').localeCompare(String(b.category || '')) ||
+            String(a.model || '').localeCompare(String(b.model || ''), 'th'));
         DEVMANUAL_MODELS = new Set(DEVMANUALS.map(m => String(m.model || '').trim().toUpperCase()).filter(Boolean));
-        if (countEl) countEl.innerText = DEVMANUALS.length ? 'มี ' + DEVMANUALS.length + ' เล่ม' : '';
-        if (!DEVMANUALS.length) {
-            listEl.innerHTML = '<span class="text-slate-500">ยังไม่มีคู่มือใน Enterprise</span>';
-        } else {
-            listEl.innerHTML = '<div class="flex flex-wrap gap-2">' + DEVMANUALS.map(m =>
-                '<span class="inline-flex items-center gap-1.5 bg-white border border-emerald-200 rounded-full px-3 py-1 text-xs text-slate-700" title="เปิดเนื้อคู่มือและไฟล์ PDF ใน Enterprise">' +
-                '<i class="fa-solid fa-book-open text-emerald-600"></i>' +
-                '<span class="font-semibold">' + esc(m.brand || '') + ' ' + esc(m.model || '') + '</span>' +
-                (m.manual_version ? '<span class="text-slate-400">' + esc(m.manual_version) + '</span>' : '') +
-                '<span class="text-[10px] ' + (m.has_pdf ? 'text-emerald-700 font-semibold' : 'text-amber-700') + '">' + (m.has_pdf ? 'ลงรายการแล้ว' : 'ยังไม่ลงรายการ') + '</span>' +
-                '</span>').join('') + '</div>';
+        const brandSel = document.getElementById('man-f-brand');
+        if (brandSel) {
+            const brands = [...new Set(DEVMANUALS.map(m => m.brand).filter(Boolean))].sort((a, b) => String(a).localeCompare(String(b), 'th'));
+            const cur = brandSel.value;
+            brandSel.innerHTML = '<option value="">ทั้งหมด</option>' + brands.map(b => '<option value="' + esc(b) + '">' + esc(b) + '</option>').join('');
+            if (brands.includes(cur)) brandSel.value = cur;
         }
+        renderDevManuals();
         renderDevBank();
     } catch (e) {
         if (countEl) countEl.innerText = '';
-        listEl.innerHTML = '<span class="text-amber-700 text-xs">ยังเชื่อมรายการคู่มือจาก Enterprise ไม่ได้ (' + esc((e && e.message) || e) + ')</span>';
+        listEl.innerHTML = '<tr><td colspan="6" class="px-6 py-4 text-sm text-amber-700 text-center">ยังเชื่อมรายการคู่มือจาก Enterprise ไม่ได้ (' + esc((e && e.message) || e) + ')</td></tr>';
     }
 }
 function devHasManual(model) {
